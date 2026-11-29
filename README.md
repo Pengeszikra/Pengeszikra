@@ -49,7 +49,7 @@ Looking back, I've been on quite an interesting journey with Spider-Paint. Stran
 <summary><code>2026-11-28</code> <b>Black Hole Benchmark</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 Black Hole Benchmark — A Vibe Coding Race Building on the Spider-Paint CLI/Deno version,...<br>
-<sub>4 min read · ♡ 8 · #rust #discuss #performance #cli</sub><br>
+<sub>4 min read · ♡ 13 · #rust #discuss #performance #cli</sub><br>
 <a href="https://dev.to/startupcafe/black-hole-benchmark-5cef">Read on dev.to →</a>
 <br><br>
 </details>
@@ -69,7 +69,7 @@ Just a hyper quick video showcase about my spide-painter working in terminal a t
 <br>
 <a href="https://dev.to/thethirdcup/home-office-nightmare-2ja0"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fut13ys6b3gx2vbwohd2u.png" alt="" width="420"></a><br>
 I Constantly Try to Survive Reality Maybe that's why I built an entire universe, including a...<br>
-<sub>2 min read · ♡ 58 · #discuss #mentalhealth #productivity</sub><br>
+<sub>2 min read · ♡ 59 · #discuss #mentalhealth #productivity</sub><br>
 <a href="https://dev.to/thethirdcup/home-office-nightmare-2ja0">Read on dev.to →</a>
 <br><br>
 </details>
