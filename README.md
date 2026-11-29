@@ -26,7 +26,7 @@ Here are some ideas to get you started:
 <br>
 
 <details>
-<summary><code>2026-11-28</code> <b>3Draft: VR to terminal, hexaw to rust</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-11-28</code> <b>3Draft: VR to terminal, hexaw to rust</b> · <sub>Spider Paint → Rust</sub></summary>
 <br>
 <a href="https://dev.to/pengeszikra/3draft-vr-to-terminal-hexaw-to-rust-497h"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5ras3p687941qxmea2uh.png" alt="" width="420"></a><br>
 This is a submission for the MLH x DEV Writing Challenge I am not sure. What I...<br>
@@ -36,7 +36,7 @@ This is a submission for the MLH x DEV Writing Challenge I am not sure. What I..
 </details>
 
 <details>
-<summary><code>2026-11-28</code> <b>Independet Programming</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-11-28</code> <b>Independet Programming</b> · <sub>Spider Paint → Rust</sub></summary>
 <br>
 <a href="https://dev.to/thethirdcup/independet-programming-fn4"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4wrxx32skmusektmsfn8.png" alt="" width="420"></a><br>
 Looking back, I've been on quite an interesting journey with Spider-Paint. Strangely enough, one idea...<br>
@@ -46,7 +46,7 @@ Looking back, I've been on quite an interesting journey with Spider-Paint. Stran
 </details>
 
 <details>
-<summary><code>2026-11-28</code> <b>Black Hole Benchmark</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-11-28</code> <b>Black Hole Benchmark</b> · <sub>Spider Paint → Rust</sub></summary>
 <br>
 Black Hole Benchmark — A Vibe Coding Race Building on the Spider-Paint CLI/Deno version,...<br>
 <sub>4 min read · ♡ 29 · #rust #discuss #performance #cli</sub><br>
@@ -55,7 +55,7 @@ Black Hole Benchmark — A Vibe Coding Race Building on the Spider-Paint CLI/Den
 </details>
 
 <details>
-<summary><code>2026-11-26</code> <b>3Draft: Terminal based 3D editor</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-11-26</code> <b>3Draft: Terminal based 3D editor</b> · <sub>Spider Paint → Rust</sub></summary>
 <br>
 Just a hyper quick video showcase about my spide-painter working in terminal a two way: git clone...<br>
 🧩 <a href="https://github.com/Pengeszikra/Spider-Paint"><code>Spider-Paint</code></a><br>
@@ -65,17 +65,17 @@ Just a hyper quick video showcase about my spide-painter working in terminal a t
 </details>
 
 <details>
-<summary><code>2026-11-25</code> <b>Home Office Nightmare</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-11-25</code> <b>Home Office Nightmare</b> · <sub>Spider Paint → Rust</sub></summary>
 <br>
 <a href="https://dev.to/thethirdcup/home-office-nightmare-2ja0"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fut13ys6b3gx2vbwohd2u.png" alt="" width="420"></a><br>
 I Constantly Try to Survive Reality Maybe that's why I built an entire universe, including a...<br>
-<sub>2 min read · ♡ 59 · #discuss #mentalhealth #productivity</sub><br>
+<sub>2 min read · ♡ 60 · #discuss #mentalhealth #productivity</sub><br>
 <a href="https://dev.to/thethirdcup/home-office-nightmare-2ja0">Read on dev.to →</a>
 <br><br>
 </details>
 
 <details>
-<summary><code>2026-11-23</code> <b>3Draft : $1 Million VR Quest</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-11-23</code> <b>3Draft : $1 Million VR Quest</b> · <sub>Five Percent · 3Draft</sub></summary>
 <br>
 ...<br>
 <sub>2 min read · ♡ 14 · #webdev #ai #productivity #vibecoding</sub><br>

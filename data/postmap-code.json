@@ -1,6 +1,54 @@
 {
- "generatedAt": "2026-11-29T16:25:09.475Z",
+ "generatedAt": "2026-11-29T20:25:04.225Z",
  "repos": [
+  {
+   "name": "spi3der",
+   "url": "https://github.com/Pengeszikra/spi3der",
+   "description": "MCP capable 3D workshop based on spider-painter, 3Draft, 5%",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-11-29T19:38:29Z",
+   "topics": []
+  },
+  {
+   "name": "Spider-Paint",
+   "url": "https://github.com/Pengeszikra/Spider-Paint",
+   "description": "Based on 3Draft independent 3D 3editor. Was in 2012 a lightweight 3D test scene builder program based on Three.js / webGL with a little Big Bum animation",
+   "homepage": "https://spider-paint.vercel.app",
+   "language": "JavaScript",
+   "stars": 1,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-11-29T19:38:15Z",
+   "topics": []
+  },
+  {
+   "name": "3draft-models",
+   "url": "https://github.com/Pengeszikra/3draft-models",
+   "description": ".3draf 3Draft / Spider-Paint / spi3der models and scenes",
+   "homepage": "",
+   "language": "Roff",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-11-29T19:38:13Z",
+   "topics": []
+  },
+  {
+   "name": "devto-post-map",
+   "url": "https://github.com/Pengeszikra/devto-post-map",
+   "description": "Interactive Mind Map for my dev.to articles created by Claude Design",
+   "homepage": "https://devto-post-map.vercel.app",
+   "language": "HTML",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-11-29T17:36:51Z",
+   "topics": []
+  },
   {
    "name": "Pengeszikra",
    "url": "https://github.com/Pengeszikra/Pengeszikra",
@@ -10,7 +58,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-11-29T12:29:46Z",
+   "pushedAt": "2026-11-29T16:25:10Z",
    "topics": []
   },
   {
@@ -86,30 +134,6 @@
    "topics": []
   },
   {
-   "name": "Spider-Paint",
-   "url": "https://github.com/Pengeszikra/Spider-Paint",
-   "description": "Based on 3Draft independent 3D 3editor. Was in 2012 a lightweight 3D test scene builder program based on Three.js / webGL with a little Big Bum animation",
-   "homepage": "https://spider-paint.vercel.app",
-   "language": "JavaScript",
-   "stars": 1,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-11-26T23:05:38Z",
-   "topics": []
-  },
-  {
-   "name": "spi3der",
-   "url": "https://github.com/Pengeszikra/spi3der",
-   "description": "MCP capable 3D workshop based on spider-painter, 3Draft, 5%",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-11-26T21:39:32Z",
-   "topics": []
-  },
-  {
    "name": "markrush",
    "url": "https://github.com/Pengeszikra/markrush",
    "description": "markdown first CLI editor based on basic VIM motions",
@@ -131,18 +155,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-11-25T05:32:05Z",
-   "topics": []
-  },
-  {
-   "name": "devto-post-map",
-   "url": "https://github.com/Pengeszikra/devto-post-map",
-   "description": "Interactive Mind Map for my dev.to articles created by Claude Design",
-   "homepage": "https://devto-post-map.vercel.app",
-   "language": "HTML",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-11-22T23:35:30Z",
    "topics": []
   },
   {
@@ -307,7 +319,7 @@
    "description": "Created with StackBlitz ⚡️",
    "homepage": "https://rogmor.vercel.app/",
    "language": "TypeScript",
-   "stars": 0,
+   "stars": 1,
    "fork": false,
    "archived": false,
    "pushedAt": "2026-02-17T11:28:40Z",
@@ -971,15 +983,6 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "react-slash",
-   "version": "0.8.5",
-   "description": "Tiny useReducer / jsx element naming oriented react helper library.",
-   "date": "2020-10-03T03:51:11.330Z",
-   "url": "https://www.npmjs.com/package/react-slash",
-   "repo": "react-slash",
-   "homepage": "https://github.com/Pengeszikra/react-slash#readme"
-  },
-  {
    "name": "typerdux",
    "version": "0.0.7",
    "description": "react state handling helper based on useReducer and typescript",
@@ -987,6 +990,15 @@
    "url": "https://www.npmjs.com/package/typerdux",
    "repo": null,
    "homepage": ""
+  },
+  {
+   "name": "react-slash",
+   "version": "0.8.5",
+   "description": "Tiny useReducer / jsx element naming oriented react helper library.",
+   "date": "2020-10-03T03:51:11.330Z",
+   "url": "https://www.npmjs.com/package/react-slash",
+   "repo": "react-slash",
+   "homepage": "https://github.com/Pengeszikra/react-slash#readme"
   },
   {
    "name": "jsdoc-duck",
@@ -1070,15 +1082,6 @@
    "homepage": "https://github.com/Pengeszikra/react-troll#readme"
   },
   {
-   "name": "preact-slash",
-   "version": "0.8.4",
-   "description": "Tiny useReducer / jsx element naming oriented preact helper library.",
-   "date": "2020-02-19T05:59:53.686Z",
-   "url": "https://www.npmjs.com/package/preact-slash",
-   "repo": "react-slash",
-   "homepage": "https://github.com/Pengeszikra/react-slash#readme"
-  },
-  {
    "name": "fencer",
    "version": "0.0.2",
    "description": "Experimental functional JSX framework",
@@ -1095,6 +1098,15 @@
    "url": "https://www.npmjs.com/package/marker-editor",
    "repo": "marker",
    "homepage": "https://github.com/Pengeszikra/marker#readme"
+  },
+  {
+   "name": "preact-slash",
+   "version": "0.8.4",
+   "description": "Tiny useReducer / jsx element naming oriented preact helper library.",
+   "date": "2020-02-19T05:59:53.686Z",
+   "url": "https://www.npmjs.com/package/preact-slash",
+   "repo": "react-slash",
+   "homepage": "https://github.com/Pengeszikra/react-slash#readme"
   },
   {
    "name": "marker-edit",
