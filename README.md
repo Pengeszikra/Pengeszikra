@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 <br>
 <a href="https://dev.to/pengeszikra/3draft-vr-to-terminal-hexaw-to-rust-497h"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5ras3p687941qxmea2uh.png" alt="" width="420"></a><br>
 This is a submission for the MLH x DEV Writing Challenge I am not sure. What I...<br>
-<sub>2 min read · ♡ 3 · #mlhacks #devchallenge #hackathon</sub><br>
+<sub>2 min read · ♡ 8 · #mlhacks #devchallenge #hackathon</sub><br>
 <a href="https://dev.to/pengeszikra/3draft-vr-to-terminal-hexaw-to-rust-497h">Read on dev.to →</a>
 <br><br>
 </details>
@@ -40,7 +40,7 @@ This is a submission for the MLH x DEV Writing Challenge I am not sure. What I..
 <br>
 <a href="https://dev.to/thethirdcup/independet-programming-fn4"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4wrxx32skmusektmsfn8.png" alt="" width="420"></a><br>
 Looking back, I've been on quite an interesting journey with Spider-Paint. Strangely enough, one idea...<br>
-<sub>5 min read · ♡ 7 · #discuss #programming #mentalhealth</sub><br>
+<sub>5 min read · ♡ 16 · #discuss #programming #mentalhealth</sub><br>
 <a href="https://dev.to/thethirdcup/independet-programming-fn4">Read on dev.to →</a>
 <br><br>
 </details>
@@ -49,7 +49,7 @@ Looking back, I've been on quite an interesting journey with Spider-Paint. Stran
 <summary><code>2026-11-28</code> <b>Black Hole Benchmark</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 Black Hole Benchmark — A Vibe Coding Race Building on the Spider-Paint CLI/Deno version,...<br>
-<sub>4 min read · ♡ 13 · #rust #discuss #performance #cli</sub><br>
+<sub>4 min read · ♡ 23 · #rust #discuss #performance #cli</sub><br>
 <a href="https://dev.to/startupcafe/black-hole-benchmark-5cef">Read on dev.to →</a>
 <br><br>
 </details>
@@ -59,7 +59,7 @@ Black Hole Benchmark — A Vibe Coding Race Building on the Spider-Paint CLI/Den
 <br>
 Just a hyper quick video showcase about my spide-painter working in terminal a two way: git clone...<br>
 🧩 <a href="https://github.com/Pengeszikra/Spider-Paint"><code>Spider-Paint</code></a><br>
-<sub>1 min read · ♡ 27 · #claude #discuss #linux #deno</sub><br>
+<sub>1 min read · ♡ 29 · #claude #discuss #linux #deno</sub><br>
 <a href="https://dev.to/startupcafe/3draft-terminal-based-3d-editor-4koa">Read on dev.to →</a>
 <br><br>
 </details>
