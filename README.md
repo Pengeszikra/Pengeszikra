@@ -26,6 +26,16 @@ Here are some ideas to get you started:
 <br>
 
 <details>
+<summary><code>2026-11-30</code> <b>cargo install spi3derr</b> · <sub>new — not on the map yet</sub></summary>
+<br>
+<a href="https://dev.to/startupcafe/cargo-install-spi3derr-4e4f"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2bu78843hacjztax26ll.png" alt="" width="420"></a><br>
+cargo install spi3derr Enter fullscreen mode Exit fullscreen mode ...<br>
+<sub>1 min read · ♡ 23 · #rust #cli #showdev #discuss</sub><br>
+<a href="https://dev.to/startupcafe/cargo-install-spi3derr-4e4f">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
 <summary><code>2026-11-28</code> <b>3Draft: VR to terminal, hexaw to rust</b> · <sub>Spider Paint → Rust</sub></summary>
 <br>
 <a href="https://dev.to/pengeszikra/3draft-vr-to-terminal-hexaw-to-rust-497h"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5ras3p687941qxmea2uh.png" alt="" width="420"></a><br>
@@ -69,7 +79,7 @@ Just a hyper quick video showcase about my spide-painter working in terminal a t
 <br>
 <a href="https://dev.to/thethirdcup/home-office-nightmare-2ja0"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fut13ys6b3gx2vbwohd2u.png" alt="" width="420"></a><br>
 I Constantly Try to Survive Reality Maybe that's why I built an entire universe, including a...<br>
-<sub>2 min read · ♡ 61 · #discuss #mentalhealth #productivity</sub><br>
+<sub>2 min read · ♡ 62 · #discuss #mentalhealth #productivity</sub><br>
 <a href="https://dev.to/thethirdcup/home-office-nightmare-2ja0">Read on dev.to →</a>
 <br><br>
 </details>
@@ -90,15 +100,6 @@ I Constantly Try to Survive Reality Maybe that's why I built an entire universe,
 Thorns &amp;amp; Roots — A Company of One I founded Thorns &amp;amp; Roots because the competition...<br>
 <sub>2 min read · ♡ 12 · #webdev #programming #startup #career</sub><br>
 <a href="https://dev.to/pengeszikra/3draft-thorn-roots-4cam">Read on dev.to →</a>
-<br><br>
-</details>
-
-<details>
-<summary><code>2026-11-22</code> <b>3Draft : Game Engine Targetting System</b> · <sub>Five Percent · 3Draft</sub></summary>
-<br>
-Spider Paint capability not limited to serve my VR program, fare beyond that it is capable...<br>
-<sub>2 min read · ♡ 21 · #webdev #gamedev #basic #showdev</sub><br>
-<a href="https://dev.to/pengeszikra/3draft-game-engine-targetting-system-4gfp">Read on dev.to →</a>
 <br><br>
 </details>
 
