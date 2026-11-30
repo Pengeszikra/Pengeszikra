@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 <br>
 <a href="https://dev.to/pengeszikra/3draft-vr-to-terminal-hexaw-to-rust-497h"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5ras3p687941qxmea2uh.png" alt="" width="420"></a><br>
 This is a submission for the MLH x DEV Writing Challenge I am not sure. What I...<br>
-<sub>2 min read · ♡ 8 · #mlhacks #devchallenge #hackathon</sub><br>
+<sub>2 min read · ♡ 13 · #mlhacks #devchallenge #hackathon</sub><br>
 <a href="https://dev.to/pengeszikra/3draft-vr-to-terminal-hexaw-to-rust-497h">Read on dev.to →</a>
 <br><br>
 </details>
@@ -40,7 +40,7 @@ This is a submission for the MLH x DEV Writing Challenge I am not sure. What I..
 <br>
 <a href="https://dev.to/thethirdcup/independet-programming-fn4"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4wrxx32skmusektmsfn8.png" alt="" width="420"></a><br>
 Looking back, I've been on quite an interesting journey with Spider-Paint. Strangely enough, one idea...<br>
-<sub>5 min read · ♡ 18 · #discuss #programming #mentalhealth</sub><br>
+<sub>5 min read · ♡ 19 · #discuss #programming #mentalhealth</sub><br>
 <a href="https://dev.to/thethirdcup/independet-programming-fn4">Read on dev.to →</a>
 <br><br>
 </details>
@@ -111,7 +111,7 @@ Spider Paint capability not limited to serve my VR program, fare beyond that it 
 
 - <a href="https://www.npmjs.com/package/spider-paint">📦 <code>spider-paint</code></a> <img src="https://img.shields.io/npm/v/spider-paint?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Spider Paint: the test and community workshop of the 3Draft engine (custom MCP test program)
 - <a href="https://www.npmjs.com/package/spi3der">📦 <code>spi3der</code></a> <img src="https://img.shields.io/npm/v/spi3der?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Browser-native 3D scene building, WebXR and ViRtuSH, based on 3Draft
-- <a href="https://github.com/Pengeszikra/marker"><code>marker</code></a> <sub>HTML · <a href="https://marker-nu.vercel.app">live ↗</a></sub> — markdown first pure html editor web component<br><a href="https://www.npmjs.com/package/marker-editor">📦 <code>marker-editor</code></a> <img src="https://img.shields.io/npm/v/marker-editor?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> · <a href="https://www.npmjs.com/package/marker-edit">📦 <code>marker-edit</code></a> <img src="https://img.shields.io/npm/v/marker-edit?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
+- <a href="https://github.com/Pengeszikra/marker"><code>marker</code></a> <sub>HTML · <a href="https://marker-nu.vercel.app">live ↗</a></sub> — markdown first pure html editor web component<br><a href="https://www.npmjs.com/package/marker-edit">📦 <code>marker-edit</code></a> <img src="https://img.shields.io/npm/v/marker-edit?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> · <a href="https://www.npmjs.com/package/marker-editor">📦 <code>marker-editor</code></a> <img src="https://img.shields.io/npm/v/marker-editor?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://github.com/Pengeszikra/qwik-saga"><code>qwik-saga</code></a> <sub>TypeScript</sub> — redux-saga like process handling for qwik<br><a href="https://www.npmjs.com/package/qwik-saga">📦 <code>qwik-saga</code></a> <img src="https://img.shields.io/npm/v/qwik-saga?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://www.npmjs.com/package/typerdux">📦 <code>typerdux</code></a> <img src="https://img.shields.io/npm/v/typerdux?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — react state handling helper based on useReducer and typescript
 - <a href="https://github.com/Pengeszikra/react-slash"><code>react-slash</code></a> <sub>JavaScript</sub> — Tiny useReducer / jsx element naming oriented react helper library.<br><a href="https://www.npmjs.com/package/react-slash">📦 <code>react-slash</code></a> <img src="https://img.shields.io/npm/v/react-slash?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> · <a href="https://www.npmjs.com/package/preact-slash">📦 <code>preact-slash</code></a> <img src="https://img.shields.io/npm/v/preact-slash?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
