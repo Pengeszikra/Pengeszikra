@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 <br>
 <a href="https://dev.to/startupcafe/cargo-install-spi3derr-4e4f"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2bu78843hacjztax26ll.png" alt="" width="420"></a><br>
 cargo install spi3derr Enter fullscreen mode Exit fullscreen mode ...<br>
-<sub>1 min read · ♡ 25 · #rust #cli #showdev #discuss</sub><br>
+<sub>1 min read · ♡ 28 · #rust #cli #showdev #discuss</sub><br>
 <a href="https://dev.to/startupcafe/cargo-install-spi3derr-4e4f">Read on dev.to →</a>
 <br><br>
 </details>
@@ -69,7 +69,7 @@ Black Hole Benchmark — A Vibe Coding Race Building on the Spider-Paint CLI/Den
 <br>
 Just a hyper quick video showcase about my spide-painter working in terminal a two way: git clone...<br>
 🧩 <a href="https://github.com/Pengeszikra/Spider-Paint"><code>Spider-Paint</code></a><br>
-<sub>1 min read · ♡ 29 · #claude #discuss #linux #deno</sub><br>
+<sub>1 min read · ♡ 30 · #claude #discuss #linux #deno</sub><br>
 <a href="https://dev.to/startupcafe/3draft-terminal-based-3d-editor-4koa">Read on dev.to →</a>
 <br><br>
 </details>
