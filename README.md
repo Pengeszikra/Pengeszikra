@@ -26,6 +26,16 @@ Here are some ideas to get you started:
 <br>
 
 <details>
+<summary><code>2026-12-02</code> <b>View from my coffee shop</b> · <sub>new — not on the map yet</sub></summary>
+<br>
+<a href="https://dev.to/thethirdcup/view-from-my-coffee-shop-5hjb"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5k4dzmffe7z9f6z8tqql.png" alt="" width="420"></a><br>
+Just figure out where I plan to open my coffee shop! cargo install spi3desker Enter...<br>
+<sub>1 min read · ♡ 10 · #rust #architecture #coding #discuss</sub><br>
+<a href="https://dev.to/thethirdcup/view-from-my-coffee-shop-5hjb">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
 <summary><code>2026-11-30</code> <b>cargo install spi3derr</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 <a href="https://dev.to/startupcafe/cargo-install-spi3derr-4e4f"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2bu78843hacjztax26ll.png" alt="" width="420"></a><br>
@@ -90,16 +100,6 @@ I Constantly Try to Survive Reality Maybe that's why I built an entire universe,
 ...<br>
 <sub>2 min read · ♡ 14 · #webdev #ai #productivity #vibecoding</sub><br>
 <a href="https://dev.to/pengeszikra/3draft-1-million-vr-quest-2plg">Read on dev.to →</a>
-<br><br>
-</details>
-
-<details>
-<summary><code>2026-11-22</code> <b>3Draft : Thorn &amp; Roots</b> · <sub>Five Percent · 3Draft</sub></summary>
-<br>
-<a href="https://dev.to/pengeszikra/3draft-thorn-roots-4cam"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsl0x35sjlweodk9m1faq.png" alt="" width="420"></a><br>
-Thorns &amp;amp; Roots — A Company of One I founded Thorns &amp;amp; Roots because the competition...<br>
-<sub>2 min read · ♡ 12 · #webdev #programming #startup #career</sub><br>
-<a href="https://dev.to/pengeszikra/3draft-thorn-roots-4cam">Read on dev.to →</a>
 <br><br>
 </details>
 
