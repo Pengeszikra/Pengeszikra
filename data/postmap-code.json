@@ -1,30 +1,6 @@
 {
- "generatedAt": "2026-12-02T16:34:36.151Z",
+ "generatedAt": "2026-12-02T20:32:04.772Z",
  "repos": [
-  {
-   "name": "tuskek-es-gyokerek",
-   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
-   "description": "Tüskék és Gyökerek - Independent Software Workshop",
-   "homepage": "https://tuskek-es-gyokerek.vercel.app",
-   "language": "HTML",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-02T12:57:41Z",
-   "topics": []
-  },
-  {
-   "name": "Pengeszikra",
-   "url": "https://github.com/Pengeszikra/Pengeszikra",
-   "description": "",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-02T12:41:05Z",
-   "topics": []
-  },
   {
    "name": "spi3desker",
    "url": "https://github.com/Pengeszikra/spi3desker",
@@ -34,7 +10,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-02T10:48:52Z",
+   "pushedAt": "2026-12-02T19:09:38Z",
    "topics": []
   },
   {
@@ -46,7 +22,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-02T10:48:07Z",
+   "pushedAt": "2026-12-02T19:09:28Z",
    "topics": []
   },
   {
@@ -58,7 +34,31 @@
    "stars": 1,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-01T17:27:58Z",
+   "pushedAt": "2026-12-02T17:00:29Z",
+   "topics": []
+  },
+  {
+   "name": "Pengeszikra",
+   "url": "https://github.com/Pengeszikra/Pengeszikra",
+   "description": "",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-02T16:34:37Z",
+   "topics": []
+  },
+  {
+   "name": "tuskek-es-gyokerek",
+   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
+   "description": "Tüskék és Gyökerek - Independent Software Workshop",
+   "homepage": "https://tuskek-es-gyokerek.vercel.app",
+   "language": "HTML",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-02T12:57:41Z",
    "topics": []
   },
   {
@@ -954,9 +954,9 @@
   },
   {
    "name": "spider-paint",
-   "version": "26.12.1002",
+   "version": "26.12.2002",
    "description": "Spider Paint: the test and community workshop of the 3Draft engine (custom MCP test program)",
-   "date": "2026-12-01T12:18:40.552Z",
+   "date": "2026-12-02T17:04:35.298Z",
    "url": "https://www.npmjs.com/package/spider-paint",
    "repo": null,
    "homepage": ""
@@ -1070,15 +1070,6 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "react-troll",
-   "version": "0.0.4",
-   "description": "react useReducer organizator",
-   "date": "2020-11-05T21:24:18.642Z",
-   "url": "https://www.npmjs.com/package/react-troll",
-   "repo": "react-troll",
-   "homepage": "https://github.com/Pengeszikra/react-troll#readme"
-  },
-  {
    "name": "qwik-saga",
    "version": "0.0.1",
    "description": "react minimal typesafe state handling even with saga",
@@ -1097,13 +1088,22 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "preact-slash",
-   "version": "0.8.4",
-   "description": "Tiny useReducer / jsx element naming oriented preact helper library.",
-   "date": "2020-02-19T05:59:53.686Z",
-   "url": "https://www.npmjs.com/package/preact-slash",
-   "repo": "react-slash",
-   "homepage": "https://github.com/Pengeszikra/react-slash#readme"
+   "name": "react-troll",
+   "version": "0.0.4",
+   "description": "react useReducer organizator",
+   "date": "2020-11-05T21:24:18.642Z",
+   "url": "https://www.npmjs.com/package/react-troll",
+   "repo": "react-troll",
+   "homepage": "https://github.com/Pengeszikra/react-troll#readme"
+  },
+  {
+   "name": "marker-edit",
+   "version": "0.0.3",
+   "description": "pure HTML markdown editor",
+   "date": "2024-12-11T09:00:58.382Z",
+   "url": "https://www.npmjs.com/package/marker-edit",
+   "repo": "marker",
+   "homepage": "https://github.com/Pengeszikra/marker#readme"
   },
   {
    "name": "@pengeszikra/typescript-darwin-arm64",
@@ -1115,20 +1115,20 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
+   "name": "preact-slash",
+   "version": "0.8.4",
+   "description": "Tiny useReducer / jsx element naming oriented preact helper library.",
+   "date": "2020-02-19T05:59:53.686Z",
+   "url": "https://www.npmjs.com/package/preact-slash",
+   "repo": "react-slash",
+   "homepage": "https://github.com/Pengeszikra/react-slash#readme"
+  },
+  {
    "name": "marker-editor",
    "version": "0.0.1",
    "description": "pure HTML markdown editor",
    "date": "2024-12-11T08:30:22.976Z",
    "url": "https://www.npmjs.com/package/marker-editor",
-   "repo": "marker",
-   "homepage": "https://github.com/Pengeszikra/marker#readme"
-  },
-  {
-   "name": "marker-edit",
-   "version": "0.0.3",
-   "description": "pure HTML markdown editor",
-   "date": "2024-12-11T09:00:58.382Z",
-   "url": "https://www.npmjs.com/package/marker-edit",
    "repo": "marker",
    "homepage": "https://github.com/Pengeszikra/marker#readme"
   },
