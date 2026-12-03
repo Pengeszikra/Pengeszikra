@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T16:35:04.124Z",
+ "generatedAt": "2026-12-03T20:32:03.178Z",
  "repos": [
   {
    "name": "3draft-models",
@@ -10,7 +10,55 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-03T16:31:35Z",
+   "pushedAt": "2026-12-03T19:22:02Z",
+   "topics": []
+  },
+  {
+   "name": "spi3derr",
+   "url": "https://github.com/Pengeszikra/spi3derr",
+   "description": "Rust based spi3der",
+   "homepage": "",
+   "language": "Rust",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-03T19:21:59Z",
+   "topics": []
+  },
+  {
+   "name": "spi3der",
+   "url": "https://github.com/Pengeszikra/spi3der",
+   "description": "MCP capable 3D workshop based on spider-painter, 3Draft, 5%",
+   "homepage": "",
+   "language": "Roff",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-03T19:21:56Z",
+   "topics": []
+  },
+  {
+   "name": "3Draft",
+   "url": "https://github.com/Pengeszikra/3Draft",
+   "description": "Minimalist AI first 3D engine",
+   "homepage": "",
+   "language": "HTML",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-03T19:21:53Z",
+   "topics": []
+  },
+  {
+   "name": "Spider-Paint",
+   "url": "https://github.com/Pengeszikra/Spider-Paint",
+   "description": "Based on 3Draft independent 3D 3editor. Was in 2012 a lightweight 3D test scene builder program based on Three.js / webGL with a little Big Bum animation",
+   "homepage": "https://spider-paint.vercel.app",
+   "language": "Roff",
+   "stars": 1,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-03T19:21:51Z",
    "topics": []
   },
   {
@@ -22,7 +70,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-03T12:41:35Z",
+   "pushedAt": "2026-12-03T16:35:05Z",
    "topics": []
   },
   {
@@ -47,54 +95,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-02T21:40:12Z",
-   "topics": []
-  },
-  {
-   "name": "spi3derr",
-   "url": "https://github.com/Pengeszikra/spi3derr",
-   "description": "Rust based spi3der",
-   "homepage": "",
-   "language": "Rust",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-02T21:39:58Z",
-   "topics": []
-  },
-  {
-   "name": "Spider-Paint",
-   "url": "https://github.com/Pengeszikra/Spider-Paint",
-   "description": "Based on 3Draft independent 3D 3editor. Was in 2012 a lightweight 3D test scene builder program based on Three.js / webGL with a little Big Bum animation",
-   "homepage": "https://spider-paint.vercel.app",
-   "language": "Roff",
-   "stars": 1,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-02T21:37:05Z",
-   "topics": []
-  },
-  {
-   "name": "spi3der",
-   "url": "https://github.com/Pengeszikra/spi3der",
-   "description": "MCP capable 3D workshop based on spider-painter, 3Draft, 5%",
-   "homepage": "",
-   "language": "Roff",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-02T21:13:05Z",
-   "topics": []
-  },
-  {
-   "name": "3Draft",
-   "url": "https://github.com/Pengeszikra/3Draft",
-   "description": "Minimalist AI first 3D engine",
-   "homepage": "",
-   "language": "HTML",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-01T17:11:02Z",
    "topics": []
   },
   {
