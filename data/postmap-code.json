@@ -1,6 +1,30 @@
 {
- "generatedAt": "2026-12-03T00:59:28.409Z",
+ "generatedAt": "2026-12-03T04:35:25.841Z",
  "repos": [
+  {
+   "name": "tuskek-es-gyokerek",
+   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
+   "description": "Tüskék és Gyökerek - Independent Software Workshop",
+   "homepage": "https://tuskek-es-gyokerek.vercel.app",
+   "language": "HTML",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-03T04:31:34Z",
+   "topics": []
+  },
+  {
+   "name": "Pengeszikra",
+   "url": "https://github.com/Pengeszikra/Pengeszikra",
+   "description": "",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-03T00:59:29Z",
+   "topics": []
+  },
   {
    "name": "spi3desker",
    "url": "https://github.com/Pengeszikra/spi3desker",
@@ -47,30 +71,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-02T21:13:05Z",
-   "topics": []
-  },
-  {
-   "name": "Pengeszikra",
-   "url": "https://github.com/Pengeszikra/Pengeszikra",
-   "description": "",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-02T20:32:06Z",
-   "topics": []
-  },
-  {
-   "name": "tuskek-es-gyokerek",
-   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
-   "description": "Tüskék és Gyökerek - Independent Software Workshop",
-   "homepage": "https://tuskek-es-gyokerek.vercel.app",
-   "language": "HTML",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-02T12:57:41Z",
    "topics": []
   },
   {
@@ -998,15 +998,6 @@
    "homepage": "https://github.com/Pengeszikra/react-state-factory#readme"
   },
   {
-   "name": "react-slash",
-   "version": "0.8.5",
-   "description": "Tiny useReducer / jsx element naming oriented react helper library.",
-   "date": "2020-10-03T03:51:11.330Z",
-   "url": "https://www.npmjs.com/package/react-slash",
-   "repo": "react-slash",
-   "homepage": "https://github.com/Pengeszikra/react-slash#readme"
-  },
-  {
    "name": "typerdux",
    "version": "0.0.7",
    "description": "react state handling helper based on useReducer and typescript",
@@ -1023,6 +1014,15 @@
    "url": "https://www.npmjs.com/package/jsdoc-duck",
    "repo": "jsdoc-duck",
    "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
+  },
+  {
+   "name": "react-slash",
+   "version": "0.8.5",
+   "description": "Tiny useReducer / jsx element naming oriented react helper library.",
+   "date": "2020-10-03T03:51:11.330Z",
+   "url": "https://www.npmjs.com/package/react-slash",
+   "repo": "react-slash",
+   "homepage": "https://github.com/Pengeszikra/react-slash#readme"
   },
   {
    "name": "@pengeszikra/typescript",

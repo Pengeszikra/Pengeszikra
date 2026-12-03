@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 <br>
 <a href="https://dev.to/thethirdcup/view-from-my-coffee-shop-5hjb"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5k4dzmffe7z9f6z8tqql.png" alt="" width="420"></a><br>
 Just figure out where I plan to open my coffee shop! cargo install spi3desker Enter...<br>
-<sub>1 min read · ♡ 27 · #rust #architecture #coding #discuss</sub><br>
+<sub>1 min read · ♡ 28 · #rust #architecture #coding #discuss</sub><br>
 <a href="https://dev.to/thethirdcup/view-from-my-coffee-shop-5hjb">Read on dev.to →</a>
 <br><br>
 </details>
@@ -69,7 +69,7 @@ Looking back, I've been on quite an interesting journey with Spider-Paint. Stran
 <summary><code>2026-11-28</code> <b>Black Hole Benchmark</b> · <sub>Spider Paint → Rust</sub></summary>
 <br>
 Black Hole Benchmark — A Vibe Coding Race Building on the Spider-Paint CLI/Deno version,...<br>
-<sub>4 min read · ♡ 29 · #rust #discuss #performance #cli</sub><br>
+<sub>4 min read · ♡ 30 · #rust #discuss #performance #cli</sub><br>
 <a href="https://dev.to/startupcafe/black-hole-benchmark-5cef">Read on dev.to →</a>
 <br><br>
 </details>
