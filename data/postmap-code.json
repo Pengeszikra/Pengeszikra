@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T20:32:04.772Z",
+ "generatedAt": "2026-12-03T00:59:28.409Z",
  "repos": [
   {
    "name": "spi3desker",
@@ -10,7 +10,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-02T19:09:38Z",
+   "pushedAt": "2026-12-02T21:40:12Z",
    "topics": []
   },
   {
@@ -22,7 +22,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-02T19:09:28Z",
+   "pushedAt": "2026-12-02T21:39:58Z",
    "topics": []
   },
   {
@@ -34,7 +34,19 @@
    "stars": 1,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-02T17:00:29Z",
+   "pushedAt": "2026-12-02T21:37:05Z",
+   "topics": []
+  },
+  {
+   "name": "spi3der",
+   "url": "https://github.com/Pengeszikra/spi3der",
+   "description": "MCP capable 3D workshop based on spider-painter, 3Draft, 5%",
+   "homepage": "",
+   "language": "Roff",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-02T21:13:05Z",
    "topics": []
   },
   {
@@ -46,7 +58,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-02T16:34:37Z",
+   "pushedAt": "2026-12-02T20:32:06Z",
    "topics": []
   },
   {
@@ -71,18 +83,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-01T17:11:02Z",
-   "topics": []
-  },
-  {
-   "name": "spi3der",
-   "url": "https://github.com/Pengeszikra/spi3der",
-   "description": "MCP capable 3D workshop based on spider-painter, 3Draft, 5%",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-01T17:06:40Z",
    "topics": []
   },
   {
@@ -1007,15 +1007,6 @@
    "homepage": "https://github.com/Pengeszikra/react-slash#readme"
   },
   {
-   "name": "@pengeszikra/typescript",
-   "version": "7.1.0-pipeline.1",
-   "description": "Experimental TypeScript compiler with a type-safe, single-input pipeline operator for TS and TSX",
-   "date": "2026-09-30T20:32:36.103Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "typerdux",
    "version": "0.0.7",
    "description": "react state handling helper based on useReducer and typescript",
@@ -1034,20 +1025,20 @@
    "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
   },
   {
+   "name": "@pengeszikra/typescript",
+   "version": "7.1.0-pipeline.1",
+   "description": "Experimental TypeScript compiler with a type-safe, single-input pipeline operator for TS and TSX",
+   "date": "2026-09-30T20:32:36.103Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
    "name": "@pengeszikra/typescript-darwin-x64",
    "version": "7.1.0-pipeline.1",
    "description": "Native darwin-x64 compiler for the TypeScript unary pipeline POC",
    "date": "2026-09-30T20:31:41.377Z",
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-darwin-x64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
-   "name": "@pengeszikra/typescript-linux-x64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native linux-x64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:13.529Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-x64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
@@ -1061,15 +1052,6 @@
    "homepage": "https://github.com/Pengeszikra/mordorjs#readme"
   },
   {
-   "name": "@pengeszikra/typescript-linux-arm64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native linux-arm64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:19.921Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-arm64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "qwik-saga",
    "version": "0.0.1",
    "description": "react minimal typesafe state handling even with saga",
@@ -1079,11 +1061,11 @@
    "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
   },
   {
-   "name": "@pengeszikra/typescript-win32-x64",
+   "name": "@pengeszikra/typescript-linux-x64",
    "version": "7.1.0-pipeline.1",
-   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:27.260Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
+   "description": "Native linux-x64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:13.529Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-x64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
@@ -1097,13 +1079,13 @@
    "homepage": "https://github.com/Pengeszikra/react-troll#readme"
   },
   {
-   "name": "marker-edit",
-   "version": "0.0.3",
-   "description": "pure HTML markdown editor",
-   "date": "2024-12-11T09:00:58.382Z",
-   "url": "https://www.npmjs.com/package/marker-edit",
-   "repo": "marker",
-   "homepage": "https://github.com/Pengeszikra/marker#readme"
+   "name": "@pengeszikra/typescript-win32-x64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:27.260Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
    "name": "@pengeszikra/typescript-darwin-arm64",
@@ -1115,13 +1097,22 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "preact-slash",
-   "version": "0.8.4",
-   "description": "Tiny useReducer / jsx element naming oriented preact helper library.",
-   "date": "2020-02-19T05:59:53.686Z",
-   "url": "https://www.npmjs.com/package/preact-slash",
-   "repo": "react-slash",
-   "homepage": "https://github.com/Pengeszikra/react-slash#readme"
+   "name": "@pengeszikra/typescript-linux-arm64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native linux-arm64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:19.921Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-arm64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "marker-edit",
+   "version": "0.0.3",
+   "description": "pure HTML markdown editor",
+   "date": "2024-12-11T09:00:58.382Z",
+   "url": "https://www.npmjs.com/package/marker-edit",
+   "repo": "marker",
+   "homepage": "https://github.com/Pengeszikra/marker#readme"
   },
   {
    "name": "marker-editor",
@@ -1131,6 +1122,15 @@
    "url": "https://www.npmjs.com/package/marker-editor",
    "repo": "marker",
    "homepage": "https://github.com/Pengeszikra/marker#readme"
+  },
+  {
+   "name": "preact-slash",
+   "version": "0.8.4",
+   "description": "Tiny useReducer / jsx element naming oriented preact helper library.",
+   "date": "2020-02-19T05:59:53.686Z",
+   "url": "https://www.npmjs.com/package/preact-slash",
+   "repo": "react-slash",
+   "homepage": "https://github.com/Pengeszikra/react-slash#readme"
   },
   {
    "name": "@pengeszikra/typescript-win32-arm64",
