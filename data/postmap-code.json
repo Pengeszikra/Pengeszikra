@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-04T04:27:24.327Z",
+ "generatedAt": "2026-12-04T08:28:34.404Z",
  "repos": [
   {
-   "name": "tuskek-es-gyokerek",
-   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
-   "description": "Tüskék és Gyökerek - Independent Software Workshop",
-   "homepage": "https://tuskek-es-gyokerek.vercel.app",
-   "language": "HTML",
-   "stars": 0,
+   "name": "Spider-Paint",
+   "url": "https://github.com/Pengeszikra/Spider-Paint",
+   "description": "Based on 3Draft independent 3D 3editor. Was in 2012 a lightweight 3D test scene builder program based on Three.js / webGL with a little Big Bum animation",
+   "homepage": "https://spider-paint.vercel.app",
+   "language": "Roff",
+   "stars": 1,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-04T04:23:49Z",
+   "pushedAt": "2026-12-04T07:50:07Z",
    "topics": []
   },
   {
@@ -22,19 +22,19 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-04T01:14:11Z",
+   "pushedAt": "2026-12-04T04:27:25Z",
    "topics": []
   },
   {
-   "name": "Spider-Paint",
-   "url": "https://github.com/Pengeszikra/Spider-Paint",
-   "description": "Based on 3Draft independent 3D 3editor. Was in 2012 a lightweight 3D test scene builder program based on Three.js / webGL with a little Big Bum animation",
-   "homepage": "https://spider-paint.vercel.app",
-   "language": "Roff",
-   "stars": 1,
+   "name": "tuskek-es-gyokerek",
+   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
+   "description": "Tüskék és Gyökerek - Independent Software Workshop",
+   "homepage": "https://tuskek-es-gyokerek.vercel.app",
+   "language": "HTML",
+   "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-04T00:09:42Z",
+   "pushedAt": "2026-12-04T04:23:49Z",
    "topics": []
   },
   {
