@@ -26,11 +26,21 @@ Here are some ideas to get you started:
 <br>
 
 <details>
+<summary><code>2026-12-05</code> <b>Illusionist reveal their cards! The mysterry of the 3 words CV!</b> · <sub>new — not on the map yet</sub></summary>
+<br>
+<a href="https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F97t74j2nuq9oopwpzrag.png" alt="" width="420"></a><br>
+I'm afraid I like to phrase things far too cryptically, and of course nobody takes the time to dig...<br>
+<sub>4 min read · ♡ 31 · #discuss #programming #beginners #architecture</sub><br>
+<a href="https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
 <summary><code>2026-12-02</code> <b>View from my coffee shop</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 <a href="https://dev.to/thethirdcup/view-from-my-coffee-shop-5hjb"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5k4dzmffe7z9f6z8tqql.png" alt="" width="420"></a><br>
 Just figure out where I plan to open my coffee shop! cargo install spi3desker Enter...<br>
-<sub>1 min read · ♡ 30 · #rust #architecture #coding #discuss</sub><br>
+<sub>1 min read · ♡ 32 · #rust #architecture #coding #discuss</sub><br>
 <a href="https://dev.to/thethirdcup/view-from-my-coffee-shop-5hjb">Read on dev.to →</a>
 <br><br>
 </details>
@@ -40,7 +50,7 @@ Just figure out where I plan to open my coffee shop! cargo install spi3desker En
 <br>
 <a href="https://dev.to/startupcafe/cargo-install-spi3derr-4e4f"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2bu78843hacjztax26ll.png" alt="" width="420"></a><br>
 cargo install spi3derr Enter fullscreen mode Exit fullscreen mode ...<br>
-<sub>1 min read · ♡ 28 · #rust #cli #showdev #discuss</sub><br>
+<sub>1 min read · ♡ 29 · #rust #cli #showdev #discuss</sub><br>
 <a href="https://dev.to/startupcafe/cargo-install-spi3derr-4e4f">Read on dev.to →</a>
 <br><br>
 </details>
@@ -50,7 +60,7 @@ cargo install spi3derr Enter fullscreen mode Exit fullscreen mode ...<br>
 <br>
 <a href="https://dev.to/pengeszikra/3draft-vr-to-terminal-hexaw-to-rust-497h"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5ras3p687941qxmea2uh.png" alt="" width="420"></a><br>
 This is a submission for the MLH x DEV Writing Challenge I am not sure. What I...<br>
-<sub>2 min read · ♡ 13 · #mlhacks #devchallenge #hackathon</sub><br>
+<sub>2 min read · ♡ 14 · #mlhacks #devchallenge #hackathon</sub><br>
 <a href="https://dev.to/pengeszikra/3draft-vr-to-terminal-hexaw-to-rust-497h">Read on dev.to →</a>
 <br><br>
 </details>
@@ -60,7 +70,7 @@ This is a submission for the MLH x DEV Writing Challenge I am not sure. What I..
 <br>
 <a href="https://dev.to/thethirdcup/independet-programming-fn4"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4wrxx32skmusektmsfn8.png" alt="" width="420"></a><br>
 Looking back, I've been on quite an interesting journey with Spider-Paint. Strangely enough, one idea...<br>
-<sub>5 min read · ♡ 19 · #discuss #programming #mentalhealth</sub><br>
+<sub>5 min read · ♡ 20 · #discuss #programming #mentalhealth</sub><br>
 <a href="https://dev.to/thethirdcup/independet-programming-fn4">Read on dev.to →</a>
 <br><br>
 </details>
@@ -91,15 +101,6 @@ Just a hyper quick video showcase about my spide-painter working in terminal a t
 I Constantly Try to Survive Reality Maybe that's why I built an entire universe, including a...<br>
 <sub>2 min read · ♡ 62 · #discuss #mentalhealth #productivity</sub><br>
 <a href="https://dev.to/thethirdcup/home-office-nightmare-2ja0">Read on dev.to →</a>
-<br><br>
-</details>
-
-<details>
-<summary><code>2026-11-23</code> <b>3Draft : $1 Million VR Quest</b> · <sub>Five Percent · 3Draft</sub></summary>
-<br>
-...<br>
-<sub>2 min read · ♡ 14 · #webdev #ai #productivity #vibecoding</sub><br>
-<a href="https://dev.to/pengeszikra/3draft-1-million-vr-quest-2plg">Read on dev.to →</a>
 <br><br>
 </details>
 
