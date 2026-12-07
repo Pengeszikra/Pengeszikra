@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T08:31:06.544Z",
+ "generatedAt": "2026-12-07T12:31:44.120Z",
  "repos": [
   {
    "name": "spider-diorama",
@@ -10,7 +10,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-07T07:36:53Z",
+   "pushedAt": "2026-12-07T10:22:35Z",
    "topics": []
   },
   {
@@ -22,67 +22,7 @@
    "stars": 1,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-07T07:35:52Z",
-   "topics": []
-  },
-  {
-   "name": "Pengeszikra",
-   "url": "https://github.com/Pengeszikra/Pengeszikra",
-   "description": "",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-07T04:30:31Z",
-   "topics": []
-  },
-  {
-   "name": "tuskek-es-gyokerek",
-   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
-   "description": "Tüskék és Gyökerek - Independent Software Workshop",
-   "homepage": "https://tuskek-es-gyokerek.vercel.app",
-   "language": "HTML",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-07T04:26:56Z",
-   "topics": []
-  },
-  {
-   "name": "3Draft",
-   "url": "https://github.com/Pengeszikra/3Draft",
-   "description": "Minimalist AI first 3D engine",
-   "homepage": "",
-   "language": "HTML",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-06T22:45:13Z",
-   "topics": []
-  },
-  {
-   "name": "spi3desker",
-   "url": "https://github.com/Pengeszikra/spi3desker",
-   "description": "Spider Paint 3D workshop desktop bye rust",
-   "homepage": "",
-   "language": "Rust",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-06T18:00:09Z",
-   "topics": []
-  },
-  {
-   "name": "spi3derr",
-   "url": "https://github.com/Pengeszikra/spi3derr",
-   "description": "Rust based spi3der",
-   "homepage": "",
-   "language": "Rust",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-06T17:59:45Z",
+   "pushedAt": "2026-12-07T10:22:23Z",
    "topics": []
   },
   {
@@ -94,7 +34,79 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-04T17:55:05Z",
+   "pushedAt": "2026-12-07T10:17:59Z",
+   "topics": []
+  },
+  {
+   "name": "tuskek-es-gyokerek",
+   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
+   "description": "Tüskék és Gyökerek - Independent Software Workshop",
+   "homepage": "https://tuskek-es-gyokerek.vercel.app",
+   "language": "HTML",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-07T10:01:44Z",
+   "topics": []
+  },
+  {
+   "name": "spi3derr",
+   "url": "https://github.com/Pengeszikra/spi3derr",
+   "description": "Rust based spi3der",
+   "homepage": "",
+   "language": "Rust",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-07T10:01:10Z",
+   "topics": []
+  },
+  {
+   "name": "3Drraft",
+   "url": "https://github.com/Pengeszikra/3Drraft",
+   "description": "Rust version of 3Draft coded by hexawer",
+   "homepage": "",
+   "language": "Rust",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-07T08:59:19Z",
+   "topics": []
+  },
+  {
+   "name": "3Draft",
+   "url": "https://github.com/Pengeszikra/3Draft",
+   "description": "Minimalist AI first 3D engine",
+   "homepage": "",
+   "language": "HTML",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-07T08:59:06Z",
+   "topics": []
+  },
+  {
+   "name": "spi3desker",
+   "url": "https://github.com/Pengeszikra/spi3desker",
+   "description": "Spider Paint 3D workshop desktop bye rust",
+   "homepage": "",
+   "language": "Rust",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-07T08:57:58Z",
+   "topics": []
+  },
+  {
+   "name": "Pengeszikra",
+   "url": "https://github.com/Pengeszikra/Pengeszikra",
+   "description": "",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-07T08:31:07Z",
    "topics": []
   },
   {
@@ -155,18 +167,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-11-29T17:36:51Z",
-   "topics": []
-  },
-  {
-   "name": "3Drraft",
-   "url": "https://github.com/Pengeszikra/3Drraft",
-   "description": "Rust version of 3Draft coded by hexawer",
-   "homepage": "",
-   "language": "Rust",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-11-28T17:14:36Z",
    "topics": []
   },
   {
@@ -957,9 +957,9 @@
  "packages": [
   {
    "name": "3draft",
-   "version": "26.12.6006",
+   "version": "26.12.7001",
    "description": "Minimalist AI first 3D engine: palette-texture, WASM core, WebGPU/WebGL2 renderer.",
-   "date": "2026-12-06T20:33:45.538Z",
+   "date": "2026-12-07T09:22:16.458Z",
    "url": "https://www.npmjs.com/package/3draft",
    "repo": "3Draft",
    "homepage": "https://github.com/Pengeszikra/3Draft#readme"
@@ -1073,15 +1073,6 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "qwik-saga",
-   "version": "0.0.1",
-   "description": "react minimal typesafe state handling even with saga",
-   "date": "2023-10-06T09:00:38.741Z",
-   "url": "https://www.npmjs.com/package/qwik-saga",
-   "repo": "qwik-saga",
-   "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
-  },
-  {
    "name": "react-troll",
    "version": "0.0.4",
    "description": "react useReducer organizator",
@@ -1089,6 +1080,15 @@
    "url": "https://www.npmjs.com/package/react-troll",
    "repo": "react-troll",
    "homepage": "https://github.com/Pengeszikra/react-troll#readme"
+  },
+  {
+   "name": "qwik-saga",
+   "version": "0.0.1",
+   "description": "react minimal typesafe state handling even with saga",
+   "date": "2023-10-06T09:00:38.741Z",
+   "url": "https://www.npmjs.com/package/qwik-saga",
+   "repo": "qwik-saga",
+   "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
   },
   {
    "name": "@pengeszikra/typescript-win32-x64",
