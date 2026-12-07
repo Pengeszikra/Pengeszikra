@@ -1,6 +1,54 @@
 {
- "generatedAt": "2026-12-07T16:27:06.213Z",
+ "generatedAt": "2026-12-07T20:25:35.854Z",
  "repos": [
+  {
+   "name": "spi3der",
+   "url": "https://github.com/Pengeszikra/spi3der",
+   "description": "MCP capable 3D workshop based on spider-painter, 3Draft, 5%",
+   "homepage": "",
+   "language": "Roff",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-07T19:02:31Z",
+   "topics": []
+  },
+  {
+   "name": "Spider-Paint",
+   "url": "https://github.com/Pengeszikra/Spider-Paint",
+   "description": "Based on 3Draft independent 3D 3editor. Was in 2012 a lightweight 3D test scene builder program based on Three.js / webGL with a little Big Bum animation",
+   "homepage": "https://spider-paint.vercel.app",
+   "language": "Roff",
+   "stars": 1,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-07T19:01:33Z",
+   "topics": []
+  },
+  {
+   "name": "spi3desker",
+   "url": "https://github.com/Pengeszikra/spi3desker",
+   "description": "Spider Paint 3D workshop desktop bye rust",
+   "homepage": "",
+   "language": "Rust",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-07T18:50:11Z",
+   "topics": []
+  },
+  {
+   "name": "spi3derr",
+   "url": "https://github.com/Pengeszikra/spi3derr",
+   "description": "Rust based spi3der",
+   "homepage": "",
+   "language": "Rust",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-07T18:49:47Z",
+   "topics": []
+  },
   {
    "name": "spider-diorama",
    "url": "https://github.com/Pengeszikra/spider-diorama",
@@ -10,7 +58,19 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-07T16:19:48Z",
+   "pushedAt": "2026-12-07T17:39:47Z",
+   "topics": []
+  },
+  {
+   "name": "Pengeszikra",
+   "url": "https://github.com/Pengeszikra/Pengeszikra",
+   "description": "",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-07T16:27:07Z",
    "topics": []
   },
   {
@@ -23,66 +83,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-07T16:19:44Z",
-   "topics": []
-  },
-  {
-   "name": "spi3desker",
-   "url": "https://github.com/Pengeszikra/spi3desker",
-   "description": "Spider Paint 3D workshop desktop bye rust",
-   "homepage": "",
-   "language": "Rust",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-07T16:18:36Z",
-   "topics": []
-  },
-  {
-   "name": "spi3der",
-   "url": "https://github.com/Pengeszikra/spi3der",
-   "description": "MCP capable 3D workshop based on spider-painter, 3Draft, 5%",
-   "homepage": "",
-   "language": "Roff",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-07T16:18:05Z",
-   "topics": []
-  },
-  {
-   "name": "Spider-Paint",
-   "url": "https://github.com/Pengeszikra/Spider-Paint",
-   "description": "Based on 3Draft independent 3D 3editor. Was in 2012 a lightweight 3D test scene builder program based on Three.js / webGL with a little Big Bum animation",
-   "homepage": "https://spider-paint.vercel.app",
-   "language": "Roff",
-   "stars": 1,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-07T16:17:55Z",
-   "topics": []
-  },
-  {
-   "name": "spi3derr",
-   "url": "https://github.com/Pengeszikra/spi3derr",
-   "description": "Rust based spi3der",
-   "homepage": "",
-   "language": "Rust",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-07T16:17:30Z",
-   "topics": []
-  },
-  {
-   "name": "Pengeszikra",
-   "url": "https://github.com/Pengeszikra/Pengeszikra",
-   "description": "",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-07T12:31:45Z",
    "topics": []
   },
   {
@@ -966,18 +966,18 @@
   },
   {
    "name": "spider-paint",
-   "version": "26.12.2002",
+   "version": "26.12.7023",
    "description": "Spider Paint: the test and community workshop of the 3Draft engine (custom MCP test program)",
-   "date": "2026-12-02T17:04:35.298Z",
+   "date": "2026-12-07T19:05:39.596Z",
    "url": "https://www.npmjs.com/package/spider-paint",
    "repo": null,
    "homepage": ""
   },
   {
    "name": "spi3der",
-   "version": "26.11.26001",
+   "version": "26.12.7009",
    "description": "Browser-native 3D scene building, WebXR and ViRtuSH, based on 3Draft",
-   "date": "2026-11-26T21:03:40.274Z",
+   "date": "2026-12-07T19:08:39.107Z",
    "url": "https://www.npmjs.com/package/spi3der",
    "repo": null,
    "homepage": ""
@@ -1028,15 +1028,6 @@
    "homepage": ""
   },
   {
-   "name": "jsdoc-duck",
-   "version": "0.0.5",
-   "description": "react/jsdoc minimal typesafe state handling",
-   "date": "2024-08-28T04:33:31.025Z",
-   "url": "https://www.npmjs.com/package/jsdoc-duck",
-   "repo": "jsdoc-duck",
-   "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
-  },
-  {
    "name": "@pengeszikra/typescript",
    "version": "7.1.0-pipeline.1",
    "description": "Experimental TypeScript compiler with a type-safe, single-input pipeline operator for TS and TSX",
@@ -1044,6 +1035,15 @@
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "jsdoc-duck",
+   "version": "0.0.5",
+   "description": "react/jsdoc minimal typesafe state handling",
+   "date": "2024-08-28T04:33:31.025Z",
+   "url": "https://www.npmjs.com/package/jsdoc-duck",
+   "repo": "jsdoc-duck",
+   "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
   },
   {
    "name": "mordorjs",
@@ -1118,15 +1118,6 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "@pengeszikra/typescript-darwin-arm64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native darwin-arm64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:33:07.894Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-darwin-arm64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "preact-slash",
    "version": "0.8.4",
    "description": "Tiny useReducer / jsx element naming oriented preact helper library.",
@@ -1143,6 +1134,15 @@
    "url": "https://www.npmjs.com/package/marker-editor",
    "repo": "marker",
    "homepage": "https://github.com/Pengeszikra/marker#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-darwin-arm64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native darwin-arm64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:33:07.894Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-darwin-arm64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
    "name": "@pengeszikra/typescript-win32-arm64",
