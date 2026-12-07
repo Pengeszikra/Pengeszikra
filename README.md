@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 <br>
 <a href="https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F97t74j2nuq9oopwpzrag.png" alt="" width="420"></a><br>
 I'm afraid I like to phrase things far too cryptically, and of course nobody takes the time to dig...<br>
-<sub>4 min read · ♡ 33 · #discuss #programming #beginners #architecture</sub><br>
+<sub>4 min read · ♡ 35 · #discuss #programming #beginners #architecture</sub><br>
 <a href="https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0">Read on dev.to →</a>
 <br><br>
 </details>
@@ -40,7 +40,7 @@ I'm afraid I like to phrase things far too cryptically, and of course nobody tak
 <br>
 <a href="https://dev.to/thethirdcup/view-from-my-coffee-shop-5hjb"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5k4dzmffe7z9f6z8tqql.png" alt="" width="420"></a><br>
 Just figure out where I plan to open my coffee shop! cargo install spi3desker Enter...<br>
-<sub>1 min read · ♡ 32 · #rust #architecture #coding #discuss</sub><br>
+<sub>1 min read · ♡ 33 · #rust #architecture #coding #discuss</sub><br>
 <a href="https://dev.to/thethirdcup/view-from-my-coffee-shop-5hjb">Read on dev.to →</a>
 <br><br>
 </details>
