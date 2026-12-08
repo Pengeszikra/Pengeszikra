@@ -1,18 +1,6 @@
 {
- "generatedAt": "2026-12-08T04:27:57.715Z",
+ "generatedAt": "2026-12-08T08:29:07.394Z",
  "repos": [
-  {
-   "name": "tuskek-es-gyokerek",
-   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
-   "description": "Tüskék és Gyökerek - Independent Software Workshop",
-   "homepage": "https://tuskek-es-gyokerek.vercel.app",
-   "language": "HTML",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-08T04:24:31Z",
-   "topics": []
-  },
   {
    "name": "spider-diorama",
    "url": "https://github.com/Pengeszikra/spider-diorama",
@@ -22,7 +10,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-08T04:17:12Z",
+   "pushedAt": "2026-12-08T07:34:38Z",
    "topics": []
   },
   {
@@ -34,7 +22,7 @@
    "stars": 1,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-08T04:17:08Z",
+   "pushedAt": "2026-12-08T07:34:36Z",
    "topics": []
   },
   {
@@ -46,7 +34,19 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-08T00:42:26Z",
+   "pushedAt": "2026-12-08T04:27:59Z",
+   "topics": []
+  },
+  {
+   "name": "tuskek-es-gyokerek",
+   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
+   "description": "Tüskék és Gyökerek - Independent Software Workshop",
+   "homepage": "https://tuskek-es-gyokerek.vercel.app",
+   "language": "HTML",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-08T04:24:31Z",
    "topics": []
   },
   {
