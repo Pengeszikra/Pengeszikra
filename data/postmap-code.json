@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T08:29:07.394Z",
+ "generatedAt": "2026-12-08T12:31:40.134Z",
  "repos": [
   {
    "name": "spider-diorama",
@@ -10,7 +10,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-08T07:34:38Z",
+   "pushedAt": "2026-12-08T11:33:24Z",
    "topics": []
   },
   {
@@ -22,7 +22,7 @@
    "stars": 1,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-08T07:34:36Z",
+   "pushedAt": "2026-12-08T11:33:21Z",
    "topics": []
   },
   {
@@ -34,7 +34,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-08T04:27:59Z",
+   "pushedAt": "2026-12-08T08:29:08Z",
    "topics": []
   },
   {
@@ -1028,15 +1028,6 @@
    "homepage": ""
   },
   {
-   "name": "@pengeszikra/typescript",
-   "version": "7.1.0-pipeline.1",
-   "description": "Experimental TypeScript compiler with a type-safe, single-input pipeline operator for TS and TSX",
-   "date": "2026-09-30T20:32:36.103Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "jsdoc-duck",
    "version": "0.0.5",
    "description": "react/jsdoc minimal typesafe state handling",
@@ -1044,6 +1035,15 @@
    "url": "https://www.npmjs.com/package/jsdoc-duck",
    "repo": "jsdoc-duck",
    "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript",
+   "version": "7.1.0-pipeline.1",
+   "description": "Experimental TypeScript compiler with a type-safe, single-input pipeline operator for TS and TSX",
+   "date": "2026-09-30T20:32:36.103Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
    "name": "mordorjs",
@@ -1109,15 +1109,6 @@
    "homepage": "https://github.com/Pengeszikra/marker#readme"
   },
   {
-   "name": "@pengeszikra/typescript-linux-arm64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native linux-arm64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:19.921Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-arm64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "preact-slash",
    "version": "0.8.4",
    "description": "Tiny useReducer / jsx element naming oriented preact helper library.",
@@ -1125,6 +1116,15 @@
    "url": "https://www.npmjs.com/package/preact-slash",
    "repo": "react-slash",
    "homepage": "https://github.com/Pengeszikra/react-slash#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-linux-arm64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native linux-arm64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:19.921Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-arm64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
    "name": "@pengeszikra/typescript-darwin-arm64",
