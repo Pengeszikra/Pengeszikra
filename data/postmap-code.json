@@ -1,18 +1,6 @@
 {
- "generatedAt": "2026-12-08T20:26:17.055Z",
+ "generatedAt": "2026-12-09T00:44:03.875Z",
  "repos": [
-  {
-   "name": "Pengeszikra",
-   "url": "https://github.com/Pengeszikra/Pengeszikra",
-   "description": "",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-08T16:28:04Z",
-   "topics": []
-  },
   {
    "name": "spider-diorama",
    "url": "https://github.com/Pengeszikra/spider-diorama",
@@ -22,7 +10,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-08T14:42:31Z",
+   "pushedAt": "2026-12-08T22:28:45Z",
    "topics": []
   },
   {
@@ -34,7 +22,19 @@
    "stars": 1,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-08T14:42:28Z",
+   "pushedAt": "2026-12-08T22:28:43Z",
+   "topics": []
+  },
+  {
+   "name": "Pengeszikra",
+   "url": "https://github.com/Pengeszikra/Pengeszikra",
+   "description": "",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-08T20:26:18Z",
    "topics": []
   },
   {
@@ -1073,13 +1073,13 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "react-troll",
-   "version": "0.0.4",
-   "description": "react useReducer organizator",
-   "date": "2020-11-05T21:24:18.642Z",
-   "url": "https://www.npmjs.com/package/react-troll",
-   "repo": "react-troll",
-   "homepage": "https://github.com/Pengeszikra/react-troll#readme"
+   "name": "qwik-saga",
+   "version": "0.0.1",
+   "description": "react minimal typesafe state handling even with saga",
+   "date": "2023-10-06T09:00:38.741Z",
+   "url": "https://www.npmjs.com/package/qwik-saga",
+   "repo": "qwik-saga",
+   "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
   },
   {
    "name": "@pengeszikra/typescript-win32-x64",
@@ -1091,15 +1091,6 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "qwik-saga",
-   "version": "0.0.1",
-   "description": "react minimal typesafe state handling even with saga",
-   "date": "2023-10-06T09:00:38.741Z",
-   "url": "https://www.npmjs.com/package/qwik-saga",
-   "repo": "qwik-saga",
-   "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
-  },
-  {
    "name": "marker-edit",
    "version": "0.0.3",
    "description": "pure HTML markdown editor",
@@ -1107,6 +1098,24 @@
    "url": "https://www.npmjs.com/package/marker-edit",
    "repo": "marker",
    "homepage": "https://github.com/Pengeszikra/marker#readme"
+  },
+  {
+   "name": "react-troll",
+   "version": "0.0.4",
+   "description": "react useReducer organizator",
+   "date": "2020-11-05T21:24:18.642Z",
+   "url": "https://www.npmjs.com/package/react-troll",
+   "repo": "react-troll",
+   "homepage": "https://github.com/Pengeszikra/react-troll#readme"
+  },
+  {
+   "name": "fencer",
+   "version": "0.0.2",
+   "description": "Experimental functional JSX framework",
+   "date": "2020-08-14T16:32:01.628Z",
+   "url": "https://www.npmjs.com/package/fencer",
+   "repo": "fencer",
+   "homepage": "https://github.com/Pengeszikra/fencer#readme"
   },
   {
    "name": "preact-slash",
@@ -1127,13 +1136,13 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "fencer",
-   "version": "0.0.2",
-   "description": "Experimental functional JSX framework",
-   "date": "2020-08-14T16:32:01.628Z",
-   "url": "https://www.npmjs.com/package/fencer",
-   "repo": "fencer",
-   "homepage": "https://github.com/Pengeszikra/fencer#readme"
+   "name": "@pengeszikra/typescript-win32-arm64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native win32-arm64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:33.727Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-arm64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
    "name": "marker-editor",
@@ -1143,15 +1152,6 @@
    "url": "https://www.npmjs.com/package/marker-editor",
    "repo": "marker",
    "homepage": "https://github.com/Pengeszikra/marker#readme"
-  },
-  {
-   "name": "@pengeszikra/typescript-win32-arm64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native win32-arm64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:33.727Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-arm64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
    "name": "@pengeszikra/typescript-darwin-arm64",
