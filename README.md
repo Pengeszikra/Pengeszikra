@@ -26,11 +26,30 @@ Here are some ideas to get you started:
 <br>
 
 <details>
+<summary><code>2026-12-09</code> <b>$6 for influencer mimicry</b> · <sub>new — not on the map yet</sub></summary>
+<br>
+Just a quick post before I get back to my current favorite activity: overcoming my personal fears....<br>
+<sub>2 min read · ♡ 35 · #ai #discuss #gamedev #webdev</sub><br>
+<a href="https://dev.to/thethirdcup/6-for-influencer-mimicry-5c63">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
+<summary><code>2026-12-09</code> <b>Spider Diorama :: Cheat Sheet</b> · <sub>new — not on the map yet</sub></summary>
+<br>
+<a href="https://dev.to/pengeszikra/spider-diorama-cheat-sheet-3063"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl0rbjktnws57gh474802.png" alt="" width="420"></a><br>
+Cheat Sheet A historic moment — at least for me — because I've never made a cheat sheet...<br>
+<sub>1 min read · ♡ 22 · #programming #discuss #webdev #tutorial</sub><br>
+<a href="https://dev.to/pengeszikra/spider-diorama-cheat-sheet-3063">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
 <summary><code>2026-12-05</code> <b>Illusionist reveal their cards! The mysterry of the 3 words CV!</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 <a href="https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F97t74j2nuq9oopwpzrag.png" alt="" width="420"></a><br>
 I'm afraid I like to phrase things far too cryptically, and of course nobody takes the time to dig...<br>
-<sub>4 min read · ♡ 37 · #discuss #programming #beginners #architecture</sub><br>
+<sub>4 min read · ♡ 38 · #discuss #programming #beginners #architecture</sub><br>
 <a href="https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0">Read on dev.to →</a>
 <br><br>
 </details>
@@ -81,26 +100,6 @@ Looking back, I've been on quite an interesting journey with Spider-Paint. Stran
 Black Hole Benchmark — A Vibe Coding Race Building on the Spider-Paint CLI/Deno version,...<br>
 <sub>4 min read · ♡ 30 · #rust #discuss #performance #cli</sub><br>
 <a href="https://dev.to/startupcafe/black-hole-benchmark-5cef">Read on dev.to →</a>
-<br><br>
-</details>
-
-<details>
-<summary><code>2026-11-26</code> <b>3Draft: Terminal based 3D editor</b> · <sub>Spider Paint → Rust</sub></summary>
-<br>
-Just a hyper quick video showcase about my spide-painter working in terminal a two way: git clone...<br>
-🧩 <a href="https://github.com/Pengeszikra/Spider-Paint"><code>Spider-Paint</code></a><br>
-<sub>1 min read · ♡ 31 · #claude #discuss #linux #deno</sub><br>
-<a href="https://dev.to/startupcafe/3draft-terminal-based-3d-editor-4koa">Read on dev.to →</a>
-<br><br>
-</details>
-
-<details>
-<summary><code>2026-11-25</code> <b>Home Office Nightmare</b> · <sub>Spider Paint → Rust</sub></summary>
-<br>
-<a href="https://dev.to/thethirdcup/home-office-nightmare-2ja0"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fut13ys6b3gx2vbwohd2u.png" alt="" width="420"></a><br>
-I Constantly Try to Survive Reality Maybe that's why I built an entire universe, including a...<br>
-<sub>2 min read · ♡ 62 · #discuss #mentalhealth #productivity</sub><br>
-<a href="https://dev.to/thethirdcup/home-office-nightmare-2ja0">Read on dev.to →</a>
 <br><br>
 </details>
 
