@@ -1,6 +1,30 @@
 {
- "generatedAt": "2026-12-10T16:29:57.405Z",
+ "generatedAt": "2026-12-10T20:27:58.212Z",
  "repos": [
+  {
+   "name": "mesh3ll",
+   "url": "https://github.com/Pengeszikra/mesh3ll",
+   "description": "mesh3ll 3Draft capable shell program ",
+   "homepage": "",
+   "language": "Rust",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-10T17:10:09Z",
+   "topics": []
+  },
+  {
+   "name": "Pengeszikra",
+   "url": "https://github.com/Pengeszikra/Pengeszikra",
+   "description": "",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-10T16:29:58Z",
+   "topics": []
+  },
   {
    "name": "spi3desker",
    "url": "https://github.com/Pengeszikra/spi3desker",
@@ -35,18 +59,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-10T15:49:45Z",
-   "topics": []
-  },
-  {
-   "name": "Pengeszikra",
-   "url": "https://github.com/Pengeszikra/Pengeszikra",
-   "description": "",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-10T12:38:36Z",
    "topics": []
   },
   {
@@ -1091,15 +1103,6 @@
    "homepage": "https://github.com/Pengeszikra/marker#readme"
   },
   {
-   "name": "@pengeszikra/typescript-darwin-arm64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native darwin-arm64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:33:07.894Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-darwin-arm64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "qwik-saga",
    "version": "0.0.1",
    "description": "react minimal typesafe state handling even with saga",
@@ -1107,6 +1110,15 @@
    "url": "https://www.npmjs.com/package/qwik-saga",
    "repo": "qwik-saga",
    "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-darwin-arm64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native darwin-arm64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:33:07.894Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-darwin-arm64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
    "name": "@pengeszikra/typescript-win32-x64",
@@ -1145,15 +1157,6 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "@pengeszikra/typescript-linux-x64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native linux-x64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:13.529Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-x64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "marker-editor",
    "version": "0.0.1",
    "description": "pure HTML markdown editor",
@@ -1163,6 +1166,15 @@
    "homepage": "https://github.com/Pengeszikra/marker#readme"
   },
   {
+   "name": "@pengeszikra/typescript-linux-x64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native linux-x64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:13.529Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-x64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
    "name": "callbag-take-to-finally",
    "version": "0.2.0",
    "description": "👜 Callbag operator which emits values emitted by the source as long as each value satisfies the given predicate, and then completes as soon as predicate is not satisfied. But call lastly function before callbag is over.",
@@ -1170,6 +1182,15 @@
    "url": "https://www.npmjs.com/package/callbag-take-to-finally",
    "repo": "callbag-take-to-finally",
    "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
+  },
+  {
+   "name": "mesh3ll",
+   "version": "26.12.10002",
+   "description": "A modular, 3Draft-capable workspace shell — JavaScript foundation",
+   "date": "2026-12-10T17:17:37.965Z",
+   "url": "https://www.npmjs.com/package/mesh3ll",
+   "repo": "mesh3ll",
+   "homepage": "https://github.com/Pengeszikra/mesh3ll#readme"
   }
  ],
  "mentions": {
