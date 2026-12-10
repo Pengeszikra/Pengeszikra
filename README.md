@@ -29,7 +29,7 @@ Here are some ideas to get you started:
 <summary><code>2026-12-09</code> <b>$6 for influencer mimicry</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 Just a quick post before I get back to my current favorite activity: overcoming my personal fears....<br>
-<sub>2 min read · ♡ 35 · #ai #discuss #gamedev #webdev</sub><br>
+<sub>2 min read · ♡ 39 · #ai #discuss #gamedev #webdev</sub><br>
 <a href="https://dev.to/thethirdcup/6-for-influencer-mimicry-5c63">Read on dev.to →</a>
 <br><br>
 </details>
@@ -49,7 +49,7 @@ Cheat Sheet A historic moment — at least for me — because I've never made a 
 <br>
 <a href="https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F97t74j2nuq9oopwpzrag.png" alt="" width="420"></a><br>
 I'm afraid I like to phrase things far too cryptically, and of course nobody takes the time to dig...<br>
-<sub>4 min read · ♡ 38 · #discuss #programming #beginners #architecture</sub><br>
+<sub>4 min read · ♡ 39 · #discuss #programming #beginners #architecture</sub><br>
 <a href="https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0">Read on dev.to →</a>
 <br><br>
 </details>
