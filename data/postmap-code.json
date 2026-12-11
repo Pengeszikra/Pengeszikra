@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T16:31:25.500Z",
+ "generatedAt": "2026-12-11T20:28:45.721Z",
  "repos": [
   {
    "name": "Pengeszikra",
@@ -10,7 +10,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-11T12:36:28Z",
+   "pushedAt": "2026-12-11T16:31:26Z",
    "topics": []
   },
   {
@@ -67,7 +67,7 @@
    "description": "Based on 3Draft independent 3D 3editor. Was in 2012 a lightweight 3D test scene builder program based on Three.js / webGL with a little Big Bum animation",
    "homepage": "https://spider-paint.vercel.app",
    "language": "Roff",
-   "stars": 1,
+   "stars": 0,
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-10T15:52:17Z",
@@ -1058,15 +1058,6 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "mordorjs",
-   "version": "0.0.3",
-   "description": "is a toolkit for first real 1D programming language and so much more",
-   "date": "2026-04-12T20:23:10.426Z",
-   "url": "https://www.npmjs.com/package/mordorjs",
-   "repo": "mordorjs",
-   "homepage": "https://github.com/Pengeszikra/mordorjs#readme"
-  },
-  {
    "name": "@pengeszikra/typescript",
    "version": "7.1.0-pipeline.1",
    "description": "Experimental TypeScript compiler with a type-safe, single-input pipeline operator for TS and TSX",
@@ -1074,6 +1065,15 @@
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "mordorjs",
+   "version": "0.0.3",
+   "description": "is a toolkit for first real 1D programming language and so much more",
+   "date": "2026-04-12T20:23:10.426Z",
+   "url": "https://www.npmjs.com/package/mordorjs",
+   "repo": "mordorjs",
+   "homepage": "https://github.com/Pengeszikra/mordorjs#readme"
   },
   {
    "name": "preact-slash",
@@ -1103,15 +1103,6 @@
    "homepage": "https://github.com/Pengeszikra/marker#readme"
   },
   {
-   "name": "@pengeszikra/typescript-win32-x64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:27.260Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "qwik-saga",
    "version": "0.0.1",
    "description": "react minimal typesafe state handling even with saga",
@@ -1126,6 +1117,15 @@
    "description": "Native darwin-arm64 compiler for the TypeScript unary pipeline POC",
    "date": "2026-09-30T20:33:07.894Z",
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-darwin-arm64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-win32-x64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:27.260Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
