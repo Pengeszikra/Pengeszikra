@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-11T00:50:35.560Z",
+ "generatedAt": "2026-12-11T04:32:10.038Z",
  "repos": [
   {
-   "name": "spider-daily",
-   "url": "https://github.com/Pengeszikra/spider-daily",
-   "description": "Spider-Paint for reddit",
-   "homepage": "",
-   "language": "JavaScript",
+   "name": "tuskek-es-gyokerek",
+   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
+   "description": "Tüskék és Gyökerek - Independent Software Workshop",
+   "homepage": "https://tuskek-es-gyokerek.vercel.app",
+   "language": "Python",
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-10T21:57:16Z",
+   "pushedAt": "2026-12-11T04:28:47Z",
    "topics": []
   },
   {
@@ -22,7 +22,19 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-10T20:27:59Z",
+   "pushedAt": "2026-12-11T00:50:36Z",
+   "topics": []
+  },
+  {
+   "name": "spider-daily",
+   "url": "https://github.com/Pengeszikra/spider-daily",
+   "description": "Spider-Paint for reddit",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-10T21:57:16Z",
    "topics": []
   },
   {
@@ -83,18 +95,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-09T21:39:27Z",
-   "topics": []
-  },
-  {
-   "name": "tuskek-es-gyokerek",
-   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
-   "description": "Tüskék és Gyökerek - Independent Software Workshop",
-   "homepage": "https://tuskek-es-gyokerek.vercel.app",
-   "language": "Python",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-09T19:56:55Z",
    "topics": []
   },
   {
