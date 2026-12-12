@@ -26,7 +26,7 @@ Here are some ideas to get you started:
 <br>
 
 <details>
-<summary><code>2026-12-09</code> <b>$6 for influencer mimicry</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-12-09</code> <b>$6 for influencer mimicry</b> · <sub>AI &amp; authorship</sub></summary>
 <br>
 Just a quick post before I get back to my current favorite activity: overcoming my personal fears....<br>
 <sub>2 min read · ♡ 42 · #ai #discuss #gamedev #webdev</sub><br>
@@ -35,7 +35,7 @@ Just a quick post before I get back to my current favorite activity: overcoming 
 </details>
 
 <details>
-<summary><code>2026-12-09</code> <b>Spider Diorama :: Cheat Sheet</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-12-09</code> <b>Spider Diorama :: Cheat Sheet</b> · <sub>Spider-Diorama · Reddit</sub></summary>
 <br>
 <a href="https://dev.to/pengeszikra/spider-diorama-cheat-sheet-3063"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl0rbjktnws57gh474802.png" alt="" width="420"></a><br>
 Cheat Sheet A historic moment — at least for me — because I've never made a cheat sheet...<br>
@@ -45,7 +45,7 @@ Cheat Sheet A historic moment — at least for me — because I've never made a 
 </details>
 
 <details>
-<summary><code>2026-12-05</code> <b>Illusionist reveal their cards! The mysterry of the 3 words CV!</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-12-05</code> <b>Illusionist reveal their cards! The mysterry of the 3 words CV!</b> · <sub>Satire, built for real</sub></summary>
 <br>
 <a href="https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F97t74j2nuq9oopwpzrag.png" alt="" width="420"></a><br>
 I'm afraid I like to phrase things far too cryptically, and of course nobody takes the time to dig...<br>
@@ -55,7 +55,7 @@ I'm afraid I like to phrase things far too cryptically, and of course nobody tak
 </details>
 
 <details>
-<summary><code>2026-12-02</code> <b>View from my coffee shop</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-12-02</code> <b>View from my coffee shop</b> · <sub>Spider Paint → Rust</sub></summary>
 <br>
 <a href="https://dev.to/thethirdcup/view-from-my-coffee-shop-5hjb"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5k4dzmffe7z9f6z8tqql.png" alt="" width="420"></a><br>
 Just figure out where I plan to open my coffee shop! cargo install spi3desker Enter...<br>
@@ -65,7 +65,7 @@ Just figure out where I plan to open my coffee shop! cargo install spi3desker En
 </details>
 
 <details>
-<summary><code>2026-11-30</code> <b>cargo install spi3derr</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-11-30</code> <b>cargo install spi3derr</b> · <sub>Spider Paint → Rust</sub></summary>
 <br>
 <a href="https://dev.to/startupcafe/cargo-install-spi3derr-4e4f"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2bu78843hacjztax26ll.png" alt="" width="420"></a><br>
 cargo install spi3derr Enter fullscreen mode Exit fullscreen mode ...<br>
@@ -110,9 +110,9 @@ Black Hole Benchmark — A Vibe Coding Race Building on the Spider-Paint CLI/Den
 <summary><b>📦 More on npm</b> — 9 projects no post mentions yet</summary>
 <br>
 
+- <a href="https://www.npmjs.com/package/spi3der">📦 <code>spi3der</code></a> <img src="https://img.shields.io/npm/v/spi3der?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Browser-native 3D scene building, WebXR and ViRtuSH, based on 3Draft
 - <a href="https://github.com/Pengeszikra/mesh3ll"><code>mesh3ll</code></a> <sub>Rust</sub> — mesh3ll 3Draft capable shell program <br><a href="https://www.npmjs.com/package/mesh3ll">📦 <code>mesh3ll</code></a> <img src="https://img.shields.io/npm/v/mesh3ll?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://www.npmjs.com/package/spider-paint">📦 <code>spider-paint</code></a> <img src="https://img.shields.io/npm/v/spider-paint?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Spider Paint: the test and community workshop of the 3Draft engine (custom MCP test program)
-- <a href="https://www.npmjs.com/package/spi3der">📦 <code>spi3der</code></a> <img src="https://img.shields.io/npm/v/spi3der?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Browser-native 3D scene building, WebXR and ViRtuSH, based on 3Draft
 - <a href="https://github.com/Pengeszikra/marker"><code>marker</code></a> <sub>HTML · <a href="https://marker-nu.vercel.app">live ↗</a></sub> — markdown first pure html editor web component<br><a href="https://www.npmjs.com/package/marker-edit">📦 <code>marker-edit</code></a> <img src="https://img.shields.io/npm/v/marker-edit?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> · <a href="https://www.npmjs.com/package/marker-editor">📦 <code>marker-editor</code></a> <img src="https://img.shields.io/npm/v/marker-editor?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://github.com/Pengeszikra/qwik-saga"><code>qwik-saga</code></a> <sub>TypeScript</sub> — redux-saga like process handling for qwik<br><a href="https://www.npmjs.com/package/qwik-saga">📦 <code>qwik-saga</code></a> <img src="https://img.shields.io/npm/v/qwik-saga?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://www.npmjs.com/package/typerdux">📦 <code>typerdux</code></a> <img src="https://img.shields.io/npm/v/typerdux?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — react state handling helper based on useReducer and typescript
