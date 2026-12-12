@@ -1,6 +1,18 @@
 {
- "generatedAt": "2026-12-12T16:29:25.340Z",
+ "generatedAt": "2026-12-12T20:28:18.516Z",
  "repos": [
+  {
+   "name": "tuskek-es-gyokerek",
+   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
+   "description": "Tüskék és Gyökerek - Independent Software Workshop",
+   "homepage": "https://tuskek-es-gyokerek.vercel.app",
+   "language": "Python",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-12T19:22:37Z",
+   "topics": []
+  },
   {
    "name": "Pengeszikra",
    "url": "https://github.com/Pengeszikra/Pengeszikra",
@@ -10,7 +22,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-12T12:34:15Z",
+   "pushedAt": "2026-12-12T16:29:26Z",
    "topics": []
   },
   {
@@ -47,18 +59,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-11T12:31:26Z",
-   "topics": []
-  },
-  {
-   "name": "tuskek-es-gyokerek",
-   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
-   "description": "Tüskék és Gyökerek - Independent Software Workshop",
-   "homepage": "https://tuskek-es-gyokerek.vercel.app",
-   "language": "Python",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-11T04:28:47Z",
    "topics": []
   },
   {
