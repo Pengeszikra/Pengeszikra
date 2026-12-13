@@ -26,10 +26,30 @@ Here are some ideas to get you started:
 <br>
 
 <details>
+<summary><code>2026-12-12</code> <b>Claude plugin: spi3der</b> · <sub>new — not on the map yet</sub></summary>
+<br>
+https://claude.ai/plugins/id/af270a47-637e-4605-b103-aef90e8bc87f%40anthropic-plugin-directory?via=di...<br>
+<sub>1 min read · ♡ 13 · #claude #productivity #mcp #tutorial</sub><br>
+<a href="https://dev.to/pengeszikra/claude-plugin-spi3der-2373">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
+<summary><code>2026-12-11</code> <b>Spider Diorama: let's face our inner fears!</b> · <sub>Spider-Diorama · Reddit</sub></summary>
+<br>
+<a href="https://dev.to/pengeszikra/spider-diorama-lets-face-our-inner-fears-2fda"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffntuo7yt7t49a9jlkz24.png" alt="" width="420"></a><br>
+Two years ago, the first competition in my Devpost adventure was the Reddit game competition at the...<br>
+🧩 <a href="https://github.com/Pengeszikra/flogon-board"><code>flogon-board</code></a><br>
+<sub>2 min read · ♡ 24 · #css #gamedev #programming #showdev</sub><br>
+<a href="https://dev.to/pengeszikra/spider-diorama-lets-face-our-inner-fears-2fda">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
 <summary><code>2026-12-09</code> <b>$6 for influencer mimicry</b> · <sub>AI &amp; authorship</sub></summary>
 <br>
 Just a quick post before I get back to my current favorite activity: overcoming my personal fears....<br>
-<sub>2 min read · ♡ 42 · #ai #discuss #gamedev #webdev</sub><br>
+<sub>2 min read · ♡ 44 · #ai #discuss #gamedev #webdev</sub><br>
 <a href="https://dev.to/thethirdcup/6-for-influencer-mimicry-5c63">Read on dev.to →</a>
 <br><br>
 </details>
@@ -81,25 +101,6 @@ cargo install spi3derr Enter fullscreen mode Exit fullscreen mode ...<br>
 This is a submission for the MLH x DEV Writing Challenge I am not sure. What I...<br>
 <sub>2 min read · ♡ 14 · #mlhacks #devchallenge #hackathon</sub><br>
 <a href="https://dev.to/pengeszikra/3draft-vr-to-terminal-hexaw-to-rust-497h">Read on dev.to →</a>
-<br><br>
-</details>
-
-<details>
-<summary><code>2026-11-28</code> <b>Independet Programming</b> · <sub>Spider Paint → Rust</sub></summary>
-<br>
-<a href="https://dev.to/thethirdcup/independet-programming-fn4"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4wrxx32skmusektmsfn8.png" alt="" width="420"></a><br>
-Looking back, I've been on quite an interesting journey with Spider-Paint. Strangely enough, one idea...<br>
-<sub>5 min read · ♡ 20 · #discuss #programming #mentalhealth</sub><br>
-<a href="https://dev.to/thethirdcup/independet-programming-fn4">Read on dev.to →</a>
-<br><br>
-</details>
-
-<details>
-<summary><code>2026-11-28</code> <b>Black Hole Benchmark</b> · <sub>Spider Paint → Rust</sub></summary>
-<br>
-Black Hole Benchmark — A Vibe Coding Race Building on the Spider-Paint CLI/Deno version,...<br>
-<sub>4 min read · ♡ 30 · #rust #discuss #performance #cli</sub><br>
-<a href="https://dev.to/startupcafe/black-hole-benchmark-5cef">Read on dev.to →</a>
 <br><br>
 </details>
 
