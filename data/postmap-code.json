@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T04:35:15.483Z",
+ "generatedAt": "2026-12-14T08:35:21.591Z",
  "repos": [
   {
    "name": "Pengeszikra",
@@ -10,7 +10,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-14T00:55:03Z",
+   "pushedAt": "2026-12-14T04:35:16Z",
    "topics": []
   },
   {
@@ -1058,15 +1058,6 @@
    "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
   },
   {
-   "name": "@pengeszikra/typescript",
-   "version": "7.1.0-pipeline.1",
-   "description": "Experimental TypeScript compiler with a type-safe, single-input pipeline operator for TS and TSX",
-   "date": "2026-09-30T20:32:36.103Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "preact-slash",
    "version": "0.8.4",
    "description": "Tiny useReducer / jsx element naming oriented preact helper library.",
@@ -1074,6 +1065,15 @@
    "url": "https://www.npmjs.com/package/preact-slash",
    "repo": "react-slash",
    "homepage": "https://github.com/Pengeszikra/react-slash#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript",
+   "version": "7.1.0-pipeline.1",
+   "description": "Experimental TypeScript compiler with a type-safe, single-input pipeline operator for TS and TSX",
+   "date": "2026-09-30T20:32:36.103Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
    "name": "@pengeszikra/typescript-darwin-x64",
