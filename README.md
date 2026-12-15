@@ -29,7 +29,7 @@ Here are some ideas to get you started:
 <summary><code>2026-12-12</code> <b>Claude plugin: spi3der</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 https://claude.ai/plugins/id/af270a47-637e-4605-b103-aef90e8bc87f%40anthropic-plugin-directory?via=di...<br>
-<sub>1 min read · ♡ 13 · #claude #productivity #mcp #tutorial</sub><br>
+<sub>1 min read · ♡ 16 · #claude #productivity #mcp #tutorial</sub><br>
 <a href="https://dev.to/pengeszikra/claude-plugin-spi3der-2373">Read on dev.to →</a>
 <br><br>
 </details>
