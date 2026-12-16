@@ -1,6 +1,54 @@
 {
- "generatedAt": "2026-12-16T12:29:23.560Z",
+ "generatedAt": "2026-12-16T16:26:33.648Z",
  "repos": [
+  {
+   "name": "tuskek-es-gyokerek",
+   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
+   "description": "Tüskék és Gyökerek - Independent Software Workshop",
+   "homepage": "https://tuskek-es-gyokerek.vercel.app",
+   "language": "Python",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-16T16:18:29Z",
+   "topics": []
+  },
+  {
+   "name": "spi3desker",
+   "url": "https://github.com/Pengeszikra/spi3desker",
+   "description": "Spider Paint 3D workshop desktop bye rust",
+   "homepage": "",
+   "language": "Rust",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-16T12:47:26Z",
+   "topics": []
+  },
+  {
+   "name": "spi3derr",
+   "url": "https://github.com/Pengeszikra/spi3derr",
+   "description": "Rust based spi3der",
+   "homepage": "",
+   "language": "Rust",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-16T12:46:36Z",
+   "topics": []
+  },
+  {
+   "name": "Pengeszikra",
+   "url": "https://github.com/Pengeszikra/Pengeszikra",
+   "description": "",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-16T12:29:24Z",
+   "topics": []
+  },
   {
    "name": "Spider-Paint",
    "url": "https://github.com/Pengeszikra/Spider-Paint",
@@ -14,18 +62,6 @@
    "topics": []
   },
   {
-   "name": "tuskek-es-gyokerek",
-   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
-   "description": "Tüskék és Gyökerek - Independent Software Workshop",
-   "homepage": "https://tuskek-es-gyokerek.vercel.app",
-   "language": "Python",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-16T10:30:29Z",
-   "topics": []
-  },
-  {
    "name": "spi3der",
    "url": "https://github.com/Pengeszikra/spi3der",
    "description": "MCP capable 3D workshop based on spider-painter, 3Draft, 5%",
@@ -35,18 +71,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-16T10:27:55Z",
-   "topics": []
-  },
-  {
-   "name": "Pengeszikra",
-   "url": "https://github.com/Pengeszikra/Pengeszikra",
-   "description": "",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-16T08:29:29Z",
    "topics": []
   },
   {
@@ -83,30 +107,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-10T17:10:09Z",
-   "topics": []
-  },
-  {
-   "name": "spi3desker",
-   "url": "https://github.com/Pengeszikra/spi3desker",
-   "description": "Spider Paint 3D workshop desktop bye rust",
-   "homepage": "",
-   "language": "Rust",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-10T15:53:09Z",
-   "topics": []
-  },
-  {
-   "name": "spi3derr",
-   "url": "https://github.com/Pengeszikra/spi3derr",
-   "description": "Rust based spi3der",
-   "homepage": "",
-   "language": "Rust",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-10T15:49:45Z",
    "topics": []
   },
   {
@@ -1022,15 +1022,6 @@
    "homepage": "https://github.com/Pengeszikra/hexaw#readme"
   },
   {
-   "name": "react-state-factory",
-   "version": "0.1.2",
-   "description": "react minimal typesafe state handling even with saga",
-   "date": "2023-10-03T04:11:15.006Z",
-   "url": "https://www.npmjs.com/package/react-state-factory",
-   "repo": "react-state-factory",
-   "homepage": "https://github.com/Pengeszikra/react-state-factory#readme"
-  },
-  {
    "name": "jsdoc-duck",
    "version": "0.0.5",
    "description": "react/jsdoc minimal typesafe state handling",
@@ -1038,6 +1029,15 @@
    "url": "https://www.npmjs.com/package/jsdoc-duck",
    "repo": "jsdoc-duck",
    "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
+  },
+  {
+   "name": "react-state-factory",
+   "version": "0.1.2",
+   "description": "react minimal typesafe state handling even with saga",
+   "date": "2023-10-03T04:11:15.006Z",
+   "url": "https://www.npmjs.com/package/react-state-factory",
+   "repo": "react-state-factory",
+   "homepage": "https://github.com/Pengeszikra/react-state-factory#readme"
   },
   {
    "name": "react-troll",
@@ -1139,20 +1139,20 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "@pengeszikra/typescript-win32-arm64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native win32-arm64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:33.727Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-arm64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "@pengeszikra/typescript-darwin-arm64",
    "version": "7.1.0-pipeline.1",
    "description": "Native darwin-arm64 compiler for the TypeScript unary pipeline POC",
    "date": "2026-09-30T20:33:07.894Z",
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-darwin-arm64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-win32-arm64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native win32-arm64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:33.727Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-arm64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
