@@ -26,6 +26,16 @@ Here are some ideas to get you started:
 <br>
 
 <details>
+<summary><code>2026-12-15</code> <b>3Draft: 110kb 3D model without texture to save our resources</b> · <sub>new — not on the map yet</sub></summary>
+<br>
+<a href="https://dev.to/thethirdcup/3draft-110kb-3d-model-without-texture-to-save-our-resources-249n"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxnee9fe3kbe54x7josyu.png" alt="" width="420"></a><br>
+I'd like to show you another milestone in the birth of a creative tool, which is exactly how I'd like...<br>
+<sub>4 min read · ♡ 31 · #ai #mcp #discuss #mentalhealth</sub><br>
+<a href="https://dev.to/thethirdcup/3draft-110kb-3d-model-without-texture-to-save-our-resources-249n">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
 <summary><code>2026-12-12</code> <b>Claude plugin: spi3der</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 https://claude.ai/plugins/id/af270a47-637e-4605-b103-aef90e8bc87f%40anthropic-plugin-directory?via=di...<br>
@@ -91,16 +101,6 @@ Just figure out where I plan to open my coffee shop! cargo install spi3desker En
 cargo install spi3derr Enter fullscreen mode Exit fullscreen mode ...<br>
 <sub>1 min read · ♡ 34 · #rust #cli #showdev #discuss</sub><br>
 <a href="https://dev.to/startupcafe/cargo-install-spi3derr-4e4f">Read on dev.to →</a>
-<br><br>
-</details>
-
-<details>
-<summary><code>2026-11-28</code> <b>3Draft: VR to terminal, hexaw to rust</b> · <sub>Spider Paint → Rust</sub></summary>
-<br>
-<a href="https://dev.to/pengeszikra/3draft-vr-to-terminal-hexaw-to-rust-497h"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5ras3p687941qxmea2uh.png" alt="" width="420"></a><br>
-This is a submission for the MLH x DEV Writing Challenge I am not sure. What I...<br>
-<sub>2 min read · ♡ 14 · #mlhacks #devchallenge #hackathon</sub><br>
-<a href="https://dev.to/pengeszikra/3draft-vr-to-terminal-hexaw-to-rust-497h">Read on dev.to →</a>
 <br><br>
 </details>
 
