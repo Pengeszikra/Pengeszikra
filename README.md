@@ -26,6 +26,16 @@ Here are some ideas to get you started:
 <br>
 
 <details>
+<summary><code>2026-12-20</code> <b>Reddit experts please help me!</b> · <sub>new — not on the map yet</sub></summary>
+<br>
+<a href="https://dev.to/startupcafe/reddit-experts-please-help-me-130i"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmx87cof0uji28koi9cnf.webp" alt="" width="420"></a><br>
+I've been a software developer for decades, but I'm practically a beginner when it comes to...<br>
+<sub>1 min read · ♡ 33 · #help #mentalhealth #beginners #socialmedia</sub><br>
+<a href="https://dev.to/startupcafe/reddit-experts-please-help-me-130i">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
 <summary><code>2026-12-15</code> <b>3Draft: 110kb 3D model without texture to save our resources</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 <a href="https://dev.to/thethirdcup/3draft-110kb-3d-model-without-texture-to-save-our-resources-249n"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxnee9fe3kbe54x7josyu.png" alt="" width="420"></a><br>
@@ -91,16 +101,6 @@ I'm afraid I like to phrase things far too cryptically, and of course nobody tak
 Just figure out where I plan to open my coffee shop! cargo install spi3desker Enter...<br>
 <sub>1 min read · ♡ 34 · #rust #architecture #coding #discuss</sub><br>
 <a href="https://dev.to/thethirdcup/view-from-my-coffee-shop-5hjb">Read on dev.to →</a>
-<br><br>
-</details>
-
-<details>
-<summary><code>2026-11-30</code> <b>cargo install spi3derr</b> · <sub>Spider Paint → Rust</sub></summary>
-<br>
-<a href="https://dev.to/startupcafe/cargo-install-spi3derr-4e4f"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2bu78843hacjztax26ll.png" alt="" width="420"></a><br>
-cargo install spi3derr Enter fullscreen mode Exit fullscreen mode ...<br>
-<sub>1 min read · ♡ 34 · #rust #cli #showdev #discuss</sub><br>
-<a href="https://dev.to/startupcafe/cargo-install-spi3derr-4e4f">Read on dev.to →</a>
 <br><br>
 </details>
 
