@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 <br>
 <a href="https://dev.to/startupcafe/reddit-experts-please-help-me-130i"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmx87cof0uji28koi9cnf.webp" alt="" width="420"></a><br>
 I've been a software developer for decades, but I'm practically a beginner when it comes to...<br>
-<sub>1 min read · ♡ 33 · #help #mentalhealth #beginners #socialmedia</sub><br>
+<sub>1 min read · ♡ 38 · #help #mentalhealth #beginners #socialmedia</sub><br>
 <a href="https://dev.to/startupcafe/reddit-experts-please-help-me-130i">Read on dev.to →</a>
 <br><br>
 </details>
