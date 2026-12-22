@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-22T04:27:04.230Z",
+ "generatedAt": "2026-12-22T08:28:28.026Z",
  "repos": [
+  {
+   "name": "spi3der",
+   "url": "https://github.com/Pengeszikra/spi3der",
+   "description": "MCP capable 3D workshop based on spider-painter, 3Draft, 5%",
+   "homepage": "",
+   "language": "Roff",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-22T07:48:16Z",
+   "topics": []
+  },
+  {
+   "name": "Spider-Paint",
+   "url": "https://github.com/Pengeszikra/Spider-Paint",
+   "description": "Based on 3Draft independent 3D 3editor. Was in 2012 a lightweight 3D test scene builder program based on Three.js / webGL with a little Big Bum animation",
+   "homepage": "https://spider-paint.vercel.app",
+   "language": "Roff",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-22T07:47:39Z",
+   "topics": []
+  },
+  {
+   "name": "Pengeszikra",
+   "url": "https://github.com/Pengeszikra/Pengeszikra",
+   "description": "",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-22T04:27:05Z",
+   "topics": []
+  },
   {
    "name": "tuskek-es-gyokerek",
    "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
@@ -14,30 +50,6 @@
    "topics": []
   },
   {
-   "name": "spi3der",
-   "url": "https://github.com/Pengeszikra/spi3der",
-   "description": "MCP capable 3D workshop based on spider-painter, 3Draft, 5%",
-   "homepage": "",
-   "language": "Roff",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-22T02:57:48Z",
-   "topics": []
-  },
-  {
-   "name": "Spider-Paint",
-   "url": "https://github.com/Pengeszikra/Spider-Paint",
-   "description": "Based on 3Draft independent 3D 3editor. Was in 2012 a lightweight 3D test scene builder program based on Three.js / webGL with a little Big Bum animation",
-   "homepage": "https://spider-paint.vercel.app",
-   "language": "Roff",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-22T02:57:11Z",
-   "topics": []
-  },
-  {
    "name": "spider-forge",
    "url": "https://github.com/Pengeszikra/spider-forge",
    "description": "spider-paint embedding to confluence",
@@ -47,18 +59,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-22T01:01:58Z",
-   "topics": []
-  },
-  {
-   "name": "Pengeszikra",
-   "url": "https://github.com/Pengeszikra/Pengeszikra",
-   "description": "",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-22T00:40:01Z",
    "topics": []
   },
   {
@@ -989,15 +989,6 @@
    "homepage": ""
   },
   {
-   "name": "spi3der",
-   "version": "26.12.22001",
-   "description": "Browser-native 3D scene building, WebXR and ViRtuSH, based on 3Draft",
-   "date": "2026-12-21T23:09:53.658Z",
-   "url": "https://www.npmjs.com/package/spi3der",
-   "repo": null,
-   "homepage": ""
-  },
-  {
    "name": "3draft",
    "version": "26.12.21002",
    "description": "Minimalist AI first 3D engine: palette-texture, WASM core, WebGPU/WebGL2 renderer.",
@@ -1005,6 +996,15 @@
    "url": "https://www.npmjs.com/package/3draft",
    "repo": "3Draft",
    "homepage": "https://github.com/Pengeszikra/3Draft#readme"
+  },
+  {
+   "name": "spi3der",
+   "version": "26.12.22001",
+   "description": "Browser-native 3D scene building, WebXR and ViRtuSH, based on 3Draft",
+   "date": "2026-12-21T23:09:53.658Z",
+   "url": "https://www.npmjs.com/package/spi3der",
+   "repo": null,
+   "homepage": ""
   },
   {
    "name": "mesh3ll",
@@ -1142,15 +1142,6 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "@pengeszikra/typescript-win32-x64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:27.260Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "callbag-take-to-finally",
    "version": "0.2.0",
    "description": "👜 Callbag operator which emits values emitted by the source as long as each value satisfies the given predicate, and then completes as soon as predicate is not satisfied. But call lastly function before callbag is over.",
@@ -1160,11 +1151,11 @@
    "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
   },
   {
-   "name": "@pengeszikra/typescript-linux-arm64",
+   "name": "@pengeszikra/typescript-win32-x64",
    "version": "7.1.0-pipeline.1",
-   "description": "Native linux-arm64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:19.921Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-arm64",
+   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:27.260Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
@@ -1176,6 +1167,15 @@
    "url": "https://www.npmjs.com/package/qwik-saga",
    "repo": "qwik-saga",
    "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-linux-arm64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native linux-arm64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:19.921Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-arm64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
    "name": "@pengeszikra/typescript-win32-arm64",
