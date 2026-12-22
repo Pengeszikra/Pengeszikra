@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-21T20:26:00.068Z",
+ "generatedAt": "2026-12-22T00:40:00.107Z",
  "repos": [
   {
-   "name": "spi3der",
-   "url": "https://github.com/Pengeszikra/spi3der",
-   "description": "MCP capable 3D workshop based on spider-painter, 3Draft, 5%",
+   "name": "spider-forge",
+   "url": "https://github.com/Pengeszikra/spider-forge",
+   "description": "spider-paint embedding to confluence",
    "homepage": "",
-   "language": "Roff",
+   "language": "JavaScript",
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-21T19:10:23Z",
+   "pushedAt": "2026-12-22T00:33:43Z",
    "topics": []
   },
   {
@@ -22,7 +22,19 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-21T19:09:47Z",
+   "pushedAt": "2026-12-22T00:20:30Z",
+   "topics": []
+  },
+  {
+   "name": "spi3der",
+   "url": "https://github.com/Pengeszikra/spi3der",
+   "description": "MCP capable 3D workshop based on spider-painter, 3Draft, 5%",
+   "homepage": "",
+   "language": "Roff",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-22T00:07:21Z",
    "topics": []
   },
   {
@@ -34,7 +46,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-21T16:25:25Z",
+   "pushedAt": "2026-12-21T20:26:01Z",
    "topics": []
   },
   {
@@ -59,18 +71,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-21T04:24:46Z",
-   "topics": []
-  },
-  {
-   "name": "spider-forge",
-   "url": "https://github.com/Pengeszikra/spider-forge",
-   "description": "spider-paint embedding to confluence",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-20T17:34:39Z",
    "topics": []
   },
   {
@@ -981,18 +981,18 @@
  "packages": [
   {
    "name": "spider-paint",
-   "version": "26.12.20010",
+   "version": "26.12.22003",
    "description": "Spider Paint: the test and community workshop of the 3Draft engine (custom MCP test program)",
-   "date": "2026-12-20T22:04:09.880Z",
+   "date": "2026-12-22T00:25:36.375Z",
    "url": "https://www.npmjs.com/package/spider-paint",
    "repo": null,
    "homepage": ""
   },
   {
    "name": "spi3der",
-   "version": "26.12.17001",
+   "version": "26.12.22001",
    "description": "Browser-native 3D scene building, WebXR and ViRtuSH, based on 3Draft",
-   "date": "2026-12-17T16:35:33.919Z",
+   "date": "2026-12-21T23:09:53.658Z",
    "url": "https://www.npmjs.com/package/spi3der",
    "repo": null,
    "homepage": ""
@@ -1061,15 +1061,6 @@
    "homepage": "https://github.com/Pengeszikra/react-slash#readme"
   },
   {
-   "name": "jsdoc-duck",
-   "version": "0.0.5",
-   "description": "react/jsdoc minimal typesafe state handling",
-   "date": "2024-08-28T04:33:31.025Z",
-   "url": "https://www.npmjs.com/package/jsdoc-duck",
-   "repo": "jsdoc-duck",
-   "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
-  },
-  {
    "name": "mordorjs",
    "version": "0.0.3",
    "description": "is a toolkit for first real 1D programming language and so much more",
@@ -1077,6 +1068,15 @@
    "url": "https://www.npmjs.com/package/mordorjs",
    "repo": "mordorjs",
    "homepage": "https://github.com/Pengeszikra/mordorjs#readme"
+  },
+  {
+   "name": "jsdoc-duck",
+   "version": "0.0.5",
+   "description": "react/jsdoc minimal typesafe state handling",
+   "date": "2024-08-28T04:33:31.025Z",
+   "url": "https://www.npmjs.com/package/jsdoc-duck",
+   "repo": "jsdoc-duck",
+   "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
   },
   {
    "name": "preact-slash",
@@ -1106,15 +1106,6 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "fencer",
-   "version": "0.0.2",
-   "description": "Experimental functional JSX framework",
-   "date": "2020-08-14T16:32:01.628Z",
-   "url": "https://www.npmjs.com/package/fencer",
-   "repo": "fencer",
-   "homepage": "https://github.com/Pengeszikra/fencer#readme"
-  },
-  {
    "name": "@pengeszikra/typescript-darwin-x64",
    "version": "7.1.0-pipeline.1",
    "description": "Native darwin-x64 compiler for the TypeScript unary pipeline POC",
@@ -1122,6 +1113,15 @@
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-darwin-x64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "fencer",
+   "version": "0.0.2",
+   "description": "Experimental functional JSX framework",
+   "date": "2020-08-14T16:32:01.628Z",
+   "url": "https://www.npmjs.com/package/fencer",
+   "repo": "fencer",
+   "homepage": "https://github.com/Pengeszikra/fencer#readme"
   },
   {
    "name": "marker-edit",
@@ -1142,15 +1142,6 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "callbag-take-to-finally",
-   "version": "0.2.0",
-   "description": "👜 Callbag operator which emits values emitted by the source as long as each value satisfies the given predicate, and then completes as soon as predicate is not satisfied. But call lastly function before callbag is over.",
-   "date": "2020-04-22T12:18:21.445Z",
-   "url": "https://www.npmjs.com/package/callbag-take-to-finally",
-   "repo": "callbag-take-to-finally",
-   "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
-  },
-  {
    "name": "@pengeszikra/typescript-win32-x64",
    "version": "7.1.0-pipeline.1",
    "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
@@ -1160,13 +1151,13 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "qwik-saga",
-   "version": "0.0.1",
-   "description": "react minimal typesafe state handling even with saga",
-   "date": "2023-10-06T09:00:38.741Z",
-   "url": "https://www.npmjs.com/package/qwik-saga",
-   "repo": "qwik-saga",
-   "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
+   "name": "callbag-take-to-finally",
+   "version": "0.2.0",
+   "description": "👜 Callbag operator which emits values emitted by the source as long as each value satisfies the given predicate, and then completes as soon as predicate is not satisfied. But call lastly function before callbag is over.",
+   "date": "2020-04-22T12:18:21.445Z",
+   "url": "https://www.npmjs.com/package/callbag-take-to-finally",
+   "repo": "callbag-take-to-finally",
+   "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
   },
   {
    "name": "@pengeszikra/typescript-linux-arm64",
@@ -1185,6 +1176,15 @@
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-arm64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "qwik-saga",
+   "version": "0.0.1",
+   "description": "react minimal typesafe state handling even with saga",
+   "date": "2023-10-06T09:00:38.741Z",
+   "url": "https://www.npmjs.com/package/qwik-saga",
+   "repo": "qwik-saga",
+   "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
   },
   {
    "name": "@pengeszikra/typescript-linux-x64",
