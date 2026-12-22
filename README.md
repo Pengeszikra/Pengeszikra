@@ -26,6 +26,16 @@ Here are some ideas to get you started:
 <br>
 
 <details>
+<summary><code>2026-12-22</code> <b>Spider-Paint new logo making</b> · <sub>new — not on the map yet</sub></summary>
+<br>
+<a href="https://dev.to/thethirdcup/spider-paint-new-logo-making-ee2"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5op3ohl8jtv9ccp65i6g.png" alt="" width="420"></a><br>
+Showdev Quick post about my logo design process on my tablet with using Concepts...<br>
+<sub>1 min read · ♡ 27 · #webdev #basic #discuss #showdev</sub><br>
+<a href="https://dev.to/thethirdcup/spider-paint-new-logo-making-ee2">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
 <summary><code>2026-12-20</code> <b>Reddit experts please help me!</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 <a href="https://dev.to/startupcafe/reddit-experts-please-help-me-130i"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmx87cof0uji28koi9cnf.webp" alt="" width="420"></a><br>
@@ -94,16 +104,6 @@ I'm afraid I like to phrase things far too cryptically, and of course nobody tak
 <br><br>
 </details>
 
-<details>
-<summary><code>2026-12-02</code> <b>View from my coffee shop</b> · <sub>Spider Paint → Rust</sub></summary>
-<br>
-<a href="https://dev.to/thethirdcup/view-from-my-coffee-shop-5hjb"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5k4dzmffe7z9f6z8tqql.png" alt="" width="420"></a><br>
-Just figure out where I plan to open my coffee shop! cargo install spi3desker Enter...<br>
-<sub>1 min read · ♡ 34 · #rust #architecture #coding #discuss</sub><br>
-<a href="https://dev.to/thethirdcup/view-from-my-coffee-shop-5hjb">Read on dev.to →</a>
-<br><br>
-</details>
-
 <sub>All posts: <a href="https://devto-post-map.vercel.app/">interactive map</a> · <a href="https://dev.to/pengeszikra">dev.to/pengeszikra</a></sub>
 </details>
 
@@ -111,8 +111,8 @@ Just figure out where I plan to open my coffee shop! cargo install spi3desker En
 <summary><b>📦 More on npm</b> — 9 projects no post mentions yet</summary>
 <br>
 
-- <a href="https://www.npmjs.com/package/spider-paint">📦 <code>spider-paint</code></a> <img src="https://img.shields.io/npm/v/spider-paint?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Spider Paint: the test and community workshop of the 3Draft engine (custom MCP test program)
 - <a href="https://www.npmjs.com/package/spi3der">📦 <code>spi3der</code></a> <img src="https://img.shields.io/npm/v/spi3der?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Browser-native 3D scene building, WebXR and ViRtuSH, based on 3Draft
+- <a href="https://www.npmjs.com/package/spider-paint">📦 <code>spider-paint</code></a> <img src="https://img.shields.io/npm/v/spider-paint?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Spider Paint: the test and community workshop of the 3Draft engine (custom MCP test program)
 - <a href="https://github.com/Pengeszikra/mesh3ll"><code>mesh3ll</code></a> <sub>Rust</sub> — mesh3ll 3Draft capable shell program <br><a href="https://www.npmjs.com/package/mesh3ll">📦 <code>mesh3ll</code></a> <img src="https://img.shields.io/npm/v/mesh3ll?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://github.com/Pengeszikra/marker"><code>marker</code></a> <sub>HTML · <a href="https://marker-nu.vercel.app">live ↗</a></sub> — markdown first pure html editor web component<br><a href="https://www.npmjs.com/package/marker-edit">📦 <code>marker-edit</code></a> <img src="https://img.shields.io/npm/v/marker-edit?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> · <a href="https://www.npmjs.com/package/marker-editor">📦 <code>marker-editor</code></a> <img src="https://img.shields.io/npm/v/marker-editor?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://github.com/Pengeszikra/qwik-saga"><code>qwik-saga</code></a> <sub>TypeScript</sub> — redux-saga like process handling for qwik<br><a href="https://www.npmjs.com/package/qwik-saga">📦 <code>qwik-saga</code></a> <img src="https://img.shields.io/npm/v/qwik-saga?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
