@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 <br>
 <a href="https://dev.to/thethirdcup/spider-paint-new-logo-making-ee2"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5op3ohl8jtv9ccp65i6g.png" alt="" width="420"></a><br>
 Showdev Quick post about my logo design process on my tablet with using Concepts...<br>
-<sub>1 min read · ♡ 27 · #webdev #basic #discuss #showdev</sub><br>
+<sub>1 min read · ♡ 29 · #webdev #basic #discuss #showdev</sub><br>
 <a href="https://dev.to/thethirdcup/spider-paint-new-logo-making-ee2">Read on dev.to →</a>
 <br><br>
 </details>
@@ -111,8 +111,8 @@ I'm afraid I like to phrase things far too cryptically, and of course nobody tak
 <summary><b>📦 More on npm</b> — 9 projects no post mentions yet</summary>
 <br>
 
-- <a href="https://www.npmjs.com/package/spi3der">📦 <code>spi3der</code></a> <img src="https://img.shields.io/npm/v/spi3der?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Browser-native 3D scene building, WebXR and ViRtuSH, based on 3Draft
 - <a href="https://www.npmjs.com/package/spider-paint">📦 <code>spider-paint</code></a> <img src="https://img.shields.io/npm/v/spider-paint?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Spider Paint: the test and community workshop of the 3Draft engine (custom MCP test program)
+- <a href="https://www.npmjs.com/package/spi3der">📦 <code>spi3der</code></a> <img src="https://img.shields.io/npm/v/spi3der?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Browser-native 3D scene building, WebXR and ViRtuSH, based on 3Draft
 - <a href="https://github.com/Pengeszikra/mesh3ll"><code>mesh3ll</code></a> <sub>Rust</sub> — mesh3ll 3Draft capable shell program <br><a href="https://www.npmjs.com/package/mesh3ll">📦 <code>mesh3ll</code></a> <img src="https://img.shields.io/npm/v/mesh3ll?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://github.com/Pengeszikra/marker"><code>marker</code></a> <sub>HTML · <a href="https://marker-nu.vercel.app">live ↗</a></sub> — markdown first pure html editor web component<br><a href="https://www.npmjs.com/package/marker-edit">📦 <code>marker-edit</code></a> <img src="https://img.shields.io/npm/v/marker-edit?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> · <a href="https://www.npmjs.com/package/marker-editor">📦 <code>marker-editor</code></a> <img src="https://img.shields.io/npm/v/marker-editor?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://github.com/Pengeszikra/qwik-saga"><code>qwik-saga</code></a> <sub>TypeScript</sub> — redux-saga like process handling for qwik<br><a href="https://www.npmjs.com/package/qwik-saga">📦 <code>qwik-saga</code></a> <img src="https://img.shields.io/npm/v/qwik-saga?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
