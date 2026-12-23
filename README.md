@@ -29,7 +29,7 @@ Here are some ideas to get you started:
 <summary><code>2026-12-22</code> <b>Software Forged in Fire</b> · <sub>Spider-Forge · Confluence</sub></summary>
 <br>
 I think there are very few developers as crazy as I am, developing their software by throwing it from...<br>
-<sub>7 min read · ♡ 16 · #showdev #hackathon #productivity #startup</sub><br>
+<sub>7 min read · ♡ 30 · #showdev #hackathon #productivity #startup</sub><br>
 <a href="https://dev.to/startupcafe/software-forged-in-fire-3cdl">Read on dev.to →</a>
 <br><br>
 </details>
@@ -39,7 +39,7 @@ I think there are very few developers as crazy as I am, developing their softwar
 <br>
 <a href="https://dev.to/thethirdcup/spider-paint-new-logo-making-ee2"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5op3ohl8jtv9ccp65i6g.png" alt="" width="420"></a><br>
 Showdev Quick post about my logo design process on my tablet with using Concepts...<br>
-<sub>1 min read · ♡ 30 · #webdev #basic #discuss #showdev</sub><br>
+<sub>1 min read · ♡ 31 · #webdev #basic #discuss #showdev</sub><br>
 <a href="https://dev.to/thethirdcup/spider-paint-new-logo-making-ee2">Read on dev.to →</a>
 <br><br>
 </details>

@@ -1,6 +1,18 @@
 {
- "generatedAt": "2026-12-23T00:41:14.242Z",
+ "generatedAt": "2026-12-23T04:27:36.198Z",
  "repos": [
+  {
+   "name": "Pengeszikra",
+   "url": "https://github.com/Pengeszikra/Pengeszikra",
+   "description": "",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-23T00:41:15Z",
+   "topics": []
+  },
   {
    "name": "devto-post-map",
    "url": "https://github.com/Pengeszikra/devto-post-map",
@@ -23,18 +35,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-22T21:54:38Z",
-   "topics": []
-  },
-  {
-   "name": "Pengeszikra",
-   "url": "https://github.com/Pengeszikra/Pengeszikra",
-   "description": "",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-22T20:25:06Z",
    "topics": []
   },
   {
@@ -1016,15 +1016,6 @@
    "homepage": "https://github.com/Pengeszikra/mesh3ll#readme"
   },
   {
-   "name": "hexaw",
-   "version": "0.5.0",
-   "description": "Dump WebAssembly to readable HEXAW assembly with exact byte offsets and encodings",
-   "date": "2026-10-25T21:48:30.635Z",
-   "url": "https://www.npmjs.com/package/hexaw",
-   "repo": "hexaw",
-   "homepage": "https://github.com/Pengeszikra/hexaw#readme"
-  },
-  {
    "name": "react-state-factory",
    "version": "0.1.2",
    "description": "react minimal typesafe state handling even with saga",
@@ -1034,13 +1025,13 @@
    "homepage": "https://github.com/Pengeszikra/react-state-factory#readme"
   },
   {
-   "name": "typerdux",
-   "version": "0.0.7",
-   "description": "react state handling helper based on useReducer and typescript",
-   "date": "2023-09-09T15:16:45.564Z",
-   "url": "https://www.npmjs.com/package/typerdux",
-   "repo": null,
-   "homepage": ""
+   "name": "hexaw",
+   "version": "0.5.0",
+   "description": "Dump WebAssembly to readable HEXAW assembly with exact byte offsets and encodings",
+   "date": "2026-10-25T21:48:30.635Z",
+   "url": "https://www.npmjs.com/package/hexaw",
+   "repo": "hexaw",
+   "homepage": "https://github.com/Pengeszikra/hexaw#readme"
   },
   {
    "name": "hexaw-repository",
@@ -1050,6 +1041,15 @@
    "url": "https://www.npmjs.com/package/hexaw-repository",
    "repo": "hexaw",
    "homepage": "https://github.com/Pengeszikra/hexaw#readme"
+  },
+  {
+   "name": "typerdux",
+   "version": "0.0.7",
+   "description": "react state handling helper based on useReducer and typescript",
+   "date": "2023-09-09T15:16:45.564Z",
+   "url": "https://www.npmjs.com/package/typerdux",
+   "repo": null,
+   "homepage": ""
   },
   {
    "name": "react-slash",
@@ -1079,15 +1079,6 @@
    "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
   },
   {
-   "name": "preact-slash",
-   "version": "0.8.4",
-   "description": "Tiny useReducer / jsx element naming oriented preact helper library.",
-   "date": "2020-02-19T05:59:53.686Z",
-   "url": "https://www.npmjs.com/package/preact-slash",
-   "repo": "react-slash",
-   "homepage": "https://github.com/Pengeszikra/react-slash#readme"
-  },
-  {
    "name": "react-troll",
    "version": "0.0.4",
    "description": "react useReducer organizator",
@@ -1095,6 +1086,15 @@
    "url": "https://www.npmjs.com/package/react-troll",
    "repo": "react-troll",
    "homepage": "https://github.com/Pengeszikra/react-troll#readme"
+  },
+  {
+   "name": "preact-slash",
+   "version": "0.8.4",
+   "description": "Tiny useReducer / jsx element naming oriented preact helper library.",
+   "date": "2020-02-19T05:59:53.686Z",
+   "url": "https://www.npmjs.com/package/preact-slash",
+   "repo": "react-slash",
+   "homepage": "https://github.com/Pengeszikra/react-slash#readme"
   },
   {
    "name": "fencer",
@@ -1151,15 +1151,6 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "@pengeszikra/typescript-win32-x64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:27.260Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "qwik-saga",
    "version": "0.0.1",
    "description": "react minimal typesafe state handling even with saga",
@@ -1169,11 +1160,11 @@
    "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
   },
   {
-   "name": "@pengeszikra/typescript-linux-arm64",
+   "name": "@pengeszikra/typescript-win32-x64",
    "version": "7.1.0-pipeline.1",
-   "description": "Native linux-arm64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:19.921Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-arm64",
+   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:27.260Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
@@ -1187,13 +1178,13 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "marker-editor",
-   "version": "0.0.1",
-   "description": "pure HTML markdown editor",
-   "date": "2024-12-11T08:30:22.976Z",
-   "url": "https://www.npmjs.com/package/marker-editor",
-   "repo": "marker",
-   "homepage": "https://github.com/Pengeszikra/marker#readme"
+   "name": "@pengeszikra/typescript-linux-arm64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native linux-arm64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:19.921Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-arm64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
    "name": "@pengeszikra/typescript-linux-x64",
@@ -1203,6 +1194,15 @@
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-x64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "marker-editor",
+   "version": "0.0.1",
+   "description": "pure HTML markdown editor",
+   "date": "2024-12-11T08:30:22.976Z",
+   "url": "https://www.npmjs.com/package/marker-editor",
+   "repo": "marker",
+   "homepage": "https://github.com/Pengeszikra/marker#readme"
   }
  ],
  "mentions": {
