@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-23T08:27:56.182Z",
+ "generatedAt": "2026-12-23T12:30:59.147Z",
  "repos": [
+  {
+   "name": "spider-daily",
+   "url": "https://github.com/Pengeszikra/spider-daily",
+   "description": "Spider-Paint for reddit",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-23T08:59:49Z",
+   "topics": []
+  },
+  {
+   "name": "spi3der",
+   "url": "https://github.com/Pengeszikra/spi3der",
+   "description": "MCP capable 3D workshop based on spider-painter, 3Draft, 5%",
+   "homepage": "",
+   "language": "Roff",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-23T08:37:16Z",
+   "topics": []
+  },
+  {
+   "name": "Pengeszikra",
+   "url": "https://github.com/Pengeszikra/Pengeszikra",
+   "description": "",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-23T08:27:57Z",
+   "topics": []
+  },
   {
    "name": "Spider-Paint",
    "url": "https://github.com/Pengeszikra/Spider-Paint",
@@ -14,18 +50,6 @@
    "topics": []
   },
   {
-   "name": "spi3der",
-   "url": "https://github.com/Pengeszikra/spi3der",
-   "description": "MCP capable 3D workshop based on spider-painter, 3Draft, 5%",
-   "homepage": "",
-   "language": "Roff",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-23T07:55:32Z",
-   "topics": []
-  },
-  {
    "name": "3Draft",
    "url": "https://github.com/Pengeszikra/3Draft",
    "description": "Minimalist AI first 3D engine",
@@ -35,18 +59,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-23T07:55:05Z",
-   "topics": []
-  },
-  {
-   "name": "Pengeszikra",
-   "url": "https://github.com/Pengeszikra/Pengeszikra",
-   "description": "",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-23T04:27:37Z",
    "topics": []
   },
   {
@@ -119,18 +131,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-20T16:01:42Z",
-   "topics": []
-  },
-  {
-   "name": "spider-daily",
-   "url": "https://github.com/Pengeszikra/spider-daily",
-   "description": "Spider-Paint for reddit",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-11T12:31:26Z",
    "topics": []
   },
   {
@@ -999,12 +999,12 @@
   },
   {
    "name": "spi3der",
-   "version": "26.12.22009",
+   "version": "26.12.23004",
    "description": "Browser-native 3D scene building, WebXR and ViRtuSH, based on 3Draft",
-   "date": "2026-12-22T16:12:24.862Z",
+   "date": "2026-12-23T08:42:22.137Z",
    "url": "https://www.npmjs.com/package/spi3der",
-   "repo": null,
-   "homepage": ""
+   "repo": "spi3der",
+   "homepage": "https://github.com/Pengeszikra/spi3der#readme"
   },
   {
    "name": "mesh3ll",
@@ -1061,15 +1061,6 @@
    "homepage": "https://github.com/Pengeszikra/react-slash#readme"
   },
   {
-   "name": "jsdoc-duck",
-   "version": "0.0.5",
-   "description": "react/jsdoc minimal typesafe state handling",
-   "date": "2024-08-28T04:33:31.025Z",
-   "url": "https://www.npmjs.com/package/jsdoc-duck",
-   "repo": "jsdoc-duck",
-   "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
-  },
-  {
    "name": "mordorjs",
    "version": "0.0.3",
    "description": "is a toolkit for first real 1D programming language and so much more",
@@ -1077,6 +1068,15 @@
    "url": "https://www.npmjs.com/package/mordorjs",
    "repo": "mordorjs",
    "homepage": "https://github.com/Pengeszikra/mordorjs#readme"
+  },
+  {
+   "name": "jsdoc-duck",
+   "version": "0.0.5",
+   "description": "react/jsdoc minimal typesafe state handling",
+   "date": "2024-08-28T04:33:31.025Z",
+   "url": "https://www.npmjs.com/package/jsdoc-duck",
+   "repo": "jsdoc-duck",
+   "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
   },
   {
    "name": "react-troll",
@@ -1133,20 +1133,20 @@
    "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
   },
   {
-   "name": "@pengeszikra/typescript-darwin-arm64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native darwin-arm64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:33:07.894Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-darwin-arm64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "@pengeszikra/typescript",
    "version": "7.1.0-pipeline.1",
    "description": "Experimental TypeScript compiler with a type-safe, single-input pipeline operator for TS and TSX",
    "date": "2026-09-30T20:32:36.103Z",
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-darwin-arm64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native darwin-arm64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:33:07.894Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-darwin-arm64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
