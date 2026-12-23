@@ -26,17 +26,26 @@ Here are some ideas to get you started:
 <br>
 
 <details>
-<summary><code>2026-12-22</code> <b>Spider-Paint new logo making</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-12-22</code> <b>Software Forged in Fire</b> · <sub>Spider-Forge · Confluence</sub></summary>
+<br>
+I think there are very few developers as crazy as I am, developing their software by throwing it from...<br>
+<sub>7 min read · ♡ 16 · #showdev #hackathon #productivity #startup</sub><br>
+<a href="https://dev.to/startupcafe/software-forged-in-fire-3cdl">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
+<summary><code>2026-12-22</code> <b>Spider-Paint new logo making</b> · <sub>Spider-Forge · Confluence</sub></summary>
 <br>
 <a href="https://dev.to/thethirdcup/spider-paint-new-logo-making-ee2"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5op3ohl8jtv9ccp65i6g.png" alt="" width="420"></a><br>
 Showdev Quick post about my logo design process on my tablet with using Concepts...<br>
-<sub>1 min read · ♡ 29 · #webdev #basic #discuss #showdev</sub><br>
+<sub>1 min read · ♡ 30 · #webdev #basic #discuss #showdev</sub><br>
 <a href="https://dev.to/thethirdcup/spider-paint-new-logo-making-ee2">Read on dev.to →</a>
 <br><br>
 </details>
 
 <details>
-<summary><code>2026-12-20</code> <b>Reddit experts please help me!</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-12-20</code> <b>Reddit experts please help me!</b> · <sub>Spider-Diorama · Reddit</sub></summary>
 <br>
 <a href="https://dev.to/startupcafe/reddit-experts-please-help-me-130i"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmx87cof0uji28koi9cnf.webp" alt="" width="420"></a><br>
 I've been a software developer for decades, but I'm practically a beginner when it comes to...<br>
@@ -46,7 +55,7 @@ I've been a software developer for decades, but I'm practically a beginner when 
 </details>
 
 <details>
-<summary><code>2026-12-15</code> <b>3Draft: 110kb 3D model without texture to save our resources</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-12-15</code> <b>3Draft: 110kb 3D model without texture to save our resources</b> · <sub>Spider Paint → Rust</sub></summary>
 <br>
 <a href="https://dev.to/thethirdcup/3draft-110kb-3d-model-without-texture-to-save-our-resources-249n"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxnee9fe3kbe54x7josyu.png" alt="" width="420"></a><br>
 I'd like to show you another milestone in the birth of a creative tool, which is exactly how I'd like...<br>
@@ -56,7 +65,7 @@ I'd like to show you another milestone in the birth of a creative tool, which is
 </details>
 
 <details>
-<summary><code>2026-12-12</code> <b>Claude plugin: spi3der</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-12-12</code> <b>Claude plugin: spi3der</b> · <sub>Spider Paint → Rust</sub></summary>
 <br>
 https://claude.ai/plugins/id/af270a47-637e-4605-b103-aef90e8bc87f%40anthropic-plugin-directory?via=di...<br>
 <sub>1 min read · ♡ 16 · #claude #productivity #mcp #tutorial</sub><br>
@@ -91,16 +100,6 @@ Just a quick post before I get back to my current favorite activity: overcoming 
 Cheat Sheet A historic moment — at least for me — because I've never made a cheat sheet...<br>
 <sub>1 min read · ♡ 22 · #programming #discuss #webdev #tutorial</sub><br>
 <a href="https://dev.to/pengeszikra/spider-diorama-cheat-sheet-3063">Read on dev.to →</a>
-<br><br>
-</details>
-
-<details>
-<summary><code>2026-12-05</code> <b>Illusionist reveal their cards! The mysterry of the 3 words CV!</b> · <sub>Satire, built for real</sub></summary>
-<br>
-<a href="https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F97t74j2nuq9oopwpzrag.png" alt="" width="420"></a><br>
-I'm afraid I like to phrase things far too cryptically, and of course nobody takes the time to dig...<br>
-<sub>4 min read · ♡ 41 · #discuss #programming #beginners #architecture</sub><br>
-<a href="https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0">Read on dev.to →</a>
 <br><br>
 </details>
 
