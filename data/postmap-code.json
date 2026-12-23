@@ -1,16 +1,28 @@
 {
- "generatedAt": "2026-12-23T16:26:04.871Z",
+ "generatedAt": "2026-12-23T20:25:44.929Z",
  "repos": [
   {
-   "name": "Spider-Paint",
-   "url": "https://github.com/Pengeszikra/Spider-Paint",
-   "description": "Based on 3Draft independent 3D 3editor. Was in 2012 a lightweight 3D test scene builder program based on Three.js / webGL with a little Big Bum animation",
-   "homepage": "https://spider-paint.vercel.app",
-   "language": "Roff",
+   "name": "spi3desker",
+   "url": "https://github.com/Pengeszikra/spi3desker",
+   "description": "Spider Paint 3D workshop desktop bye rust",
+   "homepage": "",
+   "language": "Rust",
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-23T15:50:16Z",
+   "pushedAt": "2026-12-23T18:25:47Z",
+   "topics": []
+  },
+  {
+   "name": "spi3derr",
+   "url": "https://github.com/Pengeszikra/spi3derr",
+   "description": "Rust based spi3der",
+   "homepage": "",
+   "language": "Rust",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-23T18:25:04Z",
    "topics": []
   },
   {
@@ -22,7 +34,19 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-23T12:31:00Z",
+   "pushedAt": "2026-12-23T16:26:06Z",
+   "topics": []
+  },
+  {
+   "name": "Spider-Paint",
+   "url": "https://github.com/Pengeszikra/Spider-Paint",
+   "description": "Based on 3Draft independent 3D 3editor. Was in 2012 a lightweight 3D test scene builder program based on Three.js / webGL with a little Big Bum animation",
+   "homepage": "https://spider-paint.vercel.app",
+   "language": "Roff",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-23T15:50:16Z",
    "topics": []
   },
   {
@@ -107,30 +131,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-20T16:36:16Z",
-   "topics": []
-  },
-  {
-   "name": "spi3desker",
-   "url": "https://github.com/Pengeszikra/spi3desker",
-   "description": "Spider Paint 3D workshop desktop bye rust",
-   "homepage": "",
-   "language": "Rust",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-20T16:09:49Z",
-   "topics": []
-  },
-  {
-   "name": "spi3derr",
-   "url": "https://github.com/Pengeszikra/spi3derr",
-   "description": "Rust based spi3der",
-   "homepage": "",
-   "language": "Rust",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-20T16:01:42Z",
    "topics": []
   },
   {
@@ -1043,15 +1043,6 @@
    "homepage": "https://github.com/Pengeszikra/hexaw#readme"
   },
   {
-   "name": "hexaw-repository",
-   "version": "0.5.0",
-   "description": "HEXAW CLI and browser Workshop",
-   "date": "2026-10-25T21:47:33.269Z",
-   "url": "https://www.npmjs.com/package/hexaw-repository",
-   "repo": "hexaw",
-   "homepage": "https://github.com/Pengeszikra/hexaw#readme"
-  },
-  {
    "name": "react-slash",
    "version": "0.8.5",
    "description": "Tiny useReducer / jsx element naming oriented react helper library.",
@@ -1061,13 +1052,13 @@
    "homepage": "https://github.com/Pengeszikra/react-slash#readme"
   },
   {
-   "name": "mordorjs",
-   "version": "0.0.3",
-   "description": "is a toolkit for first real 1D programming language and so much more",
-   "date": "2026-04-12T20:23:10.426Z",
-   "url": "https://www.npmjs.com/package/mordorjs",
-   "repo": "mordorjs",
-   "homepage": "https://github.com/Pengeszikra/mordorjs#readme"
+   "name": "hexaw-repository",
+   "version": "0.5.0",
+   "description": "HEXAW CLI and browser Workshop",
+   "date": "2026-10-25T21:47:33.269Z",
+   "url": "https://www.npmjs.com/package/hexaw-repository",
+   "repo": "hexaw",
+   "homepage": "https://github.com/Pengeszikra/hexaw#readme"
   },
   {
    "name": "jsdoc-duck",
@@ -1077,6 +1068,15 @@
    "url": "https://www.npmjs.com/package/jsdoc-duck",
    "repo": "jsdoc-duck",
    "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
+  },
+  {
+   "name": "mordorjs",
+   "version": "0.0.3",
+   "description": "is a toolkit for first real 1D programming language and so much more",
+   "date": "2026-04-12T20:23:10.426Z",
+   "url": "https://www.npmjs.com/package/mordorjs",
+   "repo": "mordorjs",
+   "homepage": "https://github.com/Pengeszikra/mordorjs#readme"
   },
   {
    "name": "react-troll",
@@ -1124,24 +1124,6 @@
    "homepage": "https://github.com/Pengeszikra/marker#readme"
   },
   {
-   "name": "callbag-take-to-finally",
-   "version": "0.2.0",
-   "description": "👜 Callbag operator which emits values emitted by the source as long as each value satisfies the given predicate, and then completes as soon as predicate is not satisfied. But call lastly function before callbag is over.",
-   "date": "2020-04-22T12:18:21.445Z",
-   "url": "https://www.npmjs.com/package/callbag-take-to-finally",
-   "repo": "callbag-take-to-finally",
-   "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
-  },
-  {
-   "name": "@pengeszikra/typescript",
-   "version": "7.1.0-pipeline.1",
-   "description": "Experimental TypeScript compiler with a type-safe, single-input pipeline operator for TS and TSX",
-   "date": "2026-09-30T20:32:36.103Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "@pengeszikra/typescript-darwin-arm64",
    "version": "7.1.0-pipeline.1",
    "description": "Native darwin-arm64 compiler for the TypeScript unary pipeline POC",
@@ -1149,6 +1131,15 @@
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-darwin-arm64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "callbag-take-to-finally",
+   "version": "0.2.0",
+   "description": "👜 Callbag operator which emits values emitted by the source as long as each value satisfies the given predicate, and then completes as soon as predicate is not satisfied. But call lastly function before callbag is over.",
+   "date": "2020-04-22T12:18:21.445Z",
+   "url": "https://www.npmjs.com/package/callbag-take-to-finally",
+   "repo": "callbag-take-to-finally",
+   "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
   },
   {
    "name": "qwik-saga",
@@ -1160,20 +1151,20 @@
    "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
   },
   {
+   "name": "@pengeszikra/typescript",
+   "version": "7.1.0-pipeline.1",
+   "description": "Experimental TypeScript compiler with a type-safe, single-input pipeline operator for TS and TSX",
+   "date": "2026-09-30T20:32:36.103Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
    "name": "@pengeszikra/typescript-win32-x64",
    "version": "7.1.0-pipeline.1",
    "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
    "date": "2026-09-30T20:32:27.260Z",
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
-   "name": "@pengeszikra/typescript-win32-arm64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native win32-arm64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:33.727Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-arm64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
@@ -1187,11 +1178,11 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "@pengeszikra/typescript-linux-x64",
+   "name": "@pengeszikra/typescript-win32-arm64",
    "version": "7.1.0-pipeline.1",
-   "description": "Native linux-x64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:13.529Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-x64",
+   "description": "Native win32-arm64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:33.727Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-arm64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
@@ -1203,6 +1194,15 @@
    "url": "https://www.npmjs.com/package/marker-editor",
    "repo": "marker",
    "homepage": "https://github.com/Pengeszikra/marker#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-linux-x64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native linux-x64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:13.529Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-x64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   }
  ],
  "mentions": {
