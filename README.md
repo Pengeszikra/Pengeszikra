@@ -26,10 +26,19 @@ Here are some ideas to get you started:
 <br>
 
 <details>
+<summary><code>2026-12-24</code> <b>Three Years of Trust in an Imperfect Human–AI Working Relationship</b> · <sub>new — not on the map yet</sub></summary>
+<br>
+Three years of trust in a working relationship between an imperfect human and AI. Just the...<br>
+<sub>8 min read · ♡ 33 · #discuss #ai #mentalhealth #opensource</sub><br>
+<a href="https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
 <summary><code>2026-12-22</code> <b>Software Forged in Fire</b> · <sub>Spider-Forge · Confluence</sub></summary>
 <br>
 I think there are very few developers as crazy as I am, developing their software by throwing it from...<br>
-<sub>7 min read · ♡ 45 · #showdev #hackathon #productivity #startup</sub><br>
+<sub>7 min read · ♡ 46 · #showdev #hackathon #productivity #startup</sub><br>
 <a href="https://dev.to/startupcafe/software-forged-in-fire-3cdl">Read on dev.to →</a>
 <br><br>
 </details>
@@ -90,16 +99,6 @@ Two years ago, the first competition in my Devpost adventure was the Reddit game
 Just a quick post before I get back to my current favorite activity: overcoming my personal fears....<br>
 <sub>2 min read · ♡ 44 · #ai #discuss #gamedev #webdev</sub><br>
 <a href="https://dev.to/thethirdcup/6-for-influencer-mimicry-5c63">Read on dev.to →</a>
-<br><br>
-</details>
-
-<details>
-<summary><code>2026-12-09</code> <b>Spider Diorama :: Cheat Sheet</b> · <sub>Spider-Diorama · Reddit</sub></summary>
-<br>
-<a href="https://dev.to/pengeszikra/spider-diorama-cheat-sheet-3063"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl0rbjktnws57gh474802.png" alt="" width="420"></a><br>
-Cheat Sheet A historic moment — at least for me — because I've never made a cheat sheet...<br>
-<sub>1 min read · ♡ 22 · #programming #discuss #webdev #tutorial</sub><br>
-<a href="https://dev.to/pengeszikra/spider-diorama-cheat-sheet-3063">Read on dev.to →</a>
 <br><br>
 </details>
 
