@@ -29,7 +29,7 @@ Here are some ideas to get you started:
 <summary><code>2026-12-24</code> <b>Three Years of Trust in an Imperfect Human–AI Working Relationship</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 Three years of trust in a working relationship between an imperfect human and AI. Just the...<br>
-<sub>8 min read · ♡ 42 · #discuss #ai #mentalhealth #opensource</sub><br>
+<sub>8 min read · ♡ 51 · #discuss #ai #mentalhealth #opensource</sub><br>
 <a href="https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m">Read on dev.to →</a>
 <br><br>
 </details>
