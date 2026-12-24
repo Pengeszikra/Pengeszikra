@@ -29,7 +29,7 @@ Here are some ideas to get you started:
 <summary><code>2026-12-24</code> <b>Three Years of Trust in an Imperfect Human–AI Working Relationship</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 Three years of trust in a working relationship between an imperfect human and AI. Just the...<br>
-<sub>8 min read · ♡ 33 · #discuss #ai #mentalhealth #opensource</sub><br>
+<sub>8 min read · ♡ 42 · #discuss #ai #mentalhealth #opensource</sub><br>
 <a href="https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m">Read on dev.to →</a>
 <br><br>
 </details>
@@ -58,7 +58,7 @@ Showdev Quick post about my logo design process on my tablet with using Concepts
 <br>
 <a href="https://dev.to/startupcafe/reddit-experts-please-help-me-130i"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmx87cof0uji28koi9cnf.webp" alt="" width="420"></a><br>
 I've been a software developer for decades, but I'm practically a beginner when it comes to...<br>
-<sub>1 min read · ♡ 41 · #help #mentalhealth #beginners #socialmedia</sub><br>
+<sub>1 min read · ♡ 42 · #help #mentalhealth #beginners #socialmedia</sub><br>
 <a href="https://dev.to/startupcafe/reddit-experts-please-help-me-130i">Read on dev.to →</a>
 <br><br>
 </details>
