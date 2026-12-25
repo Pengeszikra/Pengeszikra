@@ -26,6 +26,15 @@ Here are some ideas to get you started:
 <br>
 
 <details>
+<summary><code>2026-12-25</code> <b>It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards</b> · <sub>new — not on the map yet</sub></summary>
+<br>
+Wishing you all a blessed Christmas! 🎄 I went to the trouble of over-explaining Singularity News...<br>
+<sub>1 min read · ♡ 15 · #opensource #discuss #gamedev #ai</sub><br>
+<a href="https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
 <summary><code>2026-12-24</code> <b>Three Years of Trust in an Imperfect Human–AI Working Relationship</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 Three years of trust in a working relationship between an imperfect human and AI. Just the...<br>
@@ -90,15 +99,6 @@ Two years ago, the first competition in my Devpost adventure was the Reddit game
 🧩 <a href="https://github.com/Pengeszikra/flogon-board"><code>flogon-board</code></a><br>
 <sub>2 min read · ♡ 24 · #css #gamedev #programming #showdev</sub><br>
 <a href="https://dev.to/pengeszikra/spider-diorama-lets-face-our-inner-fears-2fda">Read on dev.to →</a>
-<br><br>
-</details>
-
-<details>
-<summary><code>2026-12-09</code> <b>$6 for influencer mimicry</b> · <sub>AI &amp; authorship</sub></summary>
-<br>
-Just a quick post before I get back to my current favorite activity: overcoming my personal fears....<br>
-<sub>2 min read · ♡ 44 · #ai #discuss #gamedev #webdev</sub><br>
-<a href="https://dev.to/thethirdcup/6-for-influencer-mimicry-5c63">Read on dev.to →</a>
 <br><br>
 </details>
 
