@@ -29,7 +29,7 @@ Here are some ideas to get you started:
 <summary><code>2026-12-25</code> <b>It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 Wishing you all a blessed Christmas! 🎄 I went to the trouble of over-explaining Singularity News...<br>
-<sub>1 min read · ♡ 43 · #opensource #discuss #gamedev #ai</sub><br>
+<sub>1 min read · ♡ 44 · #opensource #discuss #gamedev #ai</sub><br>
 <a href="https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff">Read on dev.to →</a>
 <br><br>
 </details>
