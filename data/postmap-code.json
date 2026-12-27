@@ -1,6 +1,18 @@
 {
- "generatedAt": "2026-12-27T04:26:54.273Z",
+ "generatedAt": "2026-12-27T08:26:57.869Z",
  "repos": [
+  {
+   "name": "Pengeszikra",
+   "url": "https://github.com/Pengeszikra/Pengeszikra",
+   "description": "",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-27T04:26:55Z",
+   "topics": []
+  },
   {
    "name": "tuskek-es-gyokerek",
    "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
@@ -11,18 +23,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-27T04:23:33Z",
-   "topics": []
-  },
-  {
-   "name": "Pengeszikra",
-   "url": "https://github.com/Pengeszikra/Pengeszikra",
-   "description": "",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-27T00:43:10Z",
    "topics": []
   },
   {
