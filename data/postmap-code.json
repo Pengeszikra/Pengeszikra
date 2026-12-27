@@ -1,6 +1,18 @@
 {
- "generatedAt": "2026-12-27T16:25:02.454Z",
+ "generatedAt": "2026-12-27T20:24:54.324Z",
  "repos": [
+  {
+   "name": "spider-daily",
+   "url": "https://github.com/Pengeszikra/spider-daily",
+   "description": "Spider-Paint for reddit",
+   "homepage": "https://spider-daily.vercel.app",
+   "language": "Roff",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-27T17:45:59Z",
+   "topics": []
+  },
   {
    "name": "bloo3D-ray",
    "url": "https://github.com/Pengeszikra/bloo3D-ray",
@@ -10,7 +22,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-27T15:13:38Z",
+   "pushedAt": "2026-12-27T17:15:32Z",
    "topics": []
   },
   {
@@ -22,19 +34,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-27T12:29:17Z",
-   "topics": []
-  },
-  {
-   "name": "spider-daily",
-   "url": "https://github.com/Pengeszikra/spider-daily",
-   "description": "Spider-Paint for reddit",
-   "homepage": "https://spider-daily.vercel.app",
-   "language": "Roff",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-27T12:29:16Z",
+   "pushedAt": "2026-12-27T16:25:03Z",
    "topics": []
   },
   {
@@ -1037,15 +1037,6 @@
    "homepage": "https://github.com/Pengeszikra/react-state-factory#readme"
   },
   {
-   "name": "typerdux",
-   "version": "0.0.7",
-   "description": "react state handling helper based on useReducer and typescript",
-   "date": "2023-09-09T15:16:45.564Z",
-   "url": "https://www.npmjs.com/package/typerdux",
-   "repo": null,
-   "homepage": ""
-  },
-  {
    "name": "hexaw",
    "version": "0.5.0",
    "description": "Dump WebAssembly to readable HEXAW assembly with exact byte offsets and encodings",
@@ -1053,6 +1044,15 @@
    "url": "https://www.npmjs.com/package/hexaw",
    "repo": "hexaw",
    "homepage": "https://github.com/Pengeszikra/hexaw#readme"
+  },
+  {
+   "name": "typerdux",
+   "version": "0.0.7",
+   "description": "react state handling helper based on useReducer and typescript",
+   "date": "2023-09-09T15:16:45.564Z",
+   "url": "https://www.npmjs.com/package/typerdux",
+   "repo": null,
+   "homepage": ""
   },
   {
    "name": "hexaw-repository",
@@ -1181,15 +1181,6 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "@pengeszikra/typescript-win32-x64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:27.260Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "@pengeszikra/typescript-linux-x64",
    "version": "7.1.0-pipeline.1",
    "description": "Native linux-x64 compiler for the TypeScript unary pipeline POC",
@@ -1208,6 +1199,15 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
+   "name": "@pengeszikra/typescript-win32-x64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:27.260Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
    "name": "marker-editor",
    "version": "0.0.1",
    "description": "pure HTML markdown editor",
@@ -1218,9 +1218,9 @@
   },
   {
    "name": "bloo3d-ray",
-   "version": "26.12.27002",
+   "version": "26.12.27003",
    "description": "Render 3Draft scenes to PNG or self-contained WebGL 2 turntables with Blood and WebAssembly.",
-   "date": "2026-12-27T14:22:48.570Z",
+   "date": "2026-12-27T17:17:06.701Z",
    "url": "https://www.npmjs.com/package/bloo3d-ray",
    "repo": "bloo3D-ray",
    "homepage": "https://github.com/Pengeszikra/bloo3D-ray#readme"
