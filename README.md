@@ -29,7 +29,7 @@ Here are some ideas to get you started:
 <summary><code>2026-12-28</code> <b>My first short film made with Blood</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 🎬 My first short film made with Blood 🩸 Just a quick post before I go to bed. I've just...<br>
-<sub>1 min read · ♡ 34 · #discuss #showdev #claude #blood</sub><br>
+<sub>1 min read · ♡ 43 · #discuss #showdev #claude #blood</sub><br>
 <a href="https://dev.to/startupcafe/my-first-short-film-made-with-blood-3817">Read on dev.to →</a>
 <br><br>
 </details>
