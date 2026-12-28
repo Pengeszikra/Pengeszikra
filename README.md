@@ -106,10 +106,11 @@ Two years ago, the first competition in my Devpost adventure was the Reddit game
 </details>
 
 <details>
-<summary><b>📦 More on npm</b> — 10 projects no post mentions yet</summary>
+<summary><b>📦 More on npm</b> — 11 projects no post mentions yet</summary>
 <br>
 
 - <a href="https://github.com/Pengeszikra/bloo3D-ray"><code>bloo3D-ray</code></a> <sub>JavaScript</sub> — Hyper realism for .3draft written in blood<br><a href="https://www.npmjs.com/package/bloo3d-ray">📦 <code>bloo3d-ray</code></a> <img src="https://img.shields.io/npm/v/bloo3d-ray?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
+- <a href="https://github.com/Pengeszikra/3draft-nexus"><code>3draft-nexus</code></a> <sub>JavaScript</sub> — 3Draft Nexus — Everything connected. Written in Blood.<br><a href="https://www.npmjs.com/package/3draft-nexus">📦 <code>3draft-nexus</code></a> <img src="https://img.shields.io/npm/v/3draft-nexus?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://www.npmjs.com/package/spider-paint">📦 <code>spider-paint</code></a> <img src="https://img.shields.io/npm/v/spider-paint?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Spider Paint: the test and community workshop of the 3Draft engine (custom MCP test program)
 - <a href="https://github.com/Pengeszikra/spi3der"><code>spi3der</code></a> <sub>Roff</sub> — MCP capable 3D workshop based on spider-painter, 3Draft, 5%<br><a href="https://www.npmjs.com/package/spi3der">📦 <code>spi3der</code></a> <img src="https://img.shields.io/npm/v/spi3der?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://github.com/Pengeszikra/mesh3ll"><code>mesh3ll</code></a> <sub>Rust</sub> — mesh3ll 3Draft capable shell program <br><a href="https://www.npmjs.com/package/mesh3ll">📦 <code>mesh3ll</code></a> <img src="https://img.shields.io/npm/v/mesh3ll?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
