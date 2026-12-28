@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T04:30:28.388Z",
+ "generatedAt": "2026-12-28T08:29:50.927Z",
  "repos": [
   {
    "name": "Pengeszikra",
@@ -10,7 +10,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-28T00:44:04Z",
+   "pushedAt": "2026-12-28T04:30:29Z",
    "topics": []
   },
   {
@@ -1184,15 +1184,6 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "@pengeszikra/typescript-linux-arm64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native linux-arm64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:19.921Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-arm64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "@pengeszikra/typescript-linux-x64",
    "version": "7.1.0-pipeline.1",
    "description": "Native linux-x64 compiler for the TypeScript unary pipeline POC",
@@ -1207,6 +1198,15 @@
    "description": "Native win32-arm64 compiler for the TypeScript unary pipeline POC",
    "date": "2026-09-30T20:32:33.727Z",
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-arm64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-linux-arm64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native linux-arm64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:19.921Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-arm64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
@@ -1706,6 +1706,18 @@
    "stamp": "2026-12-25T11:38:04Z",
    "repos": [],
    "packages": []
+  },
+  "5387612": {
+   "stamp": "2026-12-27T23:27:53Z",
+   "repos": [
+    "bloo3d-ray"
+   ],
+   "packages": []
+  },
+  "5389440": {
+   "stamp": "2026-12-28T02:25:03Z",
+   "repos": [],
+   "packages": []
   }
  },
  "links": {
@@ -1907,6 +1919,16 @@
     "flogon-board"
    ],
    "packages": []
+  },
+  "5387612": {
+   "url": "https://dev.to/thethirdcup/fresh-blood-3964",
+   "title": "Fresh Blood",
+   "repos": [
+    "bloo3D-ray"
+   ],
+   "packages": [
+    "bloo3d-ray"
+   ]
   }
  }
 }

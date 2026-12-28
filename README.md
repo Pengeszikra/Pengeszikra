@@ -26,6 +26,26 @@ Here are some ideas to get you started:
 <br>
 
 <details>
+<summary><code>2026-12-28</code> <b>My first short film made with Blood</b> · <sub>new — not on the map yet</sub></summary>
+<br>
+🎬 My first short film made with Blood 🩸 Just a quick post before I go to bed. I've just...<br>
+<sub>1 min read · ♡ 28 · #discuss #showdev #claude #blood</sub><br>
+<a href="https://dev.to/startupcafe/my-first-short-film-made-with-blood-3817">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
+<summary><code>2026-12-27</code> <b>Fresh Blood</b> · <sub>new — not on the map yet</sub></summary>
+<br>
+<a href="https://dev.to/thethirdcup/fresh-blood-3964"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Febp5t2aioxo8tey8mmxb.png" alt="" width="420"></a><br>
+🩸 Blood is the newest programming language. It's so new that it was released just 5 days...<br>
+🧩 <a href="https://github.com/Pengeszikra/bloo3D-ray"><code>bloo3D-ray</code></a> <a href="https://www.npmjs.com/package/bloo3d-ray">📦 <code>bloo3d-ray</code></a> <img src="https://img.shields.io/npm/v/bloo3d-ray?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"><br>
+<sub>2 min read · ♡ 28 · #discuss #programming #opensource #showdev</sub><br>
+<a href="https://dev.to/thethirdcup/fresh-blood-3964">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
 <summary><code>2026-12-25</code> <b>It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 Wishing you all a blessed Christmas! 🎄 I went to the trouble of over-explaining Singularity News...<br>
@@ -82,34 +102,13 @@ I'd like to show you another milestone in the birth of a creative tool, which is
 <br><br>
 </details>
 
-<details>
-<summary><code>2026-12-12</code> <b>Claude plugin: spi3der</b> · <sub>Spider Paint → Rust</sub></summary>
-<br>
-https://claude.ai/plugins/id/af270a47-637e-4605-b103-aef90e8bc87f%40anthropic-plugin-directory?via=di...<br>
-<sub>1 min read · ♡ 16 · #claude #productivity #mcp #tutorial</sub><br>
-<a href="https://dev.to/pengeszikra/claude-plugin-spi3der-2373">Read on dev.to →</a>
-<br><br>
-</details>
-
-<details>
-<summary><code>2026-12-11</code> <b>Spider Diorama: let's face our inner fears!</b> · <sub>Spider-Diorama · Reddit</sub></summary>
-<br>
-<a href="https://dev.to/pengeszikra/spider-diorama-lets-face-our-inner-fears-2fda"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffntuo7yt7t49a9jlkz24.png" alt="" width="420"></a><br>
-Two years ago, the first competition in my Devpost adventure was the Reddit game competition at the...<br>
-🧩 <a href="https://github.com/Pengeszikra/flogon-board"><code>flogon-board</code></a><br>
-<sub>2 min read · ♡ 24 · #css #gamedev #programming #showdev</sub><br>
-<a href="https://dev.to/pengeszikra/spider-diorama-lets-face-our-inner-fears-2fda">Read on dev.to →</a>
-<br><br>
-</details>
-
 <sub>All posts: <a href="https://devto-post-map.vercel.app/">interactive map</a> · <a href="https://dev.to/pengeszikra">dev.to/pengeszikra</a></sub>
 </details>
 
 <details>
-<summary><b>📦 More on npm</b> — 11 projects no post mentions yet</summary>
+<summary><b>📦 More on npm</b> — 10 projects no post mentions yet</summary>
 <br>
 
-- <a href="https://github.com/Pengeszikra/bloo3D-ray"><code>bloo3D-ray</code></a> <sub>JavaScript</sub> — Hyper realism for .3draft written in blood<br><a href="https://www.npmjs.com/package/bloo3d-ray">📦 <code>bloo3d-ray</code></a> <img src="https://img.shields.io/npm/v/bloo3d-ray?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://github.com/Pengeszikra/3draft-nexus"><code>3draft-nexus</code></a> <sub>JavaScript</sub> — 3Draft Nexus — Everything connected. Written in Blood.<br><a href="https://www.npmjs.com/package/3draft-nexus">📦 <code>3draft-nexus</code></a> <img src="https://img.shields.io/npm/v/3draft-nexus?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://www.npmjs.com/package/spider-paint">📦 <code>spider-paint</code></a> <img src="https://img.shields.io/npm/v/spider-paint?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Spider Paint: the test and community workshop of the 3Draft engine (custom MCP test program)
 - <a href="https://github.com/Pengeszikra/spi3der"><code>spi3der</code></a> <sub>Roff</sub> — MCP capable 3D workshop based on spider-painter, 3Draft, 5%<br><a href="https://www.npmjs.com/package/spi3der">📦 <code>spi3der</code></a> <img src="https://img.shields.io/npm/v/spi3der?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
