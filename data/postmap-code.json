@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T08:29:50.927Z",
+ "generatedAt": "2026-12-28T12:31:17.864Z",
  "repos": [
   {
    "name": "Pengeszikra",
@@ -10,7 +10,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-28T04:30:29Z",
+   "pushedAt": "2026-12-28T08:29:52Z",
    "topics": []
   },
   {
@@ -1049,15 +1049,6 @@
    "homepage": "https://github.com/Pengeszikra/react-state-factory#readme"
   },
   {
-   "name": "hexaw",
-   "version": "0.5.0",
-   "description": "Dump WebAssembly to readable HEXAW assembly with exact byte offsets and encodings",
-   "date": "2026-10-25T21:48:30.635Z",
-   "url": "https://www.npmjs.com/package/hexaw",
-   "repo": "hexaw",
-   "homepage": "https://github.com/Pengeszikra/hexaw#readme"
-  },
-  {
    "name": "typerdux",
    "version": "0.0.7",
    "description": "react state handling helper based on useReducer and typescript",
@@ -1065,6 +1056,15 @@
    "url": "https://www.npmjs.com/package/typerdux",
    "repo": null,
    "homepage": ""
+  },
+  {
+   "name": "hexaw",
+   "version": "0.5.0",
+   "description": "Dump WebAssembly to readable HEXAW assembly with exact byte offsets and encodings",
+   "date": "2026-10-25T21:48:30.635Z",
+   "url": "https://www.npmjs.com/package/hexaw",
+   "repo": "hexaw",
+   "homepage": "https://github.com/Pengeszikra/hexaw#readme"
   },
   {
    "name": "hexaw-repository",
@@ -1094,15 +1094,6 @@
    "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
   },
   {
-   "name": "react-troll",
-   "version": "0.0.4",
-   "description": "react useReducer organizator",
-   "date": "2020-11-05T21:24:18.642Z",
-   "url": "https://www.npmjs.com/package/react-troll",
-   "repo": "react-troll",
-   "homepage": "https://github.com/Pengeszikra/react-troll#readme"
-  },
-  {
    "name": "mordorjs",
    "version": "0.0.3",
    "description": "is a toolkit for first real 1D programming language and so much more",
@@ -1110,6 +1101,15 @@
    "url": "https://www.npmjs.com/package/mordorjs",
    "repo": "mordorjs",
    "homepage": "https://github.com/Pengeszikra/mordorjs#readme"
+  },
+  {
+   "name": "react-troll",
+   "version": "0.0.4",
+   "description": "react useReducer organizator",
+   "date": "2020-11-05T21:24:18.642Z",
+   "url": "https://www.npmjs.com/package/react-troll",
+   "repo": "react-troll",
+   "homepage": "https://github.com/Pengeszikra/react-troll#readme"
   },
   {
    "name": "preact-slash",
@@ -1202,20 +1202,20 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "@pengeszikra/typescript-linux-arm64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native linux-arm64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:19.921Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-arm64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "@pengeszikra/typescript-win32-x64",
    "version": "7.1.0-pipeline.1",
    "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
    "date": "2026-09-30T20:32:27.260Z",
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-linux-arm64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native linux-arm64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:19.921Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-arm64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
