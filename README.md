@@ -29,7 +29,7 @@ Here are some ideas to get you started:
 <summary><code>2026-12-28</code> <b>My first short film made with Blood</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 🎬 My first short film made with Blood 🩸 Just a quick post before I go to bed. I've just...<br>
-<sub>1 min read · ♡ 43 · #discuss #showdev #claude #blood</sub><br>
+<sub>1 min read · ♡ 44 · #discuss #showdev #claude #blood</sub><br>
 <a href="https://dev.to/startupcafe/my-first-short-film-made-with-blood-3817">Read on dev.to →</a>
 <br><br>
 </details>
@@ -40,7 +40,7 @@ Here are some ideas to get you started:
 <a href="https://dev.to/thethirdcup/fresh-blood-3964"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Febp5t2aioxo8tey8mmxb.png" alt="" width="420"></a><br>
 🩸 Blood is the newest programming language. It's so new that it was released just 5 days...<br>
 🧩 <a href="https://github.com/Pengeszikra/bloo3D-ray"><code>bloo3D-ray</code></a> <a href="https://www.npmjs.com/package/bloo3d-ray">📦 <code>bloo3d-ray</code></a> <img src="https://img.shields.io/npm/v/bloo3d-ray?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"><br>
-<sub>2 min read · ♡ 38 · #discuss #programming #opensource #showdev</sub><br>
+<sub>2 min read · ♡ 39 · #discuss #programming #opensource #showdev</sub><br>
 <a href="https://dev.to/thethirdcup/fresh-blood-3964">Read on dev.to →</a>
 <br><br>
 </details>
