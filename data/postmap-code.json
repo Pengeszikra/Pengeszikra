@@ -1,6 +1,18 @@
 {
- "generatedAt": "2026-12-30T00:41:36.027Z",
+ "generatedAt": "2026-12-30T04:27:55.047Z",
  "repos": [
+  {
+   "name": "Pengeszikra",
+   "url": "https://github.com/Pengeszikra/Pengeszikra",
+   "description": "",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-30T00:41:37Z",
+   "topics": []
+  },
   {
    "name": "wyoming-space-station",
    "url": "https://github.com/Pengeszikra/wyoming-space-station",
@@ -11,18 +23,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-29T21:44:00Z",
-   "topics": []
-  },
-  {
-   "name": "Pengeszikra",
-   "url": "https://github.com/Pengeszikra/Pengeszikra",
-   "description": "",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-29T20:25:40Z",
    "topics": []
   },
   {
@@ -1070,20 +1070,20 @@
    "homepage": ""
   },
   {
-   "name": "hexaw",
-   "version": "0.5.0",
-   "description": "Dump WebAssembly to readable HEXAW assembly with exact byte offsets and encodings",
-   "date": "2026-10-25T21:48:30.635Z",
-   "url": "https://www.npmjs.com/package/hexaw",
-   "repo": "hexaw",
-   "homepage": "https://github.com/Pengeszikra/hexaw#readme"
-  },
-  {
    "name": "hexaw-repository",
    "version": "0.5.0",
    "description": "HEXAW CLI and browser Workshop",
    "date": "2026-10-25T21:47:33.269Z",
    "url": "https://www.npmjs.com/package/hexaw-repository",
+   "repo": "hexaw",
+   "homepage": "https://github.com/Pengeszikra/hexaw#readme"
+  },
+  {
+   "name": "hexaw",
+   "version": "0.5.0",
+   "description": "Dump WebAssembly to readable HEXAW assembly with exact byte offsets and encodings",
+   "date": "2026-10-25T21:48:30.635Z",
+   "url": "https://www.npmjs.com/package/hexaw",
    "repo": "hexaw",
    "homepage": "https://github.com/Pengeszikra/hexaw#readme"
   },
@@ -1106,15 +1106,6 @@
    "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
   },
   {
-   "name": "mordorjs",
-   "version": "0.0.3",
-   "description": "is a toolkit for first real 1D programming language and so much more",
-   "date": "2026-04-12T20:23:10.426Z",
-   "url": "https://www.npmjs.com/package/mordorjs",
-   "repo": "mordorjs",
-   "homepage": "https://github.com/Pengeszikra/mordorjs#readme"
-  },
-  {
    "name": "react-troll",
    "version": "0.0.4",
    "description": "react useReducer organizator",
@@ -1122,6 +1113,15 @@
    "url": "https://www.npmjs.com/package/react-troll",
    "repo": "react-troll",
    "homepage": "https://github.com/Pengeszikra/react-troll#readme"
+  },
+  {
+   "name": "mordorjs",
+   "version": "0.0.3",
+   "description": "is a toolkit for first real 1D programming language and so much more",
+   "date": "2026-04-12T20:23:10.426Z",
+   "url": "https://www.npmjs.com/package/mordorjs",
+   "repo": "mordorjs",
+   "homepage": "https://github.com/Pengeszikra/mordorjs#readme"
   },
   {
    "name": "preact-slash",
@@ -1196,15 +1196,6 @@
    "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
   },
   {
-   "name": "@pengeszikra/typescript-win32-x64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:27.260Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "@pengeszikra/typescript-linux-x64",
    "version": "7.1.0-pipeline.1",
    "description": "Native linux-x64 compiler for the TypeScript unary pipeline POC",
@@ -1219,6 +1210,15 @@
    "description": "Native win32-arm64 compiler for the TypeScript unary pipeline POC",
    "date": "2026-09-30T20:32:33.727Z",
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-arm64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-win32-x64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:27.260Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
