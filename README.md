@@ -29,7 +29,7 @@ Here are some ideas to get you started:
 <summary><code>2026-12-29</code> <b>Zero Learning Curve, Zero Gravity</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 TEST PLAY: https://pengeszikra.github.io/wyoming-space-station/ 🩸Blood The AI models of...<br>
-<sub>2 min read · ♡ 12 · #gamedev #discuss #blood #claude</sub><br>
+<sub>2 min read · ♡ 13 · #gamedev #discuss #blood #claude</sub><br>
 <a href="https://dev.to/thethirdcup/zero-learning-curve-zero-gravity-14dc">Read on dev.to →</a>
 <br><br>
 </details>
