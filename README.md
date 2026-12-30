@@ -26,16 +26,16 @@ Here are some ideas to get you started:
 <br>
 
 <details>
-<summary><code>2026-12-29</code> <b>Zero Learning Curve, Zero Gravity</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-12-29</code> <b>Zero Learning Curve, Zero Gravity</b> · <sub>Fresh Blood</sub></summary>
 <br>
 TEST PLAY: https://pengeszikra.github.io/wyoming-space-station/ 🩸Blood The AI models of...<br>
-<sub>2 min read · ♡ 13 · #gamedev #discuss #blood #claude</sub><br>
+<sub>2 min read · ♡ 15 · #gamedev #discuss #blood #claude</sub><br>
 <a href="https://dev.to/thethirdcup/zero-learning-curve-zero-gravity-14dc">Read on dev.to →</a>
 <br><br>
 </details>
 
 <details>
-<summary><code>2026-12-28</code> <b>My first short film made with Blood</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-12-28</code> <b>My first short film made with Blood</b> · <sub>Fresh Blood</sub></summary>
 <br>
 🎬 My first short film made with Blood 🩸 Just a quick post before I go to bed. I've just...<br>
 <sub>1 min read · ♡ 44 · #discuss #showdev #claude #blood</sub><br>
@@ -44,7 +44,7 @@ TEST PLAY: https://pengeszikra.github.io/wyoming-space-station/ 🩸Blood The AI
 </details>
 
 <details>
-<summary><code>2026-12-27</code> <b>Fresh Blood</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-12-27</code> <b>Fresh Blood</b> · <sub>Fresh Blood</sub></summary>
 <br>
 <a href="https://dev.to/thethirdcup/fresh-blood-3964"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Febp5t2aioxo8tey8mmxb.png" alt="" width="420"></a><br>
 🩸 Blood is the newest programming language. It's so new that it was released just 5 days...<br>
@@ -55,7 +55,7 @@ TEST PLAY: https://pengeszikra.github.io/wyoming-space-station/ 🩸Blood The AI
 </details>
 
 <details>
-<summary><code>2026-12-25</code> <b>It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-12-25</code> <b>It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards</b> · <sub>Singularity News</sub></summary>
 <br>
 Wishing you all a blessed Christmas! 🎄 I went to the trouble of over-explaining Singularity News...<br>
 <sub>1 min read · ♡ 52 · #opensource #discuss #gamedev #ai</sub><br>
@@ -64,7 +64,7 @@ Wishing you all a blessed Christmas! 🎄 I went to the trouble of over-explaini
 </details>
 
 <details>
-<summary><code>2026-12-24</code> <b>Three Years of Trust in an Imperfect Human–AI Working Relationship</b> · <sub>new — not on the map yet</sub></summary>
+<summary><code>2026-12-24</code> <b>Three Years of Trust in an Imperfect Human–AI Working Relationship</b> · <sub>AI &amp; authorship</sub></summary>
 <br>
 Three years of trust in a working relationship between an imperfect human and AI. Just the...<br>
 <sub>8 min read · ♡ 78 · #discuss #ai #mentalhealth #opensource</sub><br>
