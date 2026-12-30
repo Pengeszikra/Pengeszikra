@@ -1,6 +1,42 @@
 {
- "generatedAt": "2026-12-30T16:24:54.275Z",
+ "generatedAt": "2026-12-30T20:25:00.980Z",
  "repos": [
+  {
+   "name": "3draft-models",
+   "url": "https://github.com/Pengeszikra/3draft-models",
+   "description": ".3draf 3Draft / Spider-Paint / spi3der models and scenes",
+   "homepage": "",
+   "language": "Roff",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-30T18:23:30Z",
+   "topics": []
+  },
+  {
+   "name": "Spider-Paint",
+   "url": "https://github.com/Pengeszikra/Spider-Paint",
+   "description": "Based on 3Draft independent 3D 3editor. Was in 2012 a lightweight 3D test scene builder program based on Three.js / webGL with a little Big Bum animation",
+   "homepage": "https://spider-paint.vercel.app",
+   "language": "Roff",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-30T18:22:16Z",
+   "topics": []
+  },
+  {
+   "name": "tuskek-es-gyokerek",
+   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
+   "description": "Tüskék és Gyökerek - Independent Software Workshop",
+   "homepage": "https://tuskek-es-gyokerek.vercel.app",
+   "language": "Python",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-30T17:57:06Z",
+   "topics": []
+  },
   {
    "name": "Pengeszikra",
    "url": "https://github.com/Pengeszikra/Pengeszikra",
@@ -10,7 +46,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-30T12:31:09Z",
+   "pushedAt": "2026-12-30T16:24:55Z",
    "topics": []
   },
   {
@@ -71,42 +107,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-27T17:45:59Z",
-   "topics": []
-  },
-  {
-   "name": "tuskek-es-gyokerek",
-   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
-   "description": "Tüskék és Gyökerek - Independent Software Workshop",
-   "homepage": "https://tuskek-es-gyokerek.vercel.app",
-   "language": "Python",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-27T04:23:33Z",
-   "topics": []
-  },
-  {
-   "name": "3draft-models",
-   "url": "https://github.com/Pengeszikra/3draft-models",
-   "description": ".3draf 3Draft / Spider-Paint / spi3der models and scenes",
-   "homepage": "",
-   "language": "Roff",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-26T23:45:36Z",
-   "topics": []
-  },
-  {
-   "name": "Spider-Paint",
-   "url": "https://github.com/Pengeszikra/Spider-Paint",
-   "description": "Based on 3Draft independent 3D 3editor. Was in 2012 a lightweight 3D test scene builder program based on Three.js / webGL with a little Big Bum animation",
-   "homepage": "https://spider-paint.vercel.app",
-   "language": "Roff",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-26T23:29:53Z",
    "topics": []
   },
   {
@@ -1088,15 +1088,6 @@
    "homepage": "https://github.com/Pengeszikra/hexaw#readme"
   },
   {
-   "name": "react-slash",
-   "version": "0.8.5",
-   "description": "Tiny useReducer / jsx element naming oriented react helper library.",
-   "date": "2020-10-03T03:51:11.330Z",
-   "url": "https://www.npmjs.com/package/react-slash",
-   "repo": "react-slash",
-   "homepage": "https://github.com/Pengeszikra/react-slash#readme"
-  },
-  {
    "name": "jsdoc-duck",
    "version": "0.0.5",
    "description": "react/jsdoc minimal typesafe state handling",
@@ -1104,6 +1095,15 @@
    "url": "https://www.npmjs.com/package/jsdoc-duck",
    "repo": "jsdoc-duck",
    "homepage": "https://github.com/Pengeszikra/jsdoc-duck#readme"
+  },
+  {
+   "name": "react-slash",
+   "version": "0.8.5",
+   "description": "Tiny useReducer / jsx element naming oriented react helper library.",
+   "date": "2020-10-03T03:51:11.330Z",
+   "url": "https://www.npmjs.com/package/react-slash",
+   "repo": "react-slash",
+   "homepage": "https://github.com/Pengeszikra/react-slash#readme"
   },
   {
    "name": "react-troll",
@@ -1178,6 +1178,24 @@
    "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
   },
   {
+   "name": "callbag-take-to-finally",
+   "version": "0.2.0",
+   "description": "👜 Callbag operator which emits values emitted by the source as long as each value satisfies the given predicate, and then completes as soon as predicate is not satisfied. But call lastly function before callbag is over.",
+   "date": "2020-04-22T12:18:21.445Z",
+   "url": "https://www.npmjs.com/package/callbag-take-to-finally",
+   "repo": "callbag-take-to-finally",
+   "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-win32-x64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:27.260Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
    "name": "@pengeszikra/typescript",
    "version": "7.1.0-pipeline.1",
    "description": "Experimental TypeScript compiler with a type-safe, single-input pipeline operator for TS and TSX",
@@ -1187,13 +1205,22 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "callbag-take-to-finally",
-   "version": "0.2.0",
-   "description": "👜 Callbag operator which emits values emitted by the source as long as each value satisfies the given predicate, and then completes as soon as predicate is not satisfied. But call lastly function before callbag is over.",
-   "date": "2020-04-22T12:18:21.445Z",
-   "url": "https://www.npmjs.com/package/callbag-take-to-finally",
-   "repo": "callbag-take-to-finally",
-   "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
+   "name": "marker-editor",
+   "version": "0.0.1",
+   "description": "pure HTML markdown editor",
+   "date": "2024-12-11T08:30:22.976Z",
+   "url": "https://www.npmjs.com/package/marker-editor",
+   "repo": "marker",
+   "homepage": "https://github.com/Pengeszikra/marker#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-linux-arm64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native linux-arm64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:19.921Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-arm64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
    "name": "@pengeszikra/typescript-linux-x64",
@@ -1212,33 +1239,6 @@
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-arm64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
-   "name": "@pengeszikra/typescript-win32-x64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:27.260Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
-   "name": "@pengeszikra/typescript-linux-arm64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native linux-arm64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:19.921Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-arm64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
-   "name": "marker-editor",
-   "version": "0.0.1",
-   "description": "pure HTML markdown editor",
-   "date": "2024-12-11T08:30:22.976Z",
-   "url": "https://www.npmjs.com/package/marker-editor",
-   "repo": "marker",
-   "homepage": "https://github.com/Pengeszikra/marker#readme"
   },
   {
    "name": "bloo3d-ray",
