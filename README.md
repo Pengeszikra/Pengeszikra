@@ -26,6 +26,15 @@ Here are some ideas to get you started:
 <br>
 
 <details>
+<summary><code>2026-12-29</code> <b>Zero Learning Curve, Zero Gravity</b> · <sub>new — not on the map yet</sub></summary>
+<br>
+TEST PLAY: https://pengeszikra.github.io/wyoming-space-station/ 🩸Blood The AI models of...<br>
+<sub>2 min read · ♡ 12 · #gamedev #discuss #blood #claude</sub><br>
+<a href="https://dev.to/thethirdcup/zero-learning-curve-zero-gravity-14dc">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
 <summary><code>2026-12-28</code> <b>My first short film made with Blood</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 🎬 My first short film made with Blood 🩸 Just a quick post before I go to bed. I've just...<br>
@@ -89,16 +98,6 @@ Showdev Quick post about my logo design process on my tablet with using Concepts
 I've been a software developer for decades, but I'm practically a beginner when it comes to...<br>
 <sub>1 min read · ♡ 42 · #help #mentalhealth #beginners #socialmedia</sub><br>
 <a href="https://dev.to/startupcafe/reddit-experts-please-help-me-130i">Read on dev.to →</a>
-<br><br>
-</details>
-
-<details>
-<summary><code>2026-12-15</code> <b>3Draft: 110kb 3D model without texture to save our resources</b> · <sub>Spider Paint → Rust</sub></summary>
-<br>
-<a href="https://dev.to/thethirdcup/3draft-110kb-3d-model-without-texture-to-save-our-resources-249n"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxnee9fe3kbe54x7josyu.png" alt="" width="420"></a><br>
-I'd like to show you another milestone in the birth of a creative tool, which is exactly how I'd like...<br>
-<sub>4 min read · ♡ 31 · #ai #mcp #discuss #mentalhealth</sub><br>
-<a href="https://dev.to/thethirdcup/3draft-110kb-3d-model-without-texture-to-save-our-resources-249n">Read on dev.to →</a>
 <br><br>
 </details>
 
