@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-31T08:28:33.027Z",
+ "generatedAt": "2026-12-31T12:30:03.085Z",
  "repos": [
   {
-   "name": "3draft-nexus",
-   "url": "https://github.com/Pengeszikra/3draft-nexus",
-   "description": "3Draft Nexus — Everything connected. Written in Blood.",
+   "name": "afenestra",
+   "url": "https://github.com/Pengeszikra/afenestra",
+   "description": "kiss terminal shell :: based on 3draft-nexus powered by blood 🩸 & rust",
    "homepage": "",
-   "language": "JavaScript",
+   "language": "C",
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-31T08:20:09Z",
+   "pushedAt": "2026-12-31T12:19:25Z",
    "topics": []
   },
   {
@@ -22,7 +22,19 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-31T04:28:01Z",
+   "pushedAt": "2026-12-31T08:28:34Z",
+   "topics": []
+  },
+  {
+   "name": "3draft-nexus",
+   "url": "https://github.com/Pengeszikra/3draft-nexus",
+   "description": "3Draft Nexus — Everything connected. Written in Blood.",
+   "homepage": "",
+   "language": "C",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-31T08:20:09Z",
    "topics": []
   },
   {
@@ -1052,6 +1064,15 @@
    "homepage": "https://github.com/Pengeszikra/mesh3ll#readme"
   },
   {
+   "name": "3draft-nexus",
+   "version": "26.12.30001",
+   "description": "Project metadata and logo for 3Draft Nexus, a modular workspace shell built around Blood and 3Draft",
+   "date": "2026-12-31T11:55:41.170Z",
+   "url": "https://www.npmjs.com/package/3draft-nexus",
+   "repo": "3draft-nexus",
+   "homepage": "https://github.com/Pengeszikra/3draft-nexus#readme"
+  },
+  {
    "name": "react-state-factory",
    "version": "0.1.2",
    "description": "react minimal typesafe state handling even with saga",
@@ -1151,15 +1172,6 @@
    "homepage": "https://github.com/Pengeszikra/fencer#readme"
   },
   {
-   "name": "marker-edit",
-   "version": "0.0.3",
-   "description": "pure HTML markdown editor",
-   "date": "2024-12-11T09:00:58.382Z",
-   "url": "https://www.npmjs.com/package/marker-edit",
-   "repo": "marker",
-   "homepage": "https://github.com/Pengeszikra/marker#readme"
-  },
-  {
    "name": "@pengeszikra/typescript-darwin-x64",
    "version": "7.1.0-pipeline.1",
    "description": "Native darwin-x64 compiler for the TypeScript unary pipeline POC",
@@ -1167,6 +1179,15 @@
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-darwin-x64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "marker-edit",
+   "version": "0.0.3",
+   "description": "pure HTML markdown editor",
+   "date": "2024-12-11T09:00:58.382Z",
+   "url": "https://www.npmjs.com/package/marker-edit",
+   "repo": "marker",
+   "homepage": "https://github.com/Pengeszikra/marker#readme"
   },
   {
    "name": "@pengeszikra/typescript-win32-x64",
@@ -1248,15 +1269,6 @@
    "url": "https://www.npmjs.com/package/bloo3d-ray",
    "repo": "bloo3D-ray",
    "homepage": "https://github.com/Pengeszikra/bloo3D-ray#readme"
-  },
-  {
-   "name": "3draft-nexus",
-   "version": "26.12.27001",
-   "description": "Project metadata and logo for 3Draft Nexus, a modular workspace shell built around Blood and 3Draft",
-   "date": "2026-12-27T20:58:03.989Z",
-   "url": "https://www.npmjs.com/package/3draft-nexus",
-   "repo": "3draft-nexus",
-   "homepage": "https://github.com/Pengeszikra/3draft-nexus#readme"
   }
  ],
  "mentions": {
