@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 <br>
 <a href="https://dev.to/thethirdcup/80-problems-around-the-earth-26fi"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9i62xjasz5for34bwyv0.png" alt="" width="420"></a><br>
 I promised to put together a list of the 80 problems Spider-Paint has solved for me. ...<br>
-<sub>1 min read · ♡ 46 · #discuss #productivity #opensource #webdev</sub><br>
+<sub>1 min read · ♡ 51 · #discuss #productivity #opensource #webdev</sub><br>
 <a href="https://dev.to/thethirdcup/80-problems-around-the-earth-26fi">Read on dev.to →</a>
 <br><br>
 </details>
@@ -39,7 +39,7 @@ I promised to put together a list of the 80 problems Spider-Paint has solved for
 <summary><code>2026-12-29</code> <b>Zero Learning Curve, Zero Gravity</b> · <sub>Fresh Blood</sub></summary>
 <br>
 TEST PLAY: https://pengeszikra.github.io/wyoming-space-station/ 🩸Blood The AI models of...<br>
-<sub>2 min read · ♡ 25 · #gamedev #discuss #blood #claude</sub><br>
+<sub>2 min read · ♡ 30 · #gamedev #discuss #blood #claude</sub><br>
 <a href="https://dev.to/thethirdcup/zero-learning-curve-zero-gravity-14dc">Read on dev.to →</a>
 <br><br>
 </details>
@@ -105,9 +105,10 @@ Showdev Quick post about my logo design process on my tablet with using Concepts
 </details>
 
 <details>
-<summary><b>📦 More on npm</b> — 10 projects no post mentions yet</summary>
+<summary><b>📦 More on npm</b> — 11 projects no post mentions yet</summary>
 <br>
 
+- <a href="https://github.com/Pengeszikra/afenestra"><code>afenestra</code></a> <sub>C</sub> — kiss terminal shell :: based on 3draft-nexus powered by blood 🩸 &amp; rust<br><a href="https://www.npmjs.com/package/afenestra">📦 <code>afenestra</code></a> <img src="https://img.shields.io/npm/v/afenestra?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> · <a href="https://www.npmjs.com/package/@pengeszikra/afna">📦 <code>@pengeszikra/afna</code></a> <img src="https://img.shields.io/npm/v/@pengeszikra%2Fafna?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://github.com/Pengeszikra/3draft-nexus"><code>3draft-nexus</code></a> <sub>C</sub> — 3Draft Nexus — Everything connected. Written in Blood.<br><a href="https://www.npmjs.com/package/3draft-nexus">📦 <code>3draft-nexus</code></a> <img src="https://img.shields.io/npm/v/3draft-nexus?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://www.npmjs.com/package/spider-paint">📦 <code>spider-paint</code></a> <img src="https://img.shields.io/npm/v/spider-paint?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Spider Paint: the test and community workshop of the 3Draft engine (custom MCP test program)
 - <a href="https://github.com/Pengeszikra/spi3der"><code>spi3der</code></a> <sub>Roff</sub> — MCP capable 3D workshop based on spider-painter, 3Draft, 5%<br><a href="https://www.npmjs.com/package/spi3der">📦 <code>spi3der</code></a> <img src="https://img.shields.io/npm/v/spi3der?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">

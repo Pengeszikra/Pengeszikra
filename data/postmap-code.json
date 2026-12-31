@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T12:30:03.085Z",
+ "generatedAt": "2026-12-31T16:26:26.605Z",
  "repos": [
   {
    "name": "afenestra",
@@ -10,7 +10,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-31T12:19:25Z",
+   "pushedAt": "2026-12-31T13:13:32Z",
    "topics": []
   },
   {
@@ -22,7 +22,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-31T08:28:34Z",
+   "pushedAt": "2026-12-31T12:30:04Z",
    "topics": []
   },
   {
@@ -1262,6 +1262,15 @@
    "homepage": "https://github.com/Pengeszikra/marker#readme"
   },
   {
+   "name": "afenestra",
+   "version": "26.12.31002",
+   "description": "Afenestra – a tiled Blood terminal for shells, 3Draft scenes and graphical programs",
+   "date": "2026-12-31T13:17:38.501Z",
+   "url": "https://www.npmjs.com/package/afenestra",
+   "repo": "afenestra",
+   "homepage": "https://github.com/Pengeszikra/afenestra#readme"
+  },
+  {
    "name": "bloo3d-ray",
    "version": "26.12.27005",
    "description": "Render 3Draft scenes to PNG or self-contained WebGL 2 turntables with Blood and WebAssembly.",
@@ -1269,6 +1278,15 @@
    "url": "https://www.npmjs.com/package/bloo3d-ray",
    "repo": "bloo3D-ray",
    "homepage": "https://github.com/Pengeszikra/bloo3D-ray#readme"
+  },
+  {
+   "name": "@pengeszikra/afna",
+   "version": "26.12.31001",
+   "description": "Afenestra – a tiled Blood terminal for shells, 3Draft scenes and graphical programs",
+   "date": "2026-12-31T12:54:40.388Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/afna",
+   "repo": "afenestra",
+   "homepage": "https://github.com/Pengeszikra/afenestra#readme"
   }
  ],
  "mentions": {
