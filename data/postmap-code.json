@@ -1,6 +1,18 @@
 {
- "generatedAt": "2026-12-31T16:26:26.605Z",
+ "generatedAt": "2026-12-31T20:25:35.293Z",
  "repos": [
+  {
+   "name": "Pengeszikra",
+   "url": "https://github.com/Pengeszikra/Pengeszikra",
+   "description": "",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2026-12-31T16:26:27Z",
+   "topics": []
+  },
   {
    "name": "afenestra",
    "url": "https://github.com/Pengeszikra/afenestra",
@@ -11,18 +23,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2026-12-31T13:13:32Z",
-   "topics": []
-  },
-  {
-   "name": "Pengeszikra",
-   "url": "https://github.com/Pengeszikra/Pengeszikra",
-   "description": "",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2026-12-31T12:30:04Z",
    "topics": []
   },
   {
@@ -1172,15 +1172,6 @@
    "homepage": "https://github.com/Pengeszikra/fencer#readme"
   },
   {
-   "name": "@pengeszikra/typescript-darwin-x64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native darwin-x64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:31:41.377Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-darwin-x64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "marker-edit",
    "version": "0.0.3",
    "description": "pure HTML markdown editor",
@@ -1188,6 +1179,15 @@
    "url": "https://www.npmjs.com/package/marker-edit",
    "repo": "marker",
    "homepage": "https://github.com/Pengeszikra/marker#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-darwin-x64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native darwin-x64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:31:41.377Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-darwin-x64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
    "name": "@pengeszikra/typescript-win32-x64",
@@ -1244,15 +1244,6 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "@pengeszikra/typescript-win32-arm64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native win32-arm64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:33.727Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-arm64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "marker-editor",
    "version": "0.0.1",
    "description": "pure HTML markdown editor",
@@ -1260,6 +1251,15 @@
    "url": "https://www.npmjs.com/package/marker-editor",
    "repo": "marker",
    "homepage": "https://github.com/Pengeszikra/marker#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-win32-arm64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native win32-arm64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:33.727Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-arm64",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
    "name": "afenestra",
@@ -1770,6 +1770,13 @@
    "stamp": "2026-12-30T21:12:15Z",
    "repos": [],
    "packages": []
+  },
+  "5419252": {
+   "stamp": "2026-12-31T19:55:29Z",
+   "repos": [
+    "devto-post-map"
+   ],
+   "packages": []
   }
  },
  "links": {
@@ -1981,6 +1988,14 @@
    "packages": [
     "bloo3d-ray"
    ]
+  },
+  "5419252": {
+   "url": "https://dev.to/tuskek-es-gyokerek/devto-talk-nonlinear-timeline-focus-on-2026-13lh",
+   "title": "Dev.to talk & nonlinear timeline focus on 2026",
+   "repos": [
+    "devto-post-map"
+   ],
+   "packages": []
   }
  }
 }

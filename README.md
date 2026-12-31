@@ -26,6 +26,16 @@ Here are some ideas to get you started:
 <br>
 
 <details>
+<summary><code>2026-12-31</code> <b>Dev.to talk &amp; nonlinear timeline focus on 2026</b> · <sub>new — not on the map yet</sub></summary>
+<br>
+This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...<br>
+🧩 <a href="https://github.com/Pengeszikra/devto-post-map"><code>devto-post-map</code></a><br>
+<sub>3 min read · ♡ 6 · #devchallenge #newyearchallenge #showdev #opensource</sub><br>
+<a href="https://dev.to/tuskek-es-gyokerek/devto-talk-nonlinear-timeline-focus-on-2026-13lh">Read on dev.to →</a>
+<br><br>
+</details>
+
+<details>
 <summary><code>2026-12-30</code> <b>80 problems around the Earth</b> · <sub>new — not on the map yet</sub></summary>
 <br>
 <a href="https://dev.to/thethirdcup/80-problems-around-the-earth-26fi"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9i62xjasz5for34bwyv0.png" alt="" width="420"></a><br>
@@ -88,16 +98,6 @@ Three years of trust in a working relationship between an imperfect human and AI
 I think there are very few developers as crazy as I am, developing their software by throwing it from...<br>
 <sub>7 min read · ♡ 46 · #showdev #hackathon #productivity #startup</sub><br>
 <a href="https://dev.to/startupcafe/software-forged-in-fire-3cdl">Read on dev.to →</a>
-<br><br>
-</details>
-
-<details>
-<summary><code>2026-12-22</code> <b>Spider-Paint new logo making</b> · <sub>Spider-Forge · Confluence</sub></summary>
-<br>
-<a href="https://dev.to/thethirdcup/spider-paint-new-logo-making-ee2"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5op3ohl8jtv9ccp65i6g.png" alt="" width="420"></a><br>
-Showdev Quick post about my logo design process on my tablet with using Concepts...<br>
-<sub>1 min read · ♡ 40 · #webdev #basic #discuss #showdev</sub><br>
-<a href="https://dev.to/thethirdcup/spider-paint-new-logo-making-ee2">Read on dev.to →</a>
 <br><br>
 </details>
 
