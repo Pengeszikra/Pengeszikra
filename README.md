@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 <br>
 <a href="https://dev.to/thethirdcup/80-problems-around-the-earth-26fi"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9i62xjasz5for34bwyv0.png" alt="" width="420"></a><br>
 I promised to put together a list of the 80 problems Spider-Paint has solved for me. ...<br>
-<sub>1 min read · ♡ 38 · #discuss #productivity #opensource #webdev</sub><br>
+<sub>1 min read · ♡ 41 · #discuss #productivity #opensource #webdev</sub><br>
 <a href="https://dev.to/thethirdcup/80-problems-around-the-earth-26fi">Read on dev.to →</a>
 <br><br>
 </details>

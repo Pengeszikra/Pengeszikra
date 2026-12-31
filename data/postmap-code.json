@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-31T04:28:00.230Z",
+ "generatedAt": "2026-12-31T08:28:33.027Z",
  "repos": [
   {
-   "name": "tuskek-es-gyokerek",
-   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
-   "description": "Tüskék és Gyökerek - Independent Software Workshop",
-   "homepage": "https://tuskek-es-gyokerek.vercel.app",
-   "language": "Python",
+   "name": "3draft-nexus",
+   "url": "https://github.com/Pengeszikra/3draft-nexus",
+   "description": "3Draft Nexus — Everything connected. Written in Blood.",
+   "homepage": "",
+   "language": "JavaScript",
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-31T04:24:33Z",
+   "pushedAt": "2026-12-31T08:20:09Z",
    "topics": []
   },
   {
@@ -22,19 +22,19 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-31T00:39:24Z",
+   "pushedAt": "2026-12-31T04:28:01Z",
    "topics": []
   },
   {
-   "name": "3draft-nexus",
-   "url": "https://github.com/Pengeszikra/3draft-nexus",
-   "description": "3Draft Nexus — Everything connected. Written in Blood.",
-   "homepage": "",
-   "language": "JavaScript",
+   "name": "tuskek-es-gyokerek",
+   "url": "https://github.com/Pengeszikra/tuskek-es-gyokerek",
+   "description": "Tüskék és Gyökerek - Independent Software Workshop",
+   "homepage": "https://tuskek-es-gyokerek.vercel.app",
+   "language": "Python",
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2026-12-30T22:47:29Z",
+   "pushedAt": "2026-12-31T04:24:33Z",
    "topics": []
   },
   {
@@ -1187,15 +1187,6 @@
    "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
   },
   {
-   "name": "callbag-take-to-finally",
-   "version": "0.2.0",
-   "description": "👜 Callbag operator which emits values emitted by the source as long as each value satisfies the given predicate, and then completes as soon as predicate is not satisfied. But call lastly function before callbag is over.",
-   "date": "2020-04-22T12:18:21.445Z",
-   "url": "https://www.npmjs.com/package/callbag-take-to-finally",
-   "repo": "callbag-take-to-finally",
-   "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
-  },
-  {
    "name": "@pengeszikra/typescript",
    "version": "7.1.0-pipeline.1",
    "description": "Experimental TypeScript compiler with a type-safe, single-input pipeline operator for TS and TSX",
@@ -1203,6 +1194,15 @@
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "callbag-take-to-finally",
+   "version": "0.2.0",
+   "description": "👜 Callbag operator which emits values emitted by the source as long as each value satisfies the given predicate, and then completes as soon as predicate is not satisfied. But call lastly function before callbag is over.",
+   "date": "2020-04-22T12:18:21.445Z",
+   "url": "https://www.npmjs.com/package/callbag-take-to-finally",
+   "repo": "callbag-take-to-finally",
+   "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
   },
   {
    "name": "@pengeszikra/typescript-linux-arm64",
