@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 <br>
 This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...<br>
 🧩 <a href="https://github.com/Pengeszikra/devto-post-map"><code>devto-post-map</code></a><br>
-<sub>3 min read · ♡ 6 · #devchallenge #newyearchallenge #showdev #opensource</sub><br>
+<sub>3 min read · ♡ 15 · #devchallenge #newyearchallenge #showdev #opensource</sub><br>
 <a href="https://dev.to/tuskek-es-gyokerek/devto-talk-nonlinear-timeline-focus-on-2026-13lh">Read on dev.to →</a>
 <br><br>
 </details>
@@ -108,9 +108,9 @@ I think there are very few developers as crazy as I am, developing their softwar
 <summary><b>📦 More on npm</b> — 11 projects no post mentions yet</summary>
 <br>
 
+- <a href="https://www.npmjs.com/package/spider-paint">📦 <code>spider-paint</code></a> <img src="https://img.shields.io/npm/v/spider-paint?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Spider Paint: the test and community workshop of the 3Draft engine (custom MCP test program)
 - <a href="https://github.com/Pengeszikra/afenestra"><code>afenestra</code></a> <sub>C</sub> — kiss terminal shell :: based on 3draft-nexus powered by blood 🩸 &amp; rust<br><a href="https://www.npmjs.com/package/afenestra">📦 <code>afenestra</code></a> <img src="https://img.shields.io/npm/v/afenestra?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> · <a href="https://www.npmjs.com/package/@pengeszikra/afna">📦 <code>@pengeszikra/afna</code></a> <img src="https://img.shields.io/npm/v/@pengeszikra%2Fafna?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://github.com/Pengeszikra/3draft-nexus"><code>3draft-nexus</code></a> <sub>C</sub> — 3Draft Nexus — Everything connected. Written in Blood.<br><a href="https://www.npmjs.com/package/3draft-nexus">📦 <code>3draft-nexus</code></a> <img src="https://img.shields.io/npm/v/3draft-nexus?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
-- <a href="https://www.npmjs.com/package/spider-paint">📦 <code>spider-paint</code></a> <img src="https://img.shields.io/npm/v/spider-paint?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Spider Paint: the test and community workshop of the 3Draft engine (custom MCP test program)
 - <a href="https://github.com/Pengeszikra/spi3der"><code>spi3der</code></a> <sub>Roff</sub> — MCP capable 3D workshop based on spider-painter, 3Draft, 5%<br><a href="https://www.npmjs.com/package/spi3der">📦 <code>spi3der</code></a> <img src="https://img.shields.io/npm/v/spi3der?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://github.com/Pengeszikra/mesh3ll"><code>mesh3ll</code></a> <sub>Rust</sub> — mesh3ll 3Draft capable shell program <br><a href="https://www.npmjs.com/package/mesh3ll">📦 <code>mesh3ll</code></a> <img src="https://img.shields.io/npm/v/mesh3ll?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://github.com/Pengeszikra/marker"><code>marker</code></a> <sub>HTML · <a href="https://marker-nu.vercel.app">live ↗</a></sub> — markdown first pure html editor web component<br><a href="https://www.npmjs.com/package/marker-edit">📦 <code>marker-edit</code></a> <img src="https://img.shields.io/npm/v/marker-edit?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> · <a href="https://www.npmjs.com/package/marker-editor">📦 <code>marker-editor</code></a> <img src="https://img.shields.io/npm/v/marker-editor?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
