@@ -105,9 +105,10 @@ I think there are very few developers as crazy as I am, developing their softwar
 </details>
 
 <details>
-<summary><b>📦 More on npm</b> — 11 projects no post mentions yet</summary>
+<summary><b>📦 More on npm</b> — 12 projects no post mentions yet</summary>
 <br>
 
+- <a href="https://github.com/Pengeszikra/markblood"><code>markblood</code></a> <sub>JavaScript</sub> — markdown first CLI based code editor written in blood<br><a href="https://www.npmjs.com/package/markblood">📦 <code>markblood</code></a> <img src="https://img.shields.io/npm/v/markblood?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://www.npmjs.com/package/spider-paint">📦 <code>spider-paint</code></a> <img src="https://img.shields.io/npm/v/spider-paint?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> — Spider Paint: the test and community workshop of the 3Draft engine (custom MCP test program)
 - <a href="https://github.com/Pengeszikra/afenestra"><code>afenestra</code></a> <sub>C</sub> — kiss terminal shell :: based on 3draft-nexus powered by blood 🩸 &amp; rust<br><a href="https://www.npmjs.com/package/afenestra">📦 <code>afenestra</code></a> <img src="https://img.shields.io/npm/v/afenestra?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle"> · <a href="https://www.npmjs.com/package/@pengeszikra/afna">📦 <code>@pengeszikra/afna</code></a> <img src="https://img.shields.io/npm/v/@pengeszikra%2Fafna?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
 - <a href="https://github.com/Pengeszikra/3draft-nexus"><code>3draft-nexus</code></a> <sub>C</sub> — 3Draft Nexus — Everything connected. Written in Blood.<br><a href="https://www.npmjs.com/package/3draft-nexus">📦 <code>3draft-nexus</code></a> <img src="https://img.shields.io/npm/v/3draft-nexus?style=flat-square&label=&color=3d3528" alt="npm version" align="absmiddle">
