@@ -1,16 +1,16 @@
 {
- "generatedAt": "2027-01-02T08:25:51.376Z",
+ "generatedAt": "2027-01-02T12:28:09.286Z",
  "repos": [
   {
-   "name": "Pengeszikra",
-   "url": "https://github.com/Pengeszikra/Pengeszikra",
-   "description": "",
+   "name": "homebrew-tap",
+   "url": "https://github.com/Pengeszikra/homebrew-tap",
+   "description": "Homebrew tap: markblood, Afenestra and Bloo3D-Ray",
    "homepage": "",
    "language": "JavaScript",
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2027-01-02T04:26:11Z",
+   "pushedAt": "2027-01-02T10:12:30Z",
    "topics": []
   },
   {
@@ -22,7 +22,19 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2027-01-02T02:58:18Z",
+   "pushedAt": "2027-01-02T10:12:21Z",
+   "topics": []
+  },
+  {
+   "name": "bloo3D-ray",
+   "url": "https://github.com/Pengeszikra/bloo3D-ray",
+   "description": "Hyper realism for .3draft written in blood",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2027-01-02T10:10:49Z",
    "topics": []
   },
   {
@@ -34,7 +46,19 @@
    "stars": 1,
    "fork": false,
    "archived": false,
-   "pushedAt": "2027-01-01T22:45:02Z",
+   "pushedAt": "2027-01-02T10:09:07Z",
+   "topics": []
+  },
+  {
+   "name": "Pengeszikra",
+   "url": "https://github.com/Pengeszikra/Pengeszikra",
+   "description": "",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2027-01-02T08:25:52Z",
    "topics": []
   },
   {
@@ -59,18 +83,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2027-01-01T04:24:17Z",
-   "topics": []
-  },
-  {
-   "name": "bloo3D-ray",
-   "url": "https://github.com/Pengeszikra/bloo3D-ray",
-   "description": "Hyper realism for .3draft written in blood",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2027-01-01T02:00:35Z",
    "topics": []
   },
   {
@@ -1067,28 +1079,28 @@
    "homepage": "https://github.com/Pengeszikra/spi3der#readme"
   },
   {
-   "name": "markblood",
-   "version": "27.1.1006",
-   "description": "A markdown first, VIM-like code editor for the terminal, written in Blood",
-   "date": "2027-01-01T22:46:16.194Z",
-   "url": "https://www.npmjs.com/package/markblood",
-   "repo": "markblood",
-   "homepage": "https://github.com/Pengeszikra/markblood#readme"
-  },
-  {
    "name": "bloo3d-ray",
-   "version": "27.1.1001",
+   "version": "27.1.2001",
    "description": "Render 3Draft scenes to PNG or self-contained WebGL 2 turntables with Blood and WebAssembly.",
-   "date": "2027-01-01T00:09:01.690Z",
+   "date": "2027-01-02T10:12:03.735Z",
    "url": "https://www.npmjs.com/package/bloo3d-ray",
    "repo": "bloo3D-ray",
    "homepage": "https://github.com/Pengeszikra/bloo3D-ray#readme"
   },
   {
+   "name": "markblood",
+   "version": "27.1.2001",
+   "description": "A markdown first, VIM-like code editor for the terminal, written in Blood",
+   "date": "2027-01-02T10:10:21.961Z",
+   "url": "https://www.npmjs.com/package/markblood",
+   "repo": "markblood",
+   "homepage": "https://github.com/Pengeszikra/markblood#readme"
+  },
+  {
    "name": "afenestra",
-   "version": "27.1.2004",
+   "version": "27.1.2005",
    "description": "Afenestra – a tiled Blood terminal for shells, 3Draft scenes and graphical programs",
-   "date": "2027-01-02T02:59:53.837Z",
+   "date": "2027-01-02T10:13:35.499Z",
    "url": "https://www.npmjs.com/package/afenestra",
    "repo": "afenestra",
    "homepage": "https://github.com/Pengeszikra/afenestra#readme"
@@ -1121,15 +1133,6 @@
    "homepage": "https://github.com/Pengeszikra/react-state-factory#readme"
   },
   {
-   "name": "typerdux",
-   "version": "0.0.7",
-   "description": "react state handling helper based on useReducer and typescript",
-   "date": "2023-09-09T15:16:45.564Z",
-   "url": "https://www.npmjs.com/package/typerdux",
-   "repo": null,
-   "homepage": ""
-  },
-  {
    "name": "hexaw",
    "version": "0.5.0",
    "description": "Dump WebAssembly to readable HEXAW assembly with exact byte offsets and encodings",
@@ -1137,6 +1140,15 @@
    "url": "https://www.npmjs.com/package/hexaw",
    "repo": "hexaw",
    "homepage": "https://github.com/Pengeszikra/hexaw#readme"
+  },
+  {
+   "name": "typerdux",
+   "version": "0.0.7",
+   "description": "react state handling helper based on useReducer and typescript",
+   "date": "2023-09-09T15:16:45.564Z",
+   "url": "https://www.npmjs.com/package/typerdux",
+   "repo": null,
+   "homepage": ""
   },
   {
    "name": "react-slash",
@@ -1229,20 +1241,20 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "@pengeszikra/typescript-win32-x64",
-   "version": "7.1.0-pipeline.1",
-   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
-   "date": "2026-09-30T20:32:27.260Z",
-   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
-   "repo": "TypeScript",
-   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
    "name": "@pengeszikra/typescript",
    "version": "7.1.0-pipeline.1",
    "description": "Experimental TypeScript compiler with a type-safe, single-input pipeline operator for TS and TSX",
    "date": "2026-09-30T20:32:36.103Z",
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript",
+   "repo": "TypeScript",
+   "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "@pengeszikra/typescript-win32-x64",
+   "version": "7.1.0-pipeline.1",
+   "description": "Native win32-x64 compiler for the TypeScript unary pipeline POC",
+   "date": "2026-09-30T20:32:27.260Z",
+   "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-x64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
@@ -1254,15 +1266,6 @@
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-arm64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
-   "name": "qwik-saga",
-   "version": "0.0.1",
-   "description": "react minimal typesafe state handling even with saga",
-   "date": "2023-10-06T09:00:38.741Z",
-   "url": "https://www.npmjs.com/package/qwik-saga",
-   "repo": "qwik-saga",
-   "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
   },
   {
    "name": "marker-editor",
@@ -1283,13 +1286,13 @@
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
   },
   {
-   "name": "callbag-take-to-finally",
-   "version": "0.2.0",
-   "description": "👜 Callbag operator which emits values emitted by the source as long as each value satisfies the given predicate, and then completes as soon as predicate is not satisfied. But call lastly function before callbag is over.",
-   "date": "2020-04-22T12:18:21.445Z",
-   "url": "https://www.npmjs.com/package/callbag-take-to-finally",
-   "repo": "callbag-take-to-finally",
-   "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
+   "name": "qwik-saga",
+   "version": "0.0.1",
+   "description": "react minimal typesafe state handling even with saga",
+   "date": "2023-10-06T09:00:38.741Z",
+   "url": "https://www.npmjs.com/package/qwik-saga",
+   "repo": "qwik-saga",
+   "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
   },
   {
    "name": "@pengeszikra/typescript-win32-arm64",
@@ -1299,6 +1302,15 @@
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-win32-arm64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
+  },
+  {
+   "name": "callbag-take-to-finally",
+   "version": "0.2.0",
+   "description": "👜 Callbag operator which emits values emitted by the source as long as each value satisfies the given predicate, and then completes as soon as predicate is not satisfied. But call lastly function before callbag is over.",
+   "date": "2020-04-22T12:18:21.445Z",
+   "url": "https://www.npmjs.com/package/callbag-take-to-finally",
+   "repo": "callbag-take-to-finally",
+   "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
   },
   {
    "name": "@pengeszikra/afna",
