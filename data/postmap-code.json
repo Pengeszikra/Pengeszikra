@@ -1,16 +1,28 @@
 {
- "generatedAt": "2027-01-02T00:39:27.977Z",
+ "generatedAt": "2027-01-02T04:26:10.754Z",
  "repos": [
   {
    "name": "afenestra",
    "url": "https://github.com/Pengeszikra/afenestra",
    "description": "kiss terminal shell :: based on 3draft-nexus powered by blood 🩸 & rust",
    "homepage": "",
-   "language": "C",
+   "language": "JavaScript",
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushedAt": "2027-01-02T00:08:10Z",
+   "pushedAt": "2027-01-02T02:58:18Z",
+   "topics": []
+  },
+  {
+   "name": "Pengeszikra",
+   "url": "https://github.com/Pengeszikra/Pengeszikra",
+   "description": "",
+   "homepage": "",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": false,
+   "archived": false,
+   "pushedAt": "2027-01-02T00:39:29Z",
    "topics": []
   },
   {
@@ -23,18 +35,6 @@
    "fork": false,
    "archived": false,
    "pushedAt": "2027-01-01T22:45:02Z",
-   "topics": []
-  },
-  {
-   "name": "Pengeszikra",
-   "url": "https://github.com/Pengeszikra/Pengeszikra",
-   "description": "",
-   "homepage": "",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": false,
-   "archived": false,
-   "pushedAt": "2027-01-01T20:25:27Z",
    "topics": []
   },
   {
@@ -1077,9 +1077,9 @@
   },
   {
    "name": "afenestra",
-   "version": "27.1.2001",
+   "version": "27.1.2004",
    "description": "Afenestra – a tiled Blood terminal for shells, 3Draft scenes and graphical programs",
-   "date": "2027-01-02T00:09:24.608Z",
+   "date": "2027-01-02T02:59:53.837Z",
    "url": "https://www.npmjs.com/package/afenestra",
    "repo": "afenestra",
    "homepage": "https://github.com/Pengeszikra/afenestra#readme"
@@ -1256,6 +1256,15 @@
    "homepage": "https://github.com/Pengeszikra/qwik-saga#readme"
   },
   {
+   "name": "callbag-take-to-finally",
+   "version": "0.2.0",
+   "description": "👜 Callbag operator which emits values emitted by the source as long as each value satisfies the given predicate, and then completes as soon as predicate is not satisfied. But call lastly function before callbag is over.",
+   "date": "2020-04-22T12:18:21.445Z",
+   "url": "https://www.npmjs.com/package/callbag-take-to-finally",
+   "repo": "callbag-take-to-finally",
+   "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
+  },
+  {
    "name": "marker-editor",
    "version": "0.0.1",
    "description": "pure HTML markdown editor",
@@ -1272,15 +1281,6 @@
    "url": "https://www.npmjs.com/package/@pengeszikra/typescript-linux-x64",
    "repo": "TypeScript",
    "homepage": "https://github.com/Pengeszikra/TypeScript#readme"
-  },
-  {
-   "name": "callbag-take-to-finally",
-   "version": "0.2.0",
-   "description": "👜 Callbag operator which emits values emitted by the source as long as each value satisfies the given predicate, and then completes as soon as predicate is not satisfied. But call lastly function before callbag is over.",
-   "date": "2020-04-22T12:18:21.445Z",
-   "url": "https://www.npmjs.com/package/callbag-take-to-finally",
-   "repo": "callbag-take-to-finally",
-   "homepage": "https://github.com/Pengeszikra/callbag-take-to-finally#readme"
   },
   {
    "name": "@pengeszikra/typescript-win32-arm64",
